@@ -1,0 +1,11 @@
+{
+ "verifiedAt": "2026-12-22",
+ "summary": "네이버 언급량과 쇼핑 클릭 지수는 자동 수집합니다. 판매가·혜택과 네이버 광고 소재는 공개 API가 없어 수동 등록으로 받습니다.",
+ "items": [
+  { "platform": "네이버", "target": "뉴스·블로그·카페 언급량(업체별·제품군별)", "mode": "auto", "method": "네이버 검색 API(공식) — NAVER API HUB", "needs": "NAVER_CLIENT_ID/SECRET (종류별 키 NAVER_BLOG_* · NAVER_NEWS_* · NAVER_CAFE_* 도 가능)", "evidence": "검색어마다 최신 100건까지 조회. LG전자처럼 글이 많은 업체는 실제보다 적게 잡힐 수 있음. 카페 글은 API가 게시일을 주지 않아 최초 수집일 기준." },
+  { "platform": "네이버", "target": "쇼핑 검색 클릭 추이(업체명·제품군)", "mode": "auto", "method": "데이터랩 쇼핑인사이트 API(공식) — NAVER API HUB", "needs": "NAVER_SHOP_CLIENT_ID/SECRET (없으면 공통 키)", "evidence": "실제 클릭 수가 아닌 상대 지수(최댓값 100). 분야는 디지털/가전(50000003). 판매점 이름이 붙은 검색어는 검색량이 적어 값이 없을 수 있음." },
+  { "platform": "네이버", "target": "판매가·혜택", "mode": "manual", "method": "수동 등록(제품군·판매가 입력)", "needs": "-", "evidence": "2026-12-22 확인: NAVER API HUB 공식 API 목록에 쇼핑 상품 검색이 없음." },
+  { "platform": "네이버", "target": "브랜드검색 PC/MO · 파워링크 · 쇼핑검색광고 · GFA · 스토어 기획전", "mode": "manual", "method": "수동 등록", "needs": "-", "evidence": "네이버 검색광고 API는 내 계정 데이터만 제공하며, 타사 광고를 조회하는 공개 API가 없음." },
+  { "platform": "메타", "target": "페이스북·인스타그램 광고(광고 라이브러리)", "mode": "manual", "method": "Claude에서 메타 광고 커넥터로 조회 → scripts/meta-import.mjs 로 저장", "needs": "Claude 메타 광고 커넥터", "evidence": "2026-12-22 활성 광고 조회: 삼성하나로·회산디지털·대명유통은 업체명 검색 결과 0건. LG전자는 ‘LG전자 세탁기’ 검색 약 65건 중 25건만 받아 등록." }
+ ]
+}
