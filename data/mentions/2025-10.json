@@ -1,0 +1,872 @@
+{
+ "items": [
+  {
+   "id": "448007b85673be3c69c6ff12f4552cb1b91ada8b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을 맞이 ‘빡세일’ 진행…최저가 도전 특가 등 ‘빡 세게’ ...",
+   "desc": "14일, G마켓은 ‘삼성전자 세탁기+건조기 세트’, ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED TV’... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "http://www.globalepic.co.kr/view.php?ud=202510141817517771ac3d53c8ec_29",
+   "published": "2025-10-15",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "최저가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "200022f2ec029a05008e6e6b0039063831ef9961",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[브리프]롯데백화점 쿠팡 이마트 롯데마트 홈플러스 신세계면세점 이랜...",
+   "desc": "14일(화), G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요 브랜드...",
+   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=341571",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "53afad1d37eb022cf2568b277cb0bd31404d23e1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"온수매트부터 제철 먹거리까지\"…G마켓, 가을 맞이 '빡세일' 진행",
+   "desc": "14일 G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이 외 △삼성 △LG전자 △쿠첸 △AMD △규수방 △아망떼 △유한킴벌리 △세타필 △빈폴 △지오다노 등 주요...",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=538207",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "9d0ac7692059edb439bc1ea06c2a57594b5e47c7",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션, '빡세일-가을쇼핑 득템' 진행...매일 160개 특가딜 쏟아진...",
+   "desc": "14일(화), G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요 브랜드...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=456780",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "3d400f572caea4e7843bf682d962add7a1a986d1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[오늘의 장바구니] 홈플러스·세븐일레븐·아모레퍼시픽 외",
+   "desc": "14일(화), G마켓은 '삼성전자 세탁기+건조기 세트' '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV... 이 외 △삼성 △LG전자 △쿠첸 △AMD △규수방 △아망떼 △유한킴벌리 △세타필 △빈폴 △지오다노 등 주요 브랜드...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=707396",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "95285b358b8a0b6314588ae9eeb90bc5ca2da18c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "온수매트, 영양제, 공기청정기, 건조기...G마켓, '빡세일' 특가 판매",
+   "desc": "14일(화), G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요 브랜드...",
+   "url": "https://www.rapportian.com/news/articleView.html?idxno=227298",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "93368cd45b895fec2a3b49bf4a7c905a9c84e868",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"온수매트부터 제철 먹거리까지 풍성\" G마켓, 가을 맞이 '빡세일' 진행",
+   "desc": "14일, G마켓은 ‘삼성전자 세탁기+건조기 세트’, ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED TV’... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591865664534",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f57d9d07923dc98f6cfef22ede1add1157296c87",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "“온수매트부터 제철 먹거리”…G마켓, 가을맞이 ‘빡세일’",
+   "desc": "14일 G마켓은 ‘삼성전자 세탁기+건조기 세트’, ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED TV’... 이 외에 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.mediapen.com/news/view/1048928",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "1206e67e5290960bd013105011086947719882ee",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빡세일-가을쇼핑 득템' 프로모션 진행",
+   "desc": "14일, G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=182978",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "e43cd7bb0344ffe15fb74eb6a91128f08eac069f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을 맞이 '빡세일' 진행",
+   "desc": "G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이 외에ㄷ ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "http://www.seoulwire.com/news/articleView.html?idxno=674833",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "16ae7904e6ef204055c8c55acb66849c26eefbe8",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "‘찬바람 대비 쇼핑’… G마켓, 가을 맞이 ‘빡세일’ 진행",
+   "desc": "14일 G마켓은 ▲삼성전자 세탁기+건조기 세트 ▲유한킴벌리 하기스 기저귀 등을, 옥션은 ▲QLED TV ▲좋은느낌... 이 외에도 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등...",
+   "url": "https://www.kgnews.co.kr/news/article.html?no=868879",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f469e347696d902f8af4aa58e3a8255906c56f61",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션, '빡세일-가을쇼핑 득템' 프로모션 주요 할인 혜택은?",
+   "desc": "G마켓에서 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀'가, 옥션에서는 'QLED TV', '좋은느낌... 또한 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 24개 주요...",
+   "url": "http://www.newsworker.co.kr/news/articleView.html?idxno=398062",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "14807d266a00e572d1eae77b6e3c77709f0aac6b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션, 가을 맞이 '빡세일' 진행…환절기 인기 상품 총집합",
+   "desc": "삼성전자 세탁기·건조기 세트, 유한킴벌리 하기스 기저귀 등을 마련했다. 자연산 꽃게, 미니사과, 포기김치... 이 외에도 △삼성 △LG전자 △쿠첸 △AMD △규수방 △아망떼 등 주요 브랜드 상품을 확인할 수 있는 24개...",
+   "url": "https://www.etnews.com/20251014000147",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "0a7a783cf502375d74b4373447a550c7bd6872c2",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"온수매트부터 제철 먹거리까지\"…G마켓, 가을 맞이 '빡세일' 진행",
+   "desc": "14일(화), G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV... 이 외 삼성, LG전자, 쿠첸, AMD, 규수방, 아망떼, 유한킴벌리, 세타필, 빈폴, 지오다노 등 주요 브랜드 상품을 확인할 수...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1281635",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "cb92cd0365679be9e60dc7da3713192933939909",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"날씨 추워졌죠?\" G마켓, 가을 맞이 '빡세일' 진행",
+   "desc": "14일(화), G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV... 이 외, 삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요 브랜드...",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=522713",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "0aec2a68502c1cf35939722f92d39e1d281e2131",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션 '빡세일-가을쇼핑 득템' 행사 진행",
+   "desc": "G마켓은 삼성전자 세탁기+건조기 세트, 유한킴벌리 하기스 기저귀 등을, 옥션은 QLED TV, 좋은느낌 생리대... 이 밖에 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 24개...",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=340270",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "746efc2c0afeba796530a82631515b842abf0c87",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"인기 상품 할인가 판매\"…G마켓, 가을 맞이 '빡세일' 진행",
+   "desc": "14일, G마켓은 ‘삼성전자 세탁기·건조기 세트’, ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED TV’... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=198712",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "0f85d4d71d765df975b1510e65bee2c52a257065",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션 '빡세일-가을쇼핑 득템' 행사 열어, 매일 160개 특가딜 선보...",
+   "desc": "14일 G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이밖에도 삼성전자와 LG전자, 쿠첸, AMD, 규수방, 아망떼, 유한킴벌리, 세타필, 빈폴, 지오다노 등 주요 브랜드...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=415241",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "ca2bf4bd1eac86f3db8b47f7f144edd47e28fde0",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통가 레이더] \"2030이 이마트를 찾는 이유\"... 노브랜드, MZ 선호 아우...",
+   "desc": "스팀', LG전자 '로보킹 AI 올인원' 등으로, 구매 시 5년 A/S 연장보증서비스를 제공한다. 로봇청소기는 평균 A/S... 14일, G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=331954",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "b73149643f3a16521907ca76d6965990093f18b1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빡세일-가을쇼핑 득템' 프로모션 열어...환절기 상품 수요 겨냥",
+   "desc": "이날 G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀', 옥션은 'QLED TV', '좋은느낌... 삼성, LG전자, 쿠첸, AMD, 규수방 등 총 24개 브랜드관도 운영한다. G마켓은 전 고객에게 최대 6만 원까지 할인...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=782812",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "6509dfabdff25bf113545afc4ddba21ab952fef6",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"온수매트부터 제철 먹거리까지\" G마켓, 가을 맞이 '빡세일' 진행",
+   "desc": "14일, G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이 외 △삼성 △LG전자 △쿠첸 △AMD △규수방 △아망떼 △유한킴벌리 △세타필 △빈폴 △지오다노 등 주요...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=64763",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "0fec0bedb1f485fcdd54bc560701242a0b749631",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을철 인기 상품 ‘빡세일’ 진행…매일 160개 상품 특가 판매",
+   "desc": "14일에 G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV... 이밖에 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요 브랜드...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=77945",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "8e5c29e75d35e4f330fca9eca8751df0e50f32d4",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 인기 상품 최저가 ‘빡세일-가을쇼핑 득템’ 프로모션 진행",
+   "desc": "오늘(14일) G마켓은 ‘삼성전자 세탁기+건조기 세트’ ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED... 이외 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.socialvalue.kr/news/view/1065574030802695",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "38d1764591dbdd72bc1d01d2c4296fe5428abb61",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을 맞이 ‘빡세일’ 진행…인기 특가템 매일 160개씩 제안",
+   "desc": "14일 G마켓은 ‘삼성전자 세탁기+건조기 세트’, ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED TV’... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.dailian.co.kr/news/view/1559160/?sc=Naver",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f28499f4912399e59427e83bb3890c98482579ac",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을 시즌 맞아 전 카테고리 특가 '빡세일' 진행",
+   "desc": "14일, G마켓은 삼성전자 세탁기+건조기 세트, 유한킴벌리 하기스 기저귀 등을, 옥션은 QLED TV, 좋은느낌... 이 외에 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=233459",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "3223cc7fa232a6807951f69363365cd6e6ff0048",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"가을 쇼핑, 빡세게 간다\"…G마켓·옥션, 환절기 특가 '빡세일' 진행",
+   "desc": "14일에는 삼성전자 세탁기·건조기 세트, 하기스 기저귀, QLED TV 등이 특가로 판매된다. 또한 가을철 제철... 이 밖에 삼성, LG전자, 쿠첸, AMD, 세타필 등 24개 브랜드관을 운영하며, 행사 관련 상세 내용은 G마켓과 옥션...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=167853",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "52a8f8b7bd34f7e00cafa1a98bffe9d40589a29f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"삼성 '비스포크AI 세탁기+건조기 세트' 218만원대\" G마켓 '빡세일'",
+   "desc": "대표적으로 이달 14일 '삼성전자 비스포크 AI 오토오픈도어 세탁기+건조기 세트(쿠폰적용가 218만9000원)'와... 이외에도 삼성·LG전자·쿠첸·AMD·규수방·아망떼·유한킴벌리·세타필·빈폴·지오다노 등 주요 브랜드상품을...",
+   "url": "https://www.catchnews.kr/news/articleView.html?idxno=115334",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "쿠폰",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "55f0032ac94dfa354e05231b6b00fa974619fae9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을 맞이 '빡세일' 진행...최저가 도전 특가 선봬",
+   "desc": "이날 G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=407535",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "최저가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "ee2698673122a6d67ac353c01ac592c5425f5528",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "온수매트부터 제철 먹거리까지…G마켓, 가을 맞이 ‘빡세일’ 진행",
+   "desc": "14일 G마켓은 ‘삼성전자 세탁기+건조기 세트’, ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED TV’... 이외에도 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "http://theviewers.co.kr/View.aspx?No=3812938",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "fe3913c388a92eab300eaea56039640e47572568",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션, 가을맞이 ‘빡세일’ 돌입…“매일 160개 특가딜로 환절기...",
+   "desc": "14일에는 ▲삼성전자 세탁기·건조기 세트 ▲유한킴벌리 하기스 기저귀(이상 G마켓), ▲QLED TV ▲좋은느낌... 이 밖에도 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲세타필 ▲유한킴벌리 ▲빈폴 ▲지오다노 등 24개...",
+   "url": "https://www.viva100.com/article/20251014500098",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "d4434318a4194bde252466fe6af0fd7f3bf15d8d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을맞이 '빡세일' 진행",
+   "desc": "14일, G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이 외 △삼성 △LG전자 △쿠첸 △AMD △규수방 △아망떼 △유한킴벌리 △세타필 △빈폴 △지오다노 등 주요...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=99063",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "13512ec77fe8f0d454d64d5611f1459fda502bdb",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을 맞이 '빡세일'로 특가 쇼핑 전개",
+   "desc": "이날 G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등, 옥션은 'QLED TV', '좋은느낌... 이외에도 삼성, LG전자, 쿠첸, AMD, 규수방, 아망떼, 유한킴벌리, 세타필, 빈폴, 지오다노 등 주요 브랜드 상품을...",
+   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=42972",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "fe602c088b8766a57a3aa3692d514fa4bdb8af2a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 ‘빡세일’ 오픈...온수매트·꽃게·가을패션까지 총출동",
+   "desc": "14일(화), G마켓은 ‘삼성전자 세탁기+건조기 세트’, ‘유한킴벌리 하기스 기저귀’ 등을, 옥션은 ‘QLED TV’... 이 외, ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요...",
+   "url": "https://www.sportsseoul.com/news/read/1553253?ref=naver",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "596ff829083c5cb8d8690743b3bff30b737707b1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 가을맞이 '빡세일'...매일 160개 특가딜",
+   "desc": "G마켓은 '삼성전자 세탁기+건조기 세트', '유한킴벌리 하기스 기저귀' 등을, 옥션은 'QLED TV', '좋은느낌... 이외 ▲삼성 ▲LG전자 ▲쿠첸 ▲AMD ▲규수방 ▲아망떼 ▲유한킴벌리 ▲세타필 ▲빈폴 ▲지오다노 등 주요 브랜드...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=685003",
+   "published": "2025-10-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-10-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  }
+ ]
+}

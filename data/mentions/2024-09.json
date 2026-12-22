@@ -1,0 +1,58 @@
+{
+ "items": [
+  {
+   "id": "c11c73b46a970219068066a098a15b491499aa1a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "대구百 대백프라자, 창업 80주년 기념행사·가을 정기세일",
+   "desc": "여행상품변경가능), LG로봇청소기(2명·200만 원 상당), 삼성 플립6 스마트폰(3명), 정관장 건강 선물세트... 5% 상당의 사은증정을 비롯해 LG전자에서는 세탁기·건조기·의류청정기·청소기·에어컨 팝업 매장을 지역...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4020703",
+   "published": "2024-09-29",
+   "firstSeen": "2026-12-22",
+   "date": "2024-09-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "팝업"
+   ],
+   "promo": [
+    "증정",
+    "세일",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7e6828b836a0e692a0f7205f009337759408a01e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[POP!유통가] SPC삼립, 상생펀드 280억 원 규모 확대...협력사 지원 강화...",
+   "desc": "CLS는 지난 9일 경기도 화성시 소재 양로원 성녀 루이제의 집을 방문해 삼성전자 세탁기, LG전자 건조기... 700세트를 전달했다. 전달식에 앞서 CJ프레시웨이 임직원 등은 각각의 상품들을 하나의 꾸러미로 포장하는...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=65340",
+   "published": "2024-09-10",
+   "firstSeen": "2026-12-22",
+   "date": "2024-09-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

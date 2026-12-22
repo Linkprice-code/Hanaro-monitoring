@@ -1,5 +1,130 @@
 [
  {
+  "runAt": "2026-12-22T11:29:33.525+09:00",
+  "date": "2026-12-22",
+  "trigger": "workflow_dispatch",
+  "durationMs": 614592,
+  "summary": {
+   "ok": 16,
+   "skipped": 0,
+   "error": 0
+  },
+  "results": [
+   {
+    "collector": "naver_news",
+    "brand": "hanaro",
+    "status": "ok",
+    "count": 0,
+    "message": "검색어 6개 · 5085건 중 조건 일치 0건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 5개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hanaro",
+    "status": "ok",
+    "count": 1143,
+    "message": "검색어 6개 · 6000건 중 조건 일치 2832건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 6개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hanaro",
+    "status": "ok",
+    "count": 183,
+    "message": "검색어 6개 · 6000건 중 조건 일치 434건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 6개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "hoesan",
+    "status": "ok",
+    "count": 1,
+    "message": "검색어 5개 · 127건 중 조건 일치 2건(검색어 간 중복 포함) (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hoesan",
+    "status": "ok",
+    "count": 1381,
+    "message": "검색어 5개 · 5000건 중 조건 일치 4747건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 5개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hoesan",
+    "status": "ok",
+    "count": 179,
+    "message": "검색어 5개 · 1025건 중 조건 일치 738건(검색어 간 중복 포함) (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "lge",
+    "status": "ok",
+    "count": 3074,
+    "message": "검색어 4개 · 4000건 중 조건 일치 3745건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "lge",
+    "status": "ok",
+    "count": 1413,
+    "message": "검색어 4개 · 4000건 중 조건 일치 2100건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "lge",
+    "status": "ok",
+    "count": 1200,
+    "message": "검색어 4개 · 4000건 중 조건 일치 1805건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "daemyung",
+    "status": "ok",
+    "count": 6,
+    "message": "검색어 5개 · 826건 중 조건 일치 10건(검색어 간 중복 포함) (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "daemyung",
+    "status": "ok",
+    "count": 1057,
+    "message": "검색어 5개 · 5000건 중 조건 일치 2461건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 5개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "daemyung",
+    "status": "ok",
+    "count": 258,
+    "message": "검색어 5개 · 4776건 중 조건 일치 460건(검색어 간 중복 포함) · 1,000건 한도에 걸린 검색어 3개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "hanaro",
+    "status": "ok",
+    "count": 3,
+    "message": "'삼성하나로' 최근 26주 클릭 지수(최고 0.9901)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "hoesan",
+    "status": "ok",
+    "count": 3,
+    "message": "'회산디지털' 최근 26주 클릭 지수(최고 0.9901)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "lge",
+    "status": "ok",
+    "count": 26,
+    "message": "'LG전자' 최근 26주 클릭 지수(최고 100)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "daemyung",
+    "status": "ok",
+    "count": 4,
+    "message": "'대명유통' 최근 26주 클릭 지수(최고 1.9802)"
+   }
+  ]
+ },
+ {
   "runAt": "2026-12-22T11:02:30.443+09:00",
   "date": "2026-12-22",
   "trigger": "workflow_dispatch",

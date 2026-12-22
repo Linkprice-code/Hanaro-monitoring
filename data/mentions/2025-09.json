@@ -1,0 +1,86 @@
+{
+ "items": [
+  {
+   "id": "981e5bde3dfa78c116e97fb6faf510c4217eb0bc",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[재계는 지금] SKT, 추석 전 1330억 협력사 대금 조기 지급 外",
+   "desc": "신제품은 ▲LG 트롬 AI 세탁기(25kg) ▲LG 트롬 AI 건조기(25kg) ▲LG 트롬 AI 오브제컬렉션 워시타워(세탁·건조... 시그니처 세트 ▲CU 모바일 상품권 3만원 ▲치킨 교환권(BHC), ▲250억 또는 25억 골드(게임 머니) 등의 이벤트...",
+   "url": "https://dealsite.co.kr/articles/149078",
+   "published": "2025-09-30",
+   "firstSeen": "2026-12-22",
+   "date": "2025-09-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트",
+    "상품권"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "61b20b46f06039ae779f39ed27af876cc8003faf",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[韓中 세탁기 전쟁] 파나소닉·히타치 등 ‘각양각색’ 마케팅···자리...",
+   "desc": "삼성·LG전자 등 한국 기업들은 아직까지 일본에서 자리를 잡지 못하고 있다. 21일 업계에 따르면... 파나소닉 세탁기 및 건조기 'ALPHA 세트'가 최근 '2025년 레드닷 어워드' 제품 디자인 부문에서 '베스트 오브 더 베스트...",
+   "url": "https://www.ekn.kr/web/view.php?key=20250922029048969",
+   "published": "2025-09-22",
+   "firstSeen": "2026-12-22",
+   "date": "2025-09-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "50e103e9b964255b519c67949b5a01634148be8f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 희망퇴직 실시‥2분기에 TV 임원 3분의 1 줄었다",
+   "desc": "LG(29.7%)를 넘어섰다. 단순 가격 공세에 그치지 않고 기술력에서도 빠른 추격이 이뤄지고 있다는 평가다. 미국의 고율 관세도 부담이다. 트럼프 정부는 철강·알루미늄에 50% 관세를 부과하며, 냉장고·세탁기·건조기 등...",
+   "url": "https://view.asiae.co.kr/article/2025091616235085004",
+   "published": "2025-09-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-09-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

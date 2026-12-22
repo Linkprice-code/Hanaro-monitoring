@@ -1,0 +1,133 @@
+{
+ "items": [
+  {
+   "id": "f98d4be1e016adeacadaae4e9cc5a4cbc6e01983",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[브리프] LG전자 롯데백화점 신세계백화점 현대백화점 BGF 세븐일레븐 外",
+   "desc": "공간인 'LG 런드리 라운지'를 열었다. 이 공간에는 상업용 세탁기 16대와 건조기 24대를 비롯해 올레드 TV... ■ 신세계백화점, 30일부터 설 선물세트 본판매 돌입 신세계백화점 강남점 특설행사장에서 모델들이 설...",
+   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=347849",
+   "published": "2026-01-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-01-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7ebfcd9685b9a088199fbd01cbd5dfc9078dab1a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 베스트샵 안성점, 개점 18주년 기념 고객 감사 SALE 진행",
+   "desc": "세탁기, 건조기, 스타일러, 냉장고, 공기청정기 등 혼수 및 입주 가전을 중심으로 한 패키지 상담이 가능하며... 냄비 세트, 식기류 등 실생활 활용도가 높은 사은품을 선택할 수 있어 고객 만족도를 높였다. LG전자...",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1047444",
+   "published": "2026-01-23",
+   "firstSeen": "2026-12-22",
+   "date": "2026-01-23",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2d8750ae983c9a6e9f53d9a9169b8a8b992c9c9f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 베스트샵 안성점, 개점 18주년 기념 고객 감사 SALE 진행",
+   "desc": "세탁기, 건조기, 스타일러, 냉장고, 공기청정기 등 혼수 및 입주 가전을 중심으로 한 패키지 상담이 가능하며... 구매 금액에 따라 주방용품, 냄비 세트, 식기류 등 실생활 활용도가 높은 사은품을 선택할 수 있다\"며 \"18년...",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=233784",
+   "published": "2026-01-23",
+   "firstSeen": "2026-12-22",
+   "date": "2026-01-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7dd05b1bfadfd5225bcbc20683bf993e680afc24",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "광주 LG전자베스트샵 학동본점,신년세일 '광주혼수가전 구매부터 가전구...",
+   "desc": "냉장고, 세탁기, 건조기, TV 등 주요 가전을 동시에 구매하는 고객을 위한 다품목 동시 구매 혜택도 마련됐다. 다품목 계약 시 최대 500만 원 상당의 추가 혜택이 제공돼, 혼수가전 준비 비용을 실질적으로 낮출 수 있다. LG전...",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1047311",
+   "published": "2026-01-22",
+   "firstSeen": "2026-12-22",
+   "date": "2026-01-22",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1db548ed10a3d31c4c3d53c6d0cf0e2e1c13333b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통가 레이더] \"올해는 건강해질거야\"... GS25, 새해 일주일 매출 살펴...",
+   "desc": "Top-Fit(세탁기 25kg+건조기 20kg)' 280만원, LG전자 '올레드 TV (65형)' 259만원, '트롬 드럼 세탁기(24kg)' 149만원... 키친툴 세트 등으로 구성됐다. 특히 쿡플레이트는 그릇처럼 보이지만 모든 열원에서 사용할 수 있어...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=335111",
+   "published": "2026-01-05",
+   "firstSeen": "2026-12-22",
+   "date": "2026-01-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

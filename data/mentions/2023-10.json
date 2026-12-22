@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "id": "7cb8468c222e93c0e4bebd8da38a00a7a67d381e",
+   "brand": "daemyung",
+   "source": "naver_news",
+   "title": "이사·혼수철 LG·하이마트 '짝퉁 쇼핑몰' 주의보",
+   "desc": "사이트 하단에 대명유통의 사업자 정보와 인증마크를 그대로 도용해 사이트를 운영했다. 이 외에도 롯데하이마트, 전자랜드, 이마트 가전 등 상호를 도용한 사칭 사이트가 적발되기도 했다. 센터는 “오픈마켓에서 결제...",
+   "url": "https://www.etnews.com/20231013000194",
+   "published": "2023-10-15",
+   "firstSeen": "2026-12-22",
+   "date": "2023-10-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "groups": []
+  }
+ ]
+}

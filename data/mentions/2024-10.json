@@ -1,0 +1,113 @@
+{
+ "items": [
+  {
+   "id": "d1ec1896c4f9fdbb0f5fdf63fc5c6120a249e90b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 ‘가전 포커스위크’ 개최, 삼성전자 LG전자 다이슨 최대 59% 할인",
+   "desc": "7일 G마켓에서는 로보락 큐레보 프로 로봇청소기, 삼성 비스포크 4도어 대용량(905L), 삼성 비스포크 그랑데 인공지능(AI) 세탁기 건조기 세트, 삼성 비스포크 제트 무선청소기, LG 프라엘 인텐시브 멀티케어 BLP1 등을...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=368043",
+   "published": "2024-10-07",
+   "firstSeen": "2026-12-22",
+   "date": "2024-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "그랑데"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "7defae5c0200d2bcfeb069110685f171a6b6e0af",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, ‘가전 포커스위크’ 진행···\"최대 59% 할인\"",
+   "desc": "그랑데AI 세탁기 건조기 세트' 등을 선보인다. 옥션은 '블랙홀더킹 음식물처리기 분쇄기'와 '삼성 뚜껑형 김치냉장고 202L', '경동나비엔 숙면 DC 카폰매트' 등을 준비했다.삼성전자와 LG전자는 패키지 구매 시 혜택을...",
+   "url": "https://www.asiatoday.co.kr/view.php?key=20241007010002791",
+   "published": "2024-10-07",
+   "firstSeen": "2026-12-22",
+   "date": "2024-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "그랑데"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "43bb9d2be262eee653caa93ecc208fda9f89262e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, ‘가전 포커스위크’ …인기 가전 최대 반값",
+   "desc": "매일 달라지는 ‘투데이 핫딜’ 코너에서는 △로보락 QRevo Pro 로봇청소기 △삼성 비스포크 4도어 대용량 905L △삼성 비스포크 그랑데AI 세탁기 건조기 세트 등을 최저가에 판매한다. 삼성전자와 LG전자는 패키지로...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202410070850583830559",
+   "published": "2024-10-07",
+   "firstSeen": "2026-12-22",
+   "date": "2024-10-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "그랑데"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "c47682dc74510486dcf1eabd28245650c573ad33",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "구독이 대세...가전, '풀소유'가고 '무소유'온다",
+   "desc": "삼성전자와 LG전자 모두 세탁기와 건조기를 합친 올인원 세탁기를 출시했다. 세탁기와 건조기 총 2대를 상하 또는 좌우로 놓던 '세트'제품을 하나로 합치며 기존에 차지하던 공간 크기를 크게 줄였다. 또 다른 업계...",
+   "url": "http://news.mt.co.kr/mtview.php?no=2024100416115729473",
+   "published": "2024-10-05",
+   "firstSeen": "2026-12-22",
+   "date": "2024-10-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "구독"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "items": [
+  {
+   "id": "6c0a2547d44f2ca8f392bfab31cf0659f4d35006",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 국내 선호 가전은 냉장고·세탁기·OLED TV…\"비싸도 오래 쓰는 ...",
+   "desc": "보니 LG 제품을 고려하게 됐다\"고 말했다. 또 다른 가전 매장 관계자는 \"건조기와 세탁기 세트 구매가 최근 몇 년 사이 크게 늘었고, 특히 대용량 제품을 선호하는 소비자가 많다\"며 \"가격이 높아도 교체 주기가 긴...",
+   "url": "https://www.abcn.kr/news/articleView.html?idxno=87456",
+   "published": "2026-04-14",
+   "firstSeen": "2026-12-22",
+   "date": "2026-04-14",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "cc67d6ef4ab307cf9bf3e9223c7f2d1ac9d74572",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통가 레이더] 프로야구 역대급 인기... CJ온스타일, KBO 굿즈 나흘만...",
+   "desc": "이 기세를 몰아 유병재 라방에선 17%까지 할인되는 한정판매 패키지 세트를 선보이는데요. KBO 리그의... 해당 패키지에는 LG전자 65인치 울트라HD TV, 삼성전자 825L 냉장고, 삼성전자 19kg 세탁기, 일코 미니 건조기, 아낙...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=339176",
+   "published": "2026-04-13",
+   "firstSeen": "2026-12-22",
+   "date": "2026-04-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "한정판"
+   ],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2386918de6ef79db94507db7c86e95c775108ebd",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[Daily New유통] LF, BAT로스만스, 롯데아울렛 外",
+   "desc": "해당 패키지에는 LG전자 65인치 울트라HD TV, 삼성전자 825L 냉장고, 삼성전자 19kg 세탁기, 일코 미니 건조기... ‘일상 속 우승 기원’을 콘셉트로 기획된 이번 굿즈는 텀블러·스트로우 커버 세트부터 타월키링, 핸드타월...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/04/13/2026041300022.html",
+   "published": "2026-04-13",
+   "firstSeen": "2026-12-22",
+   "date": "2026-04-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

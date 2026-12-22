@@ -1,0 +1,27 @@
+{
+ "items": [
+  {
+   "id": "6f0cea2195e5ee940455fb6b086a5c7ee057e48f",
+   "brand": "daemyung",
+   "source": "naver_news",
+   "title": "[대한민국 전자 新 유통여지도](15)대구 상권",
+   "desc": "인구 250만명이 살고 있는 대구의 가전시장은 대형 할인점 및 백화점에다 한강 이남의 최대 가전유통단지인... ◆LG전자 대명유통점 ‘판매에 집착하기보다는 고객에게 베푸는 이벤트를… ’ 대구의 최고 상권 달서구...",
+   "url": "http://www.etnews.co.kr/news/detail.html?id=200701240040",
+   "published": "2007-01-25",
+   "firstSeen": "2026-12-22",
+   "date": "2007-01-25",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "할인",
+    "이벤트"
+   ],
+   "products": [],
+   "groups": []
+  }
+ ]
+}

@@ -1,0 +1,1394 @@
+{
+ "items": [
+  {
+   "id": "fe9473fbc84b6ba08d655e28a0cc659c74867e1b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 전국 베스트샵서 '설맞이 선물대전' 연다",
+   "desc": "다음 달 3일까지 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기... 구매 금액대에 따라 에어프라이어, 믹서기 등 소형 주방가전을 비롯해 식기세트, 조리도구 등 사은품도...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=315744",
+   "published": "2025-01-29",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "acd2ea11430fed87b3bad2394f88eda05d4d0654",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 전국 베스트샵서 ‘설맞이 선물대전’ 연다",
+   "desc": "내달 3일까지 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기... 구매 금액대에 따라 에어프라이어, 믹서기 등 소형 주방가전을 비롯해 식기세트, 조리도구 등 사은품도 추가...",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000065300",
+   "published": "2025-01-19",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "198891b89ec79f84503f91b5752ae9bb1abe4926",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 설맞이 선물대전 실시···할인·캐시백 등 풍성한 혜택",
+   "desc": "내달 3일까지 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기... 구매 금액대에 따라 에어프라이어, 믹서기 등 소형 주방가전을 비롯해 식기세트, 조리도구 등 사은품도 추가...",
+   "url": "https://www.cnet.co.kr/view/?no=20250118194843",
+   "published": "2025-01-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "사은품",
+    "캐시백"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "078ab94bb2894cd688b5b325b3f939c7014731ff",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 베스트샵서 '설맞이 선물대전' 실시",
+   "desc": "LG전자는 설 명절을 앞두고 ;설맞이 선물대전;을 실시한다고 18일 밝혔다. 다음달 3일까지 전국 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기, 정수기 등 26개 제품군을 2개...",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=335827",
+   "published": "2025-01-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1a7b90ec5691354255613d73935f18d4ca28e39d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 전국 베스트샵서 '설맞이 선물대전' 실시",
+   "desc": "LG전자가 설 명절을 앞두고 '설맞이 선물대전'을 실시한다고 18일 밝혔다. 다음달 3일까지 전국 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기, 정수기 등 26개 제품군을 2개...",
+   "url": "http://www.inews24.com/view/1805549",
+   "published": "2025-01-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "475489fe5155ad2b7195df5dedae392730f78d90",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 전국 베스트샵서 '설맞이 선물대전' 연다…최대 780만원 캐시백",
+   "desc": "우선 내달 3일까지 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기... 구매 금액대에 따라 에어프라이어, 믹서기 등 소형 주방가전을 비롯해 식기세트, 조리도구 등 사은품도...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=803136",
+   "published": "2025-01-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품",
+    "캐시백"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "08d4ec31f09cf35381509b1121a33bd257d63896",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 전국 베스트샵서 '설맞이 선물대전' 연다",
+   "desc": "내달 3일까지 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기... 구매 금액대에 따라 에어프라이어, 믹서기 등 소형 주방가전을 비롯해 식기세트, 조리도구 등 사은품도 추가...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=63068",
+   "published": "2025-01-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "40d2fa421482a265cb76e22f394edf44bf67e711",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 베스트샵, 내달 3일까지 구독∙구매 시 최대 780만원 혜택",
+   "desc": "우선 내달 3일까지 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기... 구매 금액대에 따라 에어프라이어, 믹서기 등 소형 주방가전을 비롯해 식기세트, 조리도구 등 사은품도 추가...",
+   "url": "http://www.segyebiz.com/newsView/20250118505523?OutUrl=naver",
+   "published": "2025-01-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "구독"
+   ],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c92570e33d3bb8a3577c28ce7cb198aa6d5a741c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 전국 베스트샵서 '설 선물대전'...최대 780만원 혜택",
+   "desc": "내달 3일까지 베스트샵에서 TV, 모니터, 냉장고, 세탁기, 건조기, 스타일러, 공기청정기, 식기세척기... 구매 금액대에 따라 에어프라이어, 믹서기 등 소형 주방가전을 비롯해 식기세트, 조리도구 등 사은품도 추가...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=612702",
+   "published": "2025-01-18",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "291fc9c21d1ba44f957a44560bf1672b1400d8db",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[디지털 바운스] \"가장 훌륭하다\"…LG, AI홈 허브·올레드 TV로 전세계 홀...",
+   "desc": "LG전자의 프리미엄 LCD TV인 QNED TV, LG 시그니처 냉장고, LG 시그니처 전자레인지, LG 시그니처 29인치 세탁기와 건조기 세트 등도 각광을 받았다. LG전자 관계자는 \"지난해 CES 2024에서 AI를 공감지능(Affectionate...",
+   "url": "http://www.wikileaks-kr.org/news/articleView.html?idxno=162562",
+   "published": "2025-01-14",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-14",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a71d88ea54990f717d0bce95063d8dd81936dd7b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "美 라스베이거스 ‘핫플’ 장식한 LG전자 사이니지…B2B 디스플레이 사...",
+   "desc": "미국 시장조사 업체 트랙라인에 따르면 지난해 세탁기를 구매한 미국 소비자 중 약 23%가 적층형 세탁기·건조기 세트를 구매한 것으로 조사됐다. LG 워시타워는 이 구조 제품 중 가장 진화한 제품으로, 워시타워의...",
+   "url": "http://www.segye.com/newsView/20250113520574?OutUrl=naver",
+   "published": "2025-01-13",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "99b7fb4228ad5fab6974bc920f2aeea370812df9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 '올레드 TV', 해외 유력 매체로부터 최고 제품 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT매체 '트러스티드리뷰(Trusted Reviews)'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)...",
+   "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=207055",
+   "published": "2025-01-13",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-13",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "0807c4581148afd8d7351504635c566f8d2e5c07",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 올레드 TV, CES 2025서 글로벌 매체들 '최고 제품' 극찬 쏟아내",
+   "desc": "영국 IT 매체 트러스티드리뷰는 LG 시그니처 29인치 세탁기와 건조기 세트를 'Best in Show CES 2025'로 선정했다. 이 밖에도 이동형 AI홈 허브와 스탠드 조명 디자인을 적용한 LG 틔운 콘셉트 제품 등 혁신...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=278655",
+   "published": "2025-01-13",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-13",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "395890956d47f8a79f62f57fa73198aea75ca271",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] “미국 소비자 원픽은 ‘LG’”…LG전자, ‘AI 코어테크’ 앞...",
+   "desc": "= LG전자가 핵심 부품 기술력 ‘코어테크’에 ‘공감지능(AI)’을 더한 ‘AI 코어테크’를 앞세워 프리미엄... 2023년 한해 동안 세탁기를 구매한 소비자 중 약 23%가 적층형 세탁기·건조기 세트를 구매했다. 대부분의...",
+   "url": "https://www.ceoscoredaily.com/page/view/2025011009491753780",
+   "published": "2025-01-13",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-13",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "baf4aae796e1de547e52691dedd829c0ee2db06c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 가전 20년 내공…미국서 경쟁력 '너끈'[CES 2025]",
+   "desc": "LG 워시타워 판매량은 2023년에 2021년보다 15% 이상 늘어나는 등 지속 성장 중이다. 미국 시장조사 업체 트랙라인에 따르면 지난 2023년 한 해 동안 세탁기를 구매한 소비자 중 23%가 적층형 세탁기·건조기 세트를...",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=256301",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "744c504fec774dbcf81f5f0eabc5530102bf1022",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 미국서 브랜드 파워 인정…'코어테크'로 현지 공략",
+   "desc": "미국 시장조사 업체 트랙라인에 따르면 2023년 세탁기를 구매한 소비자 중 약 23%가 적층형 세탁기·건조기 세트를 구매한 것으로 조사됐습니다. LG 워시타워는 이런 적층형 가운데 가장 진화한 혁신제품으로, 2020년...",
+   "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005441441",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품"
+   ],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "3cc0f92a2b513843d5b8f16ee5a4fb901e0e8c2b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "'가전은 LG' 세계서 통하네…美 유통채널 명당 차지[CES 현장]",
+   "desc": "미국 시장조사 업체 트랙라인에 따르면 미국에서도 2023년 한 해 동안 세탁기를 구매한 소비자 중 약 23%가 적층형 세탁기·건조기 세트를 구매했다. 미국 시장에서 LG 워시타워 판매량은 2023년에 2021년보다 15% 이상...",
+   "url": "https://www.news1.kr/industry/general-industry/5658256",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "652c0c31a0c446341264ef63c18c68ac7712803f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 가전 20년 내공…미국서 경쟁력 '너끈'[CES 2025]",
+   "desc": "LG 워시타워 판매량은 2023년에 2021년보다 15% 이상 늘어나는 등 지속 성장 중이다. 미국 시장조사 업체 트랙라인에 따르면 지난 2023년 한 해 동안 세탁기를 구매한 소비자 중 23%가 적층형 세탁기·건조기 세트를...",
+   "url": "https://www.newsis.com/view/NISX20250110_0003028308",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "fb6ef9d74e1f125605fbe113106840af1d437ac2",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "“LG전자, 이정도였어? 美 가전매장 가보니 존재감 '무섭네' [CES 2025]",
+   "desc": "이투데이=이수진 기자 | 라스베이거스 ‘로우스’ LG전자 제품 인기 에너지스타 인증 제품 등 강조... 2023년 한 해 동안 세탁기를 구매한 소비자 중 약 23%가 적층형 세탁기·건조기 세트를 구매했다. 대부분의 가정에서...",
+   "url": "https://www.etoday.co.kr/news/view/2436742",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "4c812bb2cc76b40afb025b2e815d42cbfd00ba20",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "美 가전매장 '명당' 차지한 LG 세탁기…'코어테크'로 현지 공략",
+   "desc": "세탁기·건조기 세트를 구매한 것으로 조사됐다. 대부분의 가정에서 세탁기, 건조기를 병렬형으로 나란히 옆으로 설치하던 미국 가정에서도 5명 중 1명 이상이 적층형 구조를 선택한 것이다. LG 워시타워는 이런 적층형...",
+   "url": "https://www.yna.co.kr/view/AKR20250111018400003?input=1195m",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "c6d6b97bec62a31afda0811021b7320debba3b5e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[르포]美가전 매장서 '캡' 자리 차지한 LG전자 가전은 뭘까",
+   "desc": "미국 시장조사업체 트랙라인에 따르며 2023년 한 해 동안 세탁기를 구매한 소비자 중 23%가 적층형 세탁기·건조기 세트를 구매했다. 또 미국 시장에서 2023년 LG 워시타워 판매량은 2년 전인 2021년보다 15% 이상 늘었다....",
+   "url": "http://news.mt.co.kr/mtview.php?no=2025011206021615969",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f0b52b673a9aa3078c972072f3270c66a59378eb",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG 올레드 TV, CES 2025서 해외 유력매체 극찬 이어져",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰(Trusted Reviews)'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "https://zdnet.co.kr/view/?no=20250112093715",
+   "published": "2025-01-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-12",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f5c1aab0ec2eeffd5016b819cca1609e915c8b45",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] 英·美 매체들, 2025년형 'LG 올레드 TV'에 릴레이 호평",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이 밖에 LG전자 이동형 AI홈 허브 'Q9'은 CES 2025 공식 소식지 'CES 데일리'가 선정한 '새롭고...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=62781",
+   "published": "2025-01-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-11",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "99969e8db864feb023872f7f1ab684ad23b28648",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "해외매체 사로잡은 LG 올레드 TV…CES '최고 제품'",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이 밖에 LG전자 이동형 AI홈 허브 'Q9'은 CES 2025 공식 소식지 'CES 데일리'가 선정한 '새롭고...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202501100163",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c72aae652232cec5a9c909702c7fe188a807b698",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES2025]LG 올레드 TV, 해외 매체들 최고 제품으로 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰(Trusted Reviews)가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이외 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는...",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=735657",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "720e044963fa8f6ebd5211b3148d3f85d4fd0b45",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG 올레드 TV, 해외 유력 매체서 호평 잇달아",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰가 선정한 올해 CES 최고의 제품에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명 Q9)는 CES 2025 공식 소식지 'CES 데일리'가...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=679857",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "70dc5b7721f06fc7fd61c02344b90e28241ff4ee",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 '올레드 TV', 해외 매체서 '최고 제품' 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰가 선정한 올해 CES 최고의 제품에 올랐다. 또 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES 2025 공식 소식지 CES 데일리가 선정한...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=255659",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1c6889bd0ee951b93867dd4c995710ce7180a1c6",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "해외 매체들, LG 올레드 TV \"CES 2025 최고 제품\"",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드 리뷰가 선정한 올해 CES 최고의 제품에 올랐다. 이외에도 LG전자의 이동형 AI홈 허브는 CES 2025 공식 소식지 'CES 데일리'가 선정한 '새롭고...",
+   "url": "http://www.inews24.com/view/1802923",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "5fe254f5265d0da9c3205819d0819706cf555c98",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG전자 올레드 TV, 해외 유력 매체서 최고 제품 평가",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰가 선정한 올해 CES 최고의 제품에 올랐다. LG전자의 신개념 가전도 외신의 호평을 받았다. 미국 디자인 전문매체 얀코디자인은...",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=780444",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "d0967730050fecf80e9964f54c8ac662fb9cff4c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG 올레드 TV, 해외 유력 매체 호평…\"가장 훌륭\"",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이외에도 LG전자의 이동형 AI홈 허브(Q9)는 CES 2025 공식 소식지 'CES 데일리'가 선정한...",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=314401",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1e93907207724f045b2404a4bbd0bab758cf4c0d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG 올레드 TV, 해외 유력 매체로부터 최고 제품 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 <트러스티드리뷰(Trusted Reviews)>가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=169700",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "373090138f2f74d3daec384c26c25d6a7885b12e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, CES2025서 'LG 올레드 TV' 극찬 받아",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰(Trusted Reviews)'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(Q9)는 CES 2025...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=71422",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "ccc99660585566940019f9678840e0e55b4200cb",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 총 108개 어워드 수상...‘LG 올레드 TV’ 호평 [CES 2025]",
+   "desc": "이밖에도 외신들은 LG 시그니처 29인치 세탁기와 건조기 세트, AI홈 허브(프로젝트명: Q9), 스탠드 조명 디자인 ‘틔운’ 등의 제품을 최고 제품으로 선정했다.",
+   "url": "https://www.kukinews.com/article/view/kuk202501100127",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "e5d4e45e7fc4fcd5e667ebbee122e80b9b42e08f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG 올레드 '최고의 TV' 선정, 108개 어워드 수상",
+   "desc": "또한, LG 시그니처 세탁기와 건조기 세트는 영국 <트러스티드리뷰(Trusted Reviews)>가 선정한 '올해의 CES 최고의 제품'에 이름을 올렸다. 이 외에도 LG전자의 이동형 AI홈 허브, 스탠드 조명 디자인을 적용한 LG...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=230878",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2e4ed1422cb3511bc9503c9b1777b7957c4d752f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG전자, 삼성SDI, LS, SK하이닉스",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰(Trusted Reviews)가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES...",
+   "url": "https://www.asiatime.co.kr/article/20250110500280",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "19fcd0595fe3d4f13fd5f84101c8b4dfc7fe336b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG 올레드 TV, 해외 유력 매체들로부터 최고 제품 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰(Trusted Reviews)가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "https://www.smarttoday.co.kr/news/articleView.html?idxno=69738",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "4698753b76fb4b723638a884accd9d22d598d14f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG 올레드 TV, 외신 사로잡았다... '최고 제품' 호평",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다.이 밖에 LG전자 이동형 AI홈 허브 'Q9'은 CES 2025 공식 소식지 'CES 데일리'가 선정한 '새롭고...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=801805",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "634fee489794637f2a67f4ecc33698d65abd19b4",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG 올레드 TV, CES 최고 제품 등극...\"올해도 왕좌 유지\"",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이 밖에 LG전자 이동형 AI홈 허브 'Q9'은 CES 2025 공식 소식지 'CES 데일리'가 선정한 '새롭고...",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=11424",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "8333f6dd0ce3ca84ee79269fb7875e0fe5e3f1fc",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] 극찬 받은 'LG 올레드 TV'",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 <트러스티드리뷰(Trusted Reviews)>가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "http://www.issuenbiz.com/news/articleView.html?idxno=54339",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2199be4017ad1036976411c974d3ae4438ec95ab",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG '올레드 TV', 해외 유력 매체서 잇따라 최고 제품 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰(Trusted Reviews)'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "https://www.newspim.com/news/view/20250110000668",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a015a3cbb6e03a0d684a57d7c02bf7343086b9ee",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG 올레드 TV, CES 2025서 잇단 최고 제품 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 오르기도 했다. 이밖에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1168775",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "05bf305120e4c82c3dd8f9d1f77ca253b6fad670",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] \"올해도 왕좌 유지\"…CES 최고 제품에 'LG 올레드 TV'",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이 밖에 LG전자 이동형 AI홈 허브 'Q9'은 CES 2025 공식 소식지 'CES 데일리'가 선정한 '새롭고...",
+   "url": "https://www.yna.co.kr/view/AKR20250110105200003?input=1195m",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1b4b696b7147b875f8999fd5ea4bbeac8bdeef8c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] \"훌륭한 제품\" 해외매체 사로잡은 'LG 올레드 TV'",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES 2025 공식 소식지 'CES 데일리...",
+   "url": "https://mydaily.co.kr/page/view/2025011015155420876",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "41537afe84e93ec74769712a48fb3b640029ca3a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG전자 '올레드 TV', 해외 유력 매체 최고 제품 잇달아 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브는 CES 2025 공식 소식지 'CES...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2077088",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "10dcc8489d9a401e627e0d1d10c9004a52d78346",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "해외매체 사로잡은 LG 올레드 TV…'최고 제품' 릴레이[CES 2025]",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명 Q9)는 CES 2025 공식 소식지 'CES 데일리'가...",
+   "url": "https://www.news1.kr/industry/general-industry/5657478",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "36850dd4fa3562118469a85204821b25e2b9e523",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG전자 'LG 올레드 TV', 해외서 호평....\"OLED TV중 가장 훌륭...",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰(Trusted Reviews)'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=729578",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "8fd54804dffcc60fda20c3d3a8dd2ad626c0e25e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES '25] 'LG 올레드 TV' 극찬…해외 유력 매체 \"가장 훌륭한 제품\"",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES 2025 공식 소식지 'CES 데일리...",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1648292",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1ddb35bdc4298d23d5c77a585f27cc99a73f8eb8",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] CES서 호평 받은 LG 올레드 TV…냉장고 등 가전도 ‘주목’",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국 IT 매체 트러스티드리뷰(Trusted Reviews)가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)...",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000064867",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c58bd6301530bdec8e7ab30361ff716773897786",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG 올레드 TV, CES 2025서 해외 유력 매체들에 최고 제품에 잇따라 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 <트러스티드리뷰(Trusted Reviews)>가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=234593",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "30f4713c4cd956cf11aff3ba7f5cd54a875fde5e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES2025] 글로벌 매료시킨 LG産 '올레드 TV', 최고 제품 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰가 선정한 올해 CES 최고의 제품에 올랐다. 이 밖에 LG전자 이동형 AI홈 허브 'Q9'은 CES 2025 공식 소식지 'CES 데일리'가 선정한 '새롭고...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2224071",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a9004141e02fec67daf28455777bb0ef3c161a5c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] LG 올레드 TV, 해외 유력 매체들로부터 찬사 이어져",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰가 선정한 올해 CES 최고의 제품에 올랐다. 이외에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES 2025 공식 소식지 'CES 데일리'가...",
+   "url": "http://www.thelec.kr/news/articleView.html?idxno=32248",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "5c0f3c8e3da10dda9f13a1fc7817702a920b1b28",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG 올레드 TV, CES서 해외 유력 매체들에 최고 제품 선정",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'(Trusted Reviews)가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=78608",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "45e94a4e52c20356c4558a62b1725a0079760c12",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG '올레드 TV', 해외 유력 매체서 극찬…\"가장 훌륭하다\"[CES2025]",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰가 선정한 올해 CES 최고의 제품에 올랐다. 이 외에도 LG전자의 이동형 인공지능(AI)홈 허브(프로젝트명: Q9)는 CES 2025 공식 소식지...",
+   "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02538726642036408",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "ab86dbce369a6558243afc4f6f7d95a3552eafcf",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[CES 2025] \"모든 OLED TV 중에서 가장 훌륭\"…美서 극찬 받은 'LG 올레드...",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰(Trusted Reviews)'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 인공지능(AI)홈 허브...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=218834",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2da192b2304c62dc3b1e8eaec88e6510b1c83f06",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "CES 2025서 극찬 받은 'LG 올레드 TV'",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 '트러스티드리뷰'가 선정한 올해 CES 최고의 제품(Best in Show CES 2025)에 올랐다. 이 외에도 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES 2025 공식...",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=74982",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "231f301d998bc48a35a9e14a7dc7a2e1efe0a94f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, CES 2025서 ‘LG 올레드 TV’ 극찬 받아",
+   "desc": "LG 시그니처 29인치 세탁기와 건조기 세트는 영국의 IT 매체 트러스티드리뷰(Trusted Reviews)가 선정한 올해 CES 최고의 제품에 올랐다. 이외 LG전자의 이동형 AI홈 허브(프로젝트명: Q9)는 CES 2025 공식 소식지...",
+   "url": "https://www.socialvalue.kr/news/view/1065591790091271",
+   "published": "2025-01-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-01-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

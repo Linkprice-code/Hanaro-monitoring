@@ -1,6 +1,411 @@
 {
  "items": [
   {
+   "id": "df588d3f3b8a4f6df7f8f99a4d32730345a38660",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "삼성·LG, 장애인 가전 접근성 높인다",
+   "desc": "키트를 세탁기·건조기·냉장고 등에 붙이면, 근력이 부족한 지체장애 고객도 쉽게 가전을 여닫고 조작할 수 있다. LG전자는 올해 한국장애인재활협회와 협력해, 전국 장애인 복지관 10곳에 쉬운 글 도서 150세트와...",
+   "url": "https://www.joongang.co.kr/article/25303691",
+   "published": "2024-12-30",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1f9104a356c38ca429d0f11b12e830e236553d6a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "금메달에 핫한 디저트까지… 편의점, 설 선물 경쟁 돌입",
+   "desc": "선물세트로 출시됐다. GS25는 안마의자, 건조기, 공기청정기, 정수기 등 LG전자 가전 구독 상품과 더불어... 세탁기, 냉장고, 에어드레서, 태블릿PC 등 유명 브랜드의 홈가전부터 휴대용 가전까지 총 50여종뿐 아니라...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3215283",
+   "published": "2024-12-26",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시",
+    "구독"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "678013f370c7d9aab7ba1089280cf991cd20c0de",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"주류부터 골드바까지\"...편의점업계, 설 선물세트 사전 예약 개시",
+   "desc": "또 CU는 세탁기·냉장고·에어드레서·태블릿PC 등 유명 브랜드의 홈가전부터 휴대용 가전까지 총 50여종도... GS25는 안마의자와 건조기, 공기청정기 등 LG전자 가전 구독 상품과 한화리조트와 연계한 호텔·리조트 숙박...",
+   "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=101863",
+   "published": "2024-12-23",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "구독"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "4cca8c28d8cb4a5313b9c2964cef6c73cca96f35",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "편의점 설 선물 판매 돌입…'푸른 뱀' 담은 주류부터 금메달까지",
+   "desc": "한우세트 등 유명 맛집과 협업한 상품들도 선보인다. 세탁기, 냉장고, 에어드레서, 태블릿PC 등 유명... 안마의자, 건조기, 공기청정기 등 LG전자 가전 구독 상품과 호텔 리조트 숙박 예약권도 '효도상품'으로 선보인다....",
+   "url": "http://news.mt.co.kr/mtview.php?no=2024122309535362703",
+   "published": "2024-12-23",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업",
+    "구독"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "6a72f2387356b88df03496dc05061f9edaa6553b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[오늘의 편의점] 발빠른 설 선물세트 출시…푸른뱀 이색 선물까지",
+   "desc": "컬렉션 건조기22kg ▲퓨리케어 공기청정기 ▲오브제 컬렉션 냉온수정수기 등 LG전자의 주력 가전제품이... 선보였으며, 세탁기‧냉장고‧에어드레서‧태블릿PC 등 유명 브랜드의 홈가전부터 휴대용 가전까지 총 50여...",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=32237",
+   "published": "2024-12-23",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "출시"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f69da28a89f62b6c80420f8f9fe0befe8ca00116",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "한우부터 레포츠 이용권‧골드바까지…편의점업계, 2025 설 선물세트 선...",
+   "desc": "또 CU는 세탁기, 냉장고, 에어드레서, 태블릿PC 등 유명 브랜드의 홈가전부터 휴대용 가전까지 총 50여 종도... LG전자 가전 구독 상품 상담 등은 GS25 전용 앱 우리동네GS 또는 추석 선물세트 카탈로그 내 QR 등을 통해...",
+   "url": "https://www.news2day.co.kr/article/20241223500085",
+   "published": "2024-12-23",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "구독"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer"
+   ]
+  },
+  {
+   "id": "879c463493682df3661491477e73a96c1ab02232",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "명륜진사갈비, 11월 신규매장 … 춘천소양로점 등 오픈",
+   "desc": "이벤트 경품은 ▲1등 삼성 냉장고, 김치냉장고 세트(300만 원 현금 지급) 1명, ▲2등 LG 세탁기, 건조기 세트(200만 원 현금 지급) 1명, ▲3등 다이슨 공기청정기, 청소기 세트(100만 원 현금 지급) 1명, ▲4등 한우 투뿔 선물...",
+   "url": "http://www.shinailbo.co.kr/news/articleView.html?idxno=1973889",
+   "published": "2024-12-09",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-09",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "5dcc984180ee16389d2b9a49250e88536fa34a30",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "더채플, 브랜드 론칭 10주년 기념 '제 10회 아펠리안 웨딩페어' 개최",
+   "desc": "이 외에도, 행사 기간 동안 신규 계약 고객을 대상으로 'LG트롬 오브제컬렉션 세탁기 건조기 세트', '드리미 L10S Ultra 올인원 로봇청소기', 'LG퓨리케어 오브제 에어로퍼니처' 등의 럭키드로우 이벤트가 진행된다. 더채플...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=243399",
+   "published": "2024-12-08",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "1738101dca8727309293d8da0dff0d7718470451",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "더채플, 브랜드 론칭 10주년 기념 대규모 웨딩페어 '제10회 아펠리안 웨...",
+   "desc": "이 외에도 행사 기간 내 신규 계약 고객을 대상으로 'LG트롬 오브제컬렉션 세탁기 건조기 세트', '드리미 L10S Ultra 올인원 로봇청소기', 'LG퓨리케어 오브제 에어로퍼니처'를 추첨을 통해 주는 럭키드로우 이벤트도...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=92995",
+   "published": "2024-12-08",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-08",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "0b866b10c2d7b69d4b631e90967544261fa5d6cd",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "웨딩홀 브랜드 더채플, 10주년 기념 대규모 웨딩페어 개최",
+   "desc": "이 외에도 행사 기간 내 신규 계약 고객을 대상으로 'LG 트롬 오브제컬렉션 세탁기 건조기 세트', '드리미 L10S Ultra 올인원 로봇청소기', 'LG 퓨리케어 오브제 에어로퍼니처'를 추첨을 통해 제공하는 럭키드로우 이벤트도...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=26531",
+   "published": "2024-12-07",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "71a11f31f32776eedb6aa231407cfd2cdff1e5dd",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "더채플, 브랜드 런칭 10주년 기념 '제 10회 아펠리안 웨딩페어' 개최",
+   "desc": "이 외에도 행사 기간 내 신규 계약 고객을 대상으로 'LG트롬 오브제컬렉션 세탁기 건조기 세트', '드리미 L10S Ultra 올인원 로봇청소기', 'LG퓨리케어 오브제 에어로퍼니처'를 추첨을 통해 주는 럭키드로우도 진행한다....",
+   "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=82526",
+   "published": "2024-12-07",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-07",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "5c20feda7dfb5dc163c2ee4b87e812ca0f3cbb45",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "더채플, 브랜드 런칭 10주년 기념 '아펠리안 웨딩페어' 개최",
+   "desc": "이 외에도 행사 기간 내 신규 계약 고객을 대상으로 'LG트롬 오브제컬렉션 세탁기 건조기 세트', '드리미 L10S Ultra 올인원 로봇청소기','LG퓨리케어 오브제 에어로퍼니처'를 추첨을 통해 주는 럭키드로우도 진행한다....",
+   "url": "https://www.asiatime.co.kr/article/20241205500272",
+   "published": "2024-12-06",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "8d6fb001ceb789b2febafe97f4350b42b87faafc",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "더채플, 브랜드 론칭 10주년 기념 '제10회 아펠리안 웨딩페어'",
+   "desc": "이 외에도 행사 기간 내 신규 계약 고객을 대상으로 'LG트롬 오브제컬렉션 세탁기 건조기 세트', '드리미 L10S Ultra 올인원 로봇청소기','LG퓨리케어 오브제 에어로퍼니처'를 추첨을 통해 주는 럭키드로우도 진행한다....",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=235706",
+   "published": "2024-12-05",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "af740007e6666eb086c724c4dc824385b4cd61e9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "더채플, 브랜드 런칭 10주년 기념 '제 10회 아펠리안 웨딩페어' 개최",
+   "desc": "이 외에도 행사 기간 내 신규 계약 고객을 대상으로 'LG트롬 오브제컬렉션 세탁기 건조기 세트', '드리미 L10S Ultra 올인원 로봇청소기','LG퓨리케어 오브제 에어로퍼니처'를 추첨을 통해 주는 럭키드로우도 진행한다....",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=704723",
+   "published": "2024-12-05",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "7e7b7e06bec19365f279bdfb4b29df1e017d543b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "더채플, 10주년 기념 웨딩페어 개최",
+   "desc": "웨딩북 신규 회원에게는 추가로 1만원의 캐시를 제공하며, 경품으로 LG트롬 오브제컬렉션 세탁기 건조기 세트, 드리미 로봇청소기, LG퓨리케어 공기청정기 등 다양한 가전제품을 추첨하여 증정하는 이벤트도 진행한다....",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=159820",
+   "published": "2024-12-05",
+   "firstSeen": "2026-12-22",
+   "date": "2024-12-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "증정",
+    "이벤트"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
    "id": "7f07497460277463310bea153dc342256bca827c",
    "brand": "daemyung",
    "source": "naver_news",

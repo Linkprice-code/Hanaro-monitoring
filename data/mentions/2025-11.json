@@ -1,0 +1,2650 @@
+{
+ "items": [
+  {
+   "id": "99034531f2fffcf7ff8bac8f4fe15fa946a7ad12",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"'라방' 보다가 샀는데요\"…3040 몰리더니 '잭팟'",
+   "desc": "LG전자는 지난 11일 김치냉장고, 세탁기·건조기 세트, 식기세척기, 스타일러 등을 총 398대 판매해 매출 6억3200만원을 달성했다. 라방바 데이터랩 자료를 보면 지난해 국내 라이브 커머스 시장이 3조5000억원 규모에...",
+   "url": "https://www.hankyung.com/article/202511129592g",
+   "published": "2025-11-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f3cc7bf991691c5da6985ddb075ba11c146426d4",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 연중 최대 쇼핑축제 '그랜드십일절' 메인 행사 진행",
+   "desc": "▲삼성 갤럭시북5 프로 ▲LG디오스 오브제컬렉션 매직스페이스 냉장고 ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트 ▲드리미 X40 Ultra 등을 온라인 최저가 수준으로 준비했다. 자정(00시)부터 오후...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=185684",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "d7838c3a530eaeffefe2a85f0a960e04994b7e85",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통 뉴스픽] \"광군절 잡는다\"…신세계면세점, 최대 80% 할인 外",
+   "desc": "삼성 갤럭시북5 프로(146만원대)를 비롯해 △LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) △LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) △드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://www.ajunews.com/view/20251111151436338",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "044e5e4b63677c69f714254973901f043497bccd",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 그랜드십일절 메인 행사 '2025 십일절' 진행",
+   "desc": "▲삼성 갤럭시북5 프로 ▲LG디오스 오브제컬렉션 매직스페이스 냉장고 ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트 ▲드리미 X40 Ultra 등을 온라인 최저가 수준으로 준비했다. 자정부터 오후 11시까지 매...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=790498",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7a311c04427e5e0ff5f5fcf828c3173a7b320979",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, ‘2025 십일절’ 11월 11일 24시간 할인 혜택 펼쳐",
+   "desc": "삼성 갤럭시북5 프로, LG디오스 오브제컬렉션 매직스페이스 냉장고, LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트, 드리미 X40 Ultra 등을 온라인 최저가 수준으로 준비했다. 자정부터 오후 11시까지 매 시각...",
+   "url": "https://www.fetv.co.kr/news/article.html?no=205287",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "9890a48c8ca5287fcb79ff620ef62a2d035af18f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '2025 십일절'...\"11월 11일 하루 종일 할인 혜택\"",
+   "desc": "디지털(삼성전자, LG전자, 다이슨, 로보락), 식품(CJ제일제당, 코카-콜라, 농심, 삼양), 뷰티(아모레퍼시픽... 오전 11시 '삼성 비스포크 냉장고, 세탁기∙건조기 세트' 방송을 시작으로 오후 1시 한샘(바이엘...",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=538617",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "184863cd8c3d0d46cd2d549f30f9be968aeeeb87",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '2025 십일절', 11월 11일 24시간 할인 혜택 펼친다",
+   "desc": "△삼성 갤럭시북5 프로 △LG디오스 오브제컬렉션 매직스페이스 냉장고 △LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트 △드리미 X40 Ultra 등을 온라인 최저가 수준으로 준비했다. 11일 0시부터 오후 11시까지...",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=677187",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c699d2a4591c78c1797a195b7b59c4f60bab6cfd",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, '2025 십일절' 진행… 11일 하루 최대 80% 할인 혜택",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=99857",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c45a7a804d5f79e311426f6281ed928989f67e0e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 십일절, 200개 브랜드 최대 80% 할인",
+   "desc": "주요 상품으로는 삼성 갤럭시북5 프로(146만원대), LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대), LG 트롬 오브제컬렉션 세탁기·건조기 세트(179만원대), 드리미 X40 울트라(79만원대) 등이 온라인...",
+   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=73982",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a7b5149aec0ed585f42feb1e631b13eddce7b94e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '2025 십일절', 11월 11일 24시간 할인 혜택 펼친다",
+   "desc": "△삼성 갤럭시북5 프로(146만원대) △LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) △LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) △드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=101509",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7d6be74021f4e86b51af23510860c1032b03d488",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 11월11일 ‘그랜드십일절’ 마지막 24시간 할인행사",
+   "desc": "△삼성 갤럭시북5 프로(146만원대) △LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) △ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) △드리미 X40 Ultra(79만원대) 등이 온라인 최저가...",
+   "url": "https://www.mk.co.kr/article/11465154",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "3de3f16325938ed9bfc2ca839e0e60dfda9a6c76",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통가 레이더] 11월 11일은 11번가의 날... '2025 십일절', 24시간 내내...",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가 수준으로...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=333032",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2d93624ff674645bbbfbf169a305b5942e88d7fa",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 2025년 그랜드십일절 맞아 11일 하루 종일 파격 할인",
+   "desc": "삼성 갤럭시북5 프로(146만원대), LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대), LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대), 드리미 X40 Ultra(79만원대) 등을 온라인 최저가 수준으로...",
+   "url": "http://www.fnnews.com/news/202511111043068305",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "fc460c82ddd9b374e406923b28e85c7d2c29ee4a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '2025 십일절', 11월 11일 24시간 할인 혜택 펼친다",
+   "desc": "대표적으로 ▲삼성 갤럭시북5 프로 ▲LG디오스 오브제컬렉션 매직스페이스 냉장고 ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트 ▲드리미 X40 Ultra 등을 온라인 최저가 수준으로 준비했다. 자정(00시)부터...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=718033",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "81fa290983491f6ce21bf13c869135f8586d3551",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '2025 십일절', 11월 11일 24시간 할인 혜택 펼친다",
+   "desc": "△삼성 갤럭시북5 프로(146만원대) △LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) △ LG 트롬 오브제컬렉션 세탁기 24kg·건조기 20kg 세트(179만원대) △드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=540557",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "48973d85182621366e0920fa143ed21129260020",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '2025 십일절', 24시간 할인",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "http://www.newswell.co.kr/news/articleView.html?idxno=14276",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "bcbec2fb52fd81292da49f83c67c56c35f5e629c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[오늘의 장바구니] 롯데마트·신라면세점·LF·워커힐 외",
+   "desc": "△삼성 갤럭시북5 프로 △LG디오스 오브제컬렉션 매직스페이스 냉장고 △ LG 트롬 오브제컬렉션 세탁기 24kg·건조기 20kg 세트 △드리미 X40 Ultra 등을 온라인 최저가 수준으로 준비했다. 자정(00시)부터 오후 11시까지 매...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=711248",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "00d3390e2d81a7c734241156e9feb71469ef69de",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "'블랙프라이데이·광군제 잡아라' … K유통의 맞불",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2025/11/11/2025111100071.html",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7999a26fdc1db3d4c80da9e9c00d94dec4eaa85f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, ‘2025 십일절’ 개막…“24시간 연중 최대할인”",
+   "desc": "▲삼성 갤럭시북5 프로 ▲LG디오스 오브제컬렉션 매직스페이스 냉장고 ▲ LG 트롬 오브제컬렉션 세탁기 24㎏건조기 20㎏ 세트 ▲드리미 X40 Ultra 등을 온라인 최저가 수준으로 준비했다. 자정(00시)부터 오후...",
+   "url": "https://www.mediapen.com/news/view/1056936",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "d5fed48d0eb672c9b62e7f5f93ae4e3878115b89",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 11일 '2025 십일절' 24시간 초특가 쇼핑축제… \"타임딜∙라이브...",
+   "desc": "대표 상품으로는 ▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 냉장고(164만원대) ▲LG 트롬 세탁기·건조기 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등이 포함된다. 자정부터 오후 11시까지 매...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=170301",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "82ecf370502129f5c6ac36de607ed115430fb055",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 11일 하루 ‘2025 십일절’ 진행…24시간 할인 혜택",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg·건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=79210",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1985caee0c1a810cd09345c7922e0ef4429c2151",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '2025 십일절', 24시간 할인 혜택 펼친다",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=189517",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "899529a2266eea5f9a413d10d487eebcce230475",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, ‘빅스마일데이’ 막판 할인전 진행",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "http://www.globalepic.co.kr/view.php?ud=20251110183200281ac3d53c8ec_29",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "b0486759820188ee5e6b4163b35d98ebdf0e235c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"24시간 할인 혜택 펼친다\" 11번가, 11일 단 하루 '2025 십일절' 진행",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲LG 트롬 오브제컬렉션 세탁기 24㎏∙건조기 20㎏ 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://www.newsis.com/view/NISX20251111_0003397720",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "57dcdfc7cda2bdcd55d462b942b850f6e2efd43c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "최대 80% 할인…11번가, 연중 최대 쇼핑축제 ‘2025 십일절’ 진행",
+   "desc": "삼성 갤럭시북5 프로(146만원대) △LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) △드리미 X40 Ultra(79만원대) 등을 온라인 최저가 수준으로...",
+   "url": "https://www.viva100.com/article/20251111500172",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "5eebf49e340fe688dc5b292949577bf0d70a186a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 24시간 할인 혜택 펼치는 '2025 십일절' 진행",
+   "desc": "디지털(삼성전자, LG전자, 다이슨, 로보락), 식품(CJ제일제당, 코카-콜라, 농심, 삼양), 뷰티(아모레퍼시픽... 오전 11시 '삼성 비스포크 냉장고, 세탁기∙건조기 세트' 방송을 시작으로 오후 1시 한샘(바이엘 붙박이장...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1294430",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "b1ea9370142fe53289ad6f926b3f5ea5379233c4",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "연중 최대 '2025 십일절' 시작… 11번가, 인기상품 특가 총집결",
+   "desc": "삼성 갤럭시북5 프로, LG 디오스 오브제컬렉션 냉장고, LG 트롬 세탁기∙건조기 세트, 드리미 X40 Ultra 무선청소기 등 '그랜드십일절' 기간 거래액 상위 제품들을 온라인 최저가 수준으로 판매한다. 여기에 자정부터...",
+   "url": "https://www.newspim.com/news/view/20251111000103",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2a50dd3b7dd95f78c228f8a5814b790480ea7b7d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 11일 연중 최대 쇼핑축제 ‘2025 십일절’ 진행",
+   "desc": "△삼성 갤럭시북5 프로 △LG디오스 오브제컬렉션 매직스페이스 냉장고 △LG 트롬 오브제컬렉션 세탁기∙건조기 세트 △드리미 X40 울트라 등을 온라인 최저가 수준으로 준비했다. 자정부터 오후 11시까지 매 시각...",
+   "url": "https://www.etoday.co.kr/news/view/2524179",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f22c63f6c7e7d8c538f3bfc800c34a3cc517bb4c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 11일 24시간 할인...매시간 타임딜도 진행",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://zdnet.co.kr/view/?no=20251111090324",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a7a120ef5fb65a3c6d9c7a428726519091101e4b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"연중 최대규모\"...11번가, 할인행사 '십일절' 진행",
+   "desc": "삼성 갤럭시북5 프로, LG디오스 오브제컬렉션 매직스페이스 냉장고, LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트, 드리미 X40 Ultra 등을 준비했다. 자정부터 오후 11시까지 매 시각 진행하는 '타임딜'에서는 총...",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=202181",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "058b2c11978e1e6692cc78699e1f53754b9af4a7",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[스마트컨슈머] 단 하루 득템 기회..11번가 그랜드십일절·쿠팡 블랙생필...",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg·건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "http://kpenews.com/View.aspx?No=3848962",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f84c8e007e0ef62d83815d7e41a6075ad746f905",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 연중 최대 쇼핑축제 '2025 십일절' 개막... 역대급 할인으로 피...",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=464096",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f823433f7d2a2c22d44be8f943431165383d6b2d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 11일 '2025 십일절' 피날레 장식…\"24시간 할인 펼친다\"",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg·건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "http://theviewers.co.kr/View.aspx?No=3848943",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7151f967e02c854c0c16f99f1f87d0b7eefa6140",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '십일절', 오늘 24시간 최대 70% 할인 혜택",
+   "desc": "▲삼성 갤럭시북5 프로(146만원대) ▲LG디오스 오브제컬렉션 매직스페이스 냉장고(164만원대) ▲ LG 트롬 오브제컬렉션 세탁기 24kg∙건조기 20kg 세트(179만원대) ▲드리미 X40 Ultra(79만원대) 등을 온라인 최저가...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=692897",
+   "published": "2025-11-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "최저가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "5ce457bcb97a4a0c406ea126388ed45076652364",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[브리프]신세계백화점 현대백화점 롯데마트 쿠팡 아성다이소 이랜드 外",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸...",
+   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=343249",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "3bcc918bb1d3ea81f37adffdc9ed338e73918cfb",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"디지털가전 총망라\"…G마켓, '빅스마일데이' 막판 할인전 운영",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=115511",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f1a85b17a9dae81e266fd095de1b33c9f650db71",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전…\"청소기, 노트북 사세요\"",
+   "desc": "이날 대표 특가상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 △세타필 크림/로션 △라보에이치 탈모완화샴푸 △스킨푸드...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=101444",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "362d5fafad3984a8a4e8ab735d5711b4e6e5301a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[브리핑] 쿠팡 알럭스, '윈터 뷰티' 개최",
+   "desc": "대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림·로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2099885",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "390a606bff44d0303f2d542e186967949b9a7216",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션, '빅스마일데이' 막바지 이틀… 디지털가전 특가로 열기 이...",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=463848",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "0344d1620dd653d712687f4ada4c494ea812e014",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막바지...\"디지털 가전 특가'",
+   "desc": "10일자 대표 특가상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 △세타필 크림/로션 △라보에이치 탈모완화샴푸...",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=537844",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a03b6582c1af76562278a52239149a30d028a0ab",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전 진행",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=185523",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1de0fa34992eaae1ea15eab0a09385a1ba458836",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 '빅스마일데이' 막판… 디지털가전 특가 쏟아진다",
+   "desc": "10일 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 특히 이날 오전 10시 오픈하는 '오픈런 딜'에서는 '갤럭시탭 S10...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3338153",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "556d508cd332a055d44c56f542b0eba21940989e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG·삼성 가전 최대 20% 중복할인… G마켓 막판 오픈런 예고",
+   "desc": "10일 대표 특가 상품으로는 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전이 포함됐다. 또한 ▲세타필 크림·로션 ▲라보에이치 탈모샴푸 ▲스킨푸드...",
+   "url": "https://www.sportsseoul.com/news/read/1561921?ref=naver",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "10053e5eee74ebd6b1cb8edda64894f3339e67d1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "삼성·LG·나이키 다 나왔다…G마켓 빅스마일데이 끝장 세일",
+   "desc": "대표 특가상품은 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 전자기기다. 아울러 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드 클렌징폼 ▲나이키...",
+   "url": "https://www.sportsseoul.com/news/read/1561922?ref=naver",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "8c66da5fff92227cf7c52fff8cd0885732d581db",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓과 옥션, 빅스마일데이 마지막 이틀 할인 행사 진행",
+   "desc": "10일에는 LG 트롬 세탁기·건조기 세트, 삼성 비스포크 AI 에어드레서, 레노버 샤오신 패드 프로 등이 대표 상품으로 등장했다. 생활용품과 패션, 식품 등 다양한 카테고리도 함께 할인 판매된다. 오전 10시에 시작되는...",
+   "url": "http://www.lawissue.co.kr/view.php?ud=202511101418411405204ead0791_12",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f4e2a7abc5fe206c07ea7bd13f5c1f7b9c27a14b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전…디지털가전 특가 상품 선봬",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=111429",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "4c78c3110b4212c089f3eedeef9fb80d926d7d70",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 빅스마일데이, 막판 디지털가전 특가전",
+   "desc": "10일 기준 대표 상품으로는 LG 트롬 세탁기·건조기 세트, 삼성 비스포크 AI 에어드레서, 레노버 샤오신 패드 프로 등이 포함된다. 이외에도 세타필 크림·로션, 라보에이치 탈모완화샴푸, 스킨푸드 클렌징폼...",
+   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=73909",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "64bd411cb798a48621656bc77465c01c150de320",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 '빅스마일데이' 마지막 이틀 할인전, 디지털가전 중심 특가 판매",
+   "desc": "< G마켓 > 10일자 대표 특가상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 △세타필 크림·로션 △라보에이치 탈모완화샴푸...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=419261",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "56857411c32bae345d37938b4858e316ea127d58",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전…\"스테디셀러 제품 최대 20% 추가 할...",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=74071",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "cab16708f3dba86e271c4245a6540651565ae39d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통가 레이더] 세계 2위 라면 시장 인도네시아 노리는 오뚜기, 할랄 인...",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=332979",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "20683d1256f7411f1ba5162b5a27d0e4c05b2d37",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "지마켓, ‘빅스마일데이’ 이틀간 디지털가전 특가 상품 판다",
+   "desc": "이날 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 디지털가전을 선보인다. 여기에 ▲세타필 크림·로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "https://zdnet.co.kr/view/?no=20251110101734",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c6a7f6487025d184df1a9c354ab468201c8aa80c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[Daily New유통] 구다이글로벌, 버거킹, 삼양라운드스퀘어 外",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲나이키 후드집업 ▲코카콜라 제로...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2025/11/10/2025111000034.html",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a928ed45b7ffba9abd62fa40cd701b5475176e4c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[오늘의 장바구니] BGF리테일·유니클로·애경산업·파라다이스 호텔 외",
+   "desc": "10일자 대표 특가상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 △세타필 크림/로션 △라보에이치 탈모완화샴푸 △스킨푸드...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=711059",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "5a955bfa77e9474161dee7c33573dbeda9cf1a20",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 '빅스마일데이' 마지막 이틀, 디지털가전 집중 공략",
+   "desc": "G마켓이 소개하는 이날 대표 특가 상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등이다. 여기에 △세타필 크림·로션 △라보에이치 탈모완화샴푸 △스킨푸드...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=242599",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "42b6c92d25d2670644ec390b0c46a5f116dd1010",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전...디지털가전 중심 특가딜",
+   "desc": "10일자 대표 특가상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 △세타필 크림·로션 △라보에이치 탈모완화샴푸...",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=540409",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "00e0bf702a1cae724233f01b68a8fa5a802d3814",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 할인전…청소기·노트북 등 특가 제공",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸...",
+   "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=115620",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "e0fe5e09db2e09f41b9e0798217b042676289cb5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전…\"청소기, 노트북 사세요!\"",
+   "desc": "10일자 대표 특가상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 △세타필 크림/로션 △라보에이치 탈모완화샴푸 △스킨푸드...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=66637",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a2837cc91c2d84ed036c236496dd201f7ebb16a2",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전 진행",
+   "desc": "이날 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 아울러 ▲세타필 크림·로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "http://www.seoulwire.com/news/articleView.html?idxno=679665",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "6cdefa8feffb66b4bd3976e84729f7dd7d29f7e9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"LG '트롬 세탁기·건조기 세트' 182만원대\" G마켓 '빅스마일데이' 막판...",
+   "desc": "[도표 NBN NEWS] 이달 10일 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트(트루스팀 23㎏+20㎏·쿠폰적용가 182만1300원) ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다....",
+   "url": "https://www.catchnews.kr/news/articleView.html?idxno=116584",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "쿠폰"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "995929e8c6a339005b4aa41f40827f2aa1269b80",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 ‘빅스마일데이’ 막판 할인전…청소기, 노트북 추가 할인",
+   "desc": "10일자 대표 특가상품으로는 LG 트롬 세탁기·건조기 세트, 삼성 비스포크 AI 에어드레서, 레노버 샤오신 패드 프로 등이 있다. 오전 10시에 오픈하는 ‘오픈런 딜’에서는 ‘갤럭시탭 S10 울트라’를 파격 할인가에...",
+   "url": "http://www.fnnews.com/news/202511100936502123",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "7cc0809d0915364add827368cfc19811bf5bfecc",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[스마트컨슈머] G마켓 빅스마일데이 막판 할인전·대상 정원e샵 청정원...",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸...",
+   "url": "http://kpenews.com/View.aspx?No=3847567",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "fb8e442b12d1a4838504cf41c3c1fe6893421f48",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전…디지털가전 중심 선봬",
+   "desc": "10일자 대표 특가상품으로 LG 트롬 세탁기·건조기 세트, 삼성 비스포크 AI 에어드레서, 레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 세타필 크림/로션, 라보에이치 탈모완화샴푸, 스킨푸드 클렌징폼...",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=202054",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2865844216035fa7e5f95ea685afc8d46354fbd9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 마지막 이틀…디지털가전 특가 상품 선봬",
+   "desc": "이날 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림·로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "https://www.newsis.com/view/NISX20251110_0003396223",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c72f924b2bd9b8dd0363a646bb30c8e61bd4ed3d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통24시] G마켓, 옥션과 '빅스마일데이' 막바지 가전 특가 外",
+   "desc": "10일자 대표 특가상품으로는 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등이 있다. 여기에 ▲세타필 크림·로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드 클렌징폼...",
+   "url": "https://news.dealsitetv.com/articles/161317",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "ef854979c97a8b03c3616d07fea1eb98b8c745fe",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전… \"디지털가전 특가로 연말 쇼핑 열...",
+   "desc": "10일 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등이 마련됐다. 또 ▲세타필 크림·로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드 클렌징폼 ▲나이키...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=170176",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "98ec82ef08b2178a545cece9699dfa2309c95f97",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓·옥션, '빅스마일데이' 막판 총공세… 디지털가전 특가로 소비자...",
+   "desc": "대표 특가 상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등을 선보이며, 화장품·패션·음료 등 인기 생필품도 특가로 판매한다. 특히 10일 오전 10시에는 갤럭시탭...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=278933",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "b5ae73cea46074e739a8f85b23bcf524ad2c3a5b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, ‘빅스마일데이’ 막바지 이틀…디지털 가전 집중 할인전",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보입니다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=79134",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "b7c3900d6718238616a54761610f46a9e9ba11b7",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, ‘빅스마일데이’ 막판 할인전…고가 가전 최대 20% 중복 할인",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "https://www.dailian.co.kr/news/view/1570816/?sc=Naver",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "ae07fc6d82789913d350d42de13e5469a1c434a9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, 빅스마일데이서 막판 할인전…고관여 상품 '혜택 집중'",
+   "desc": "10일자 대표 특가상품으로 LG 트롬 세탁기·건조기 세트, 삼성 비스포크 AI 에어드레서, 레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 라보에이치 탈모완화샴푸, 스킨푸드 클렌징폼, 나이키 후드집업...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202511100015",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "59e411bfeadcde93d32183837e600b904fc84af5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이'...청소기·노트북 가전제품 막판 할인",
+   "desc": "▲ <사진=G마켓> 10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570328597057",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a1906569c5453653ffb78167306ea24161099648",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "빅스마일데이 마지막 이틀…G마켓·옥션 \"고가 가전 최대 20% 중복 할인...",
+   "desc": "G마켓, '빅스마일데이' 막판 할인전…\"청소기, 노트북 사세요!\" [사진=G마켓 제공] 대표 특가 상품으로는 LG 트롬 세탁기·건조기 세트, 삼성 비스포크 AI 에어드레서, 레노버 샤오신 패드 프로 등 인기 가전 제품이...",
+   "url": "https://www.newspim.com/news/view/20251110000039",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "59b405572c4ce94235975865ab9db8a605420966",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓 '빅스마일데이' 막판 할인전…\"청소기, 노트북 사세요!\"",
+   "desc": "10일자 대표 특가상품으로 △LG 트롬 세탁기·건조기 세트 △삼성 비스포크 AI 에어드레서 △레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 특히, 10일 오전 10시에 오픈하는 '오픈런 딜'에서는 '갤럭시탭 S10...",
+   "url": "https://www.news1.kr/industry/distribution/5970116",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2d9590bfaf286f69e344074b7e081b296e87c1ef",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"청소기·노트북 사세요\" G마켓, '빅스마일데이' 막판 할인전 진행",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸...",
+   "url": "http://theviewers.co.kr/View.aspx?No=3847411",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "e76aab061016721bc77e86040c32dc93a994d38c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 특가전 돌입",
+   "desc": "이날 대표 특가상품으로 LG 트롬 세탁기·건조기 세트, 삼성 비스포크 AI 에어드레서 레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 세타필 크림/로션, 라보에이치 탈모완화샴푸, 스킨푸드 클렌징폼...",
+   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=45299",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "aa407aa77b988c610e7f5aa03b7e0793d4472cda",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전…디지털가전 중심 특가딜",
+   "desc": "10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치 탈모완화샴푸 ▲스킨푸드...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=408603",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "dc96c685f8defc3e6b5f169127565fbd92185d1c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "G마켓, '빅스마일데이' 막판 할인전…청소기·노트북 外",
+   "desc": "사진=지마켓 10일자 대표 특가상품으로 ▲LG 트롬 세탁기·건조기 세트 ▲삼성 비스포크 AI 에어드레서 ▲레노버 샤오신 패드 프로 등 인기 디지털가전을 선보인다. 여기에 ▲세타필 크림/로션 ▲라보에이치...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=692507",
+   "published": "2025-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-10",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크",
+    "트롬",
+    "에어드레서"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "57a8d55f7cad779685f173a1fadb97724684a070",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통 단신] 아모레몰, 저스트 메이크업 특집 기획전外",
+   "desc": "대표적으로 'LG 오브제컬렉션 냉장고', '제네렉 G1 스피커', '경동나비엔 카본매트' 등이 조기 품절됐으며, '삼성 갤럭시북5 프로'는 누적 거래액 11억 원, 'LG 트롬 오브제 세탁기·건조기세트' 등도 5억 원 이상 판매됐다....",
+   "url": "http://www.dailypop.kr/news/articleView.html?idxno=92887",
+   "published": "2025-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "기획전"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "24c40d1d73735d38d9cf0311e59ef67c156ff215",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "‘온라인 최저가’ 상품 조기 완판 11번가 ‘그랜드십일절’ 흥행 열기",
+   "desc": "또한 지난 1~4일 ‘삼성 갤럭시북5 프로’가 누적 결제거래액 11억원을 돌파한 가운데, ‘LG 트롬 오브제컬렉션 세탁기/건조기세트’, ‘삼성 갤럭시북4’ 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전...",
+   "url": "https://isplus.com/article/view/isp202511050213",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "98fffd38ba475ba34b4c12a463da712f94e4bc70",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '그랜드십일절' 폭발적 반응...LG·삼성 가전 완판 행렬 이어져",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데, 'LG 트롬 오브제컬렉션 세탁기/건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=462664",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [
+    "폭발"
+   ],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "310dc95157ff49b0e8c23b58746574ac9fdb527c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, '2025 그랜드십일절' 연이은 품절 기록",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데, 'LG 트롬 오브제컬렉션 세탁기/건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=185124",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "311294bfeb3b13dcf3305d4857892f9488cfd5bf",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "온라인 최저가에 조기 완판 행렬… 11번가, ‘그랜드십일절’ 흥행",
+   "desc": "또한 지난 1~4일 ‘삼성 갤럭시북5 프로’가 누적 결제거래액 11억원을 돌파한 가운데, ‘LG 트롬 오브제컬렉션 세탁기·건조기세트’, ‘삼성 갤럭시북4’ 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전...",
+   "url": "https://www.viva100.com/article/20251105500534",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a2f24abacf07f0b07eb05bf534966c63065a9530",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데면세점 11번가 코웨이 外(오늘의 유통망)",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데, 'LG 트롬 오브제컬렉션 세탁기/건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이 인기를...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3050648",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "94173e508d4133787799d0251a4d21f916e19cfd",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 ‘그랜드십일절’ 흥행 열기 … ‘온라인 최저가’ 상품 조기 완...",
+   "desc": "또한 지난 1~4일 ‘삼성 갤럭시북5 프로’가 누적 결제거래액 11억원을 돌파한 가운데, ‘LG 트롬 오브제컬렉션 세탁기/건조기세트’, ‘삼성 갤럭시북4’ 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2025/11/05/2025110500083.html",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "bb743e5cc311bfc69bdb71502a8e4f706566761b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통가 레이더] \"배달 힘들땐 여기서 쉬세요\"... 교촌치킨, '교촌 라이...",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데, 'LG 트롬 오브제컬렉션 세탁기/건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이 인기를...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=332823",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "6641ec784298b23f5a35e5907a646e31522a8c8e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '그랜드십일절' 흥행",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데, 'LG 트롬 오브제컬렉션 세탁기/건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이...",
+   "url": "http://www.newswell.co.kr/news/articleView.html?idxno=14152",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "6bbcd244d97cab13fe0a2bd16ede6b0e445af58d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, '그랜드십일절' 흥행...최저가 디지털·가전 연이어 조기품절",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데, 'LG 트롬 오브제컬렉션 세탁기·건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이...",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=540167",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "d6024b3411f97dc48637a2fcd866d0fda1f3cfab",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, '그랜드십일절' 흥행 열기… \"디지털 완판∙생필품 매진 행렬\"",
+   "desc": "또한 '삼성 갤럭시북5 프로'는 지난 1~4일 누적 결제액 11억원을 돌파했으며, 'LG 트롬 오브제컬렉션 세탁기·건조기 세트' '삼성 갤럭시북4' 등도 5억원 이상 판매됐다. '파라다이스시티 호텔 패키지'(12억원 이상)...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=169813",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "e30b4d12f52b9c1c458cf7cb883db4d269de1f86",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "'온라인 최저가' 상품 조기 완판…11번가, '그랜드십일절' 흥행",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데, 'LG 트롬 오브제컬렉션 세탁기/건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1291787",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "f453b610a6e19ca11f8e8d705b356a836eac7072",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, “‘그랜드십일절’ 흥행 열기”…‘온라인 최저가’ 상품 조기...",
+   "desc": "지난 1~4일 ‘삼성 갤럭시북5 프로’가 누적 결제거래액 11억원을 돌파한 가운데 ‘LG 트롬 오브제컬렉션 세탁기/건조기세트’, ‘삼성 갤럭시북4’ 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=78934",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "e66f720845c88014bb31993ac4af313f5aedf775",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "‘온라인 최저가’ 상품 조기 완판…11번가 ‘그랜드십일절’ 흥행 열기",
+   "desc": "또 지난 1~4일 ‘삼성 갤럭시북5 프로’가 누적 결제거래액 11억원을 돌파한 가운데, ‘LG 트롬 오브제컬렉션 세탁기/건조기세트’, ‘삼성 갤럭시북4’ 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전...",
+   "url": "http://theviewers.co.kr/View.aspx?No=3841541",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "3cf05e6fdd2637dca52920a99a0dca1e38b4838d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '그랜드십일절' 열기...'온라인 최저가템' 조기완판",
+   "desc": "또한 지난 1~4일 '삼성 갤럭시북5 프로'가 누적 결제거래액 11억원을 돌파한 가운데 'LG 트롬 오브제컬렉션 세탁기/건조기세트', '삼성 갤럭시북4' 등도 5억원 이상 판매되며 최저가 수준의 디지털·가전 상품들이...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=691330",
+   "published": "2025-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2025-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "최저가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

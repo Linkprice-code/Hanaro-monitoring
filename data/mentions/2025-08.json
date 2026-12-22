@@ -1,0 +1,832 @@
+{
+ "items": [
+  {
+   "id": "b573098b63f28b799b495f018f51c33dec707939",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "부엌과 거실에서 시작된 반도체 전쟁···AI칩, 삼성·LG 브랜드 가치 ...",
+   "desc": "삼성전자는 비스포크 AI 라인업에 고성능 AI 칩을 탑재, LG전자는 전용 칩 'DQ-C'를 앞세워 세탁기·건조기... 한 반도체 분야 대학교수는 \"온디바이스 AI는 세트 기업이 주도해야 할 영역으로 향후 4~5년 내 양산 시대를...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2321786",
+   "published": "2025-08-29",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "25193f238330adfbb2d07dfc84b219d464bc97dc",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, '8월 월간 십일절' 특가전…프리미엄 가전 최대 61% 할인",
+   "desc": "13일 오후 7시에는 LG전자 라이브 방송을 통해 'LG 오브제컬렉션'의 세탁기·건조기 세트, 냉장고, 에어컨 등을 특가로 제공하고, 구매 고객에게는 사은품도 지급된다. 이와 함께 '타임딜' 코너에서는 팬티기저귀, 수상레저...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=109743",
+   "published": "2025-08-12",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "할인",
+    "특가",
+    "%",
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "b1d64e243508b588d1cc7aaf31ea4bd920f3ae2b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"장바구니 붙잡자\"…이커머스, 할인·적립 총력전",
+   "desc": "11일 저녁 로보락 'S9 MaxV Ultra'를 할인 판매하고, 이어지는 바디프랜드 방송에서는 헬스케어 로봇과 1인용 마사지 소파를 각각 48%, 40% 할인한다.LG전자 방송을 통해 세탁기·건조기 세트, 냉장고, 에어컨 등 오브제컬렉션...",
+   "url": "https://www.asiatoday.co.kr/view.php?key=20250811010005286",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "적립",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "367d7120789b0072c99aa334992e04af2279eb79",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[브리핑] 다이소몰, 여름 인기 아이템 'Daiso-DAY 뷰티&헬스 챌린지' 행사",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기·건조기세트 24㎏+20㎏'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870ℓ'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등이 마련됐다.",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2092676",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "11b5f4139351bdcdd9fa55bec8c6b7f7a214277f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절'... 3대 프리미엄 가전 특가에 선봬",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg', 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L', 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1' 등 인기 생활가전들을 다채롭게 마련했으며, 구매 제품에 따라...",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=178117",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "eb513fdd700eb6f48aa1187bb54431e99402fb94",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 '월간 십일절' 프리미엄 가전 특별 판매",
+   "desc": "'LG 트롬 오브제 컬렉션 세탁기·건조기 세트 24kg+20kg', 'LG 디오스 오브제 컬렉션 매직 스페이스 냉장고 870L', 'LG 휘센 오브제 컬렉션 뷰2 에어컨 2in1' 179만원대 등 인기 생활 가전들을 다채롭게 마련했으며 구매 제품에...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=236092",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2d18e052fdde652f796e966fdf4ac05798c67e82",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 3대 프리미엄 가전 라이브방송 진행",
+   "desc": "‘LG 트롬 오브제컬렉션 세탁기·건조기세트 24kg·20kg’(189만원대), ‘LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L’(179만원대), ‘LG 휘센 오브제컬렉션 뷰II 에어컨 2in1’(179만원대) 등 인기 생활가전들을...",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=192249",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "27df947499eff99b0ccee3f21438f565b24f7d96",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 개최…프리미엄 가전·e쿠폰 특가 판매",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=441964",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가",
+    "쿠폰"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "ff2450527d5401212fe3c79ce63f8749fb5186ea",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[오늘의 장바구니] 롯데백화점·LG생활건강·세라젬·교원투어 외",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg' 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L' 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1' 등 인기 생활가전들을 다채롭게 마련했으며, 구매 제품에 따라...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=699722",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c4546d676ed774ade007187b279b68fde9f21fcf",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 ‘월간 십일절’ 프리미엄 가전 특가 라이브방송",
+   "desc": "‘LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg’, ‘LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L’, ‘LG 휘센 오브제컬렉션 뷰II 에어컨 2in1’ 등 인기 생활가전들을 다채롭게 마련했으며 구매 제품에 따라...",
+   "url": "https://www.fetv.co.kr/news/article.html?no=198749",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "1fdf2ee2a44e340c9ecd262f9ff700b2c3dcf9c3",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 ‘월간 십일절’ 3대 프리미엄 가전 특가 라이브방송",
+   "desc": "‘LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg’(189만원대), ‘LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L’(179만원대), ‘LG 휘센 오브제컬렉션 뷰II 에어컨 2in1’(179만원대) 등 인기 생활가전들을...",
+   "url": "http://www.fntimes.com/html/view.php?ud=202508111429123805b5b890e35c_18",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "e214e075ecaf7d624466dc71a7096b043b293189",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 3대 가전 특가 라이브방송 진행",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=533261",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "965d488d0ab98efeb5a0a9eeab1539915209ceba",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가 8월 '월간 십일절' 행사 진행, 'LG전자ᐧ바디프랜드ᐧ로보락' 특...",
+   "desc": "13일 오후 7시에는 'LG전자 오브제컬렉션' 제품을 특가에 만나볼 수 있다. '트롬 오브제컬렉션 세탁기/건조기세트'와 '디오스 오브제컬렉션 매직스페이스 냉장고', '휘센 오브제컬렉션 뷰II 에어컨 2in1' 등 다양한...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=407105",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "5e29782cc2ddfe19a0fce409e2a8987f8fc2c6e8",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절'... 3대 프리미엄 가전 특가",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기·건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "https://www.meconomynews.com/news/articleView.html?idxno=118013",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "a84264690493101ebfe1ffb348fbdbadd2f4ecab",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 3대 프리미엄 가전 특가 라이브방송",
+   "desc": "13일 오후 7시 LG전자 라이브 방송에서는 'LG 오브제컬렉션' 프리미엄 가전 제품들을 특가로 판매한다. 세탁기·건조기 세트, 대용량 냉장고, 2in1 에어컨 등 인기 생활가전을 준비했으며 구매 고객에게 신세계상품권 등...",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=92014",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가",
+    "상품권"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "3e84edc5c05d25bc4ad8d1d29430d7a252992b92",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 3대 프리미엄 가전 특가 라이브방송",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기·건조기세트24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=219118",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c4879765aaff750e1c06775a20a2fc91dcb307b5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절'…3대 프리미엄 가전 특가로 선봬",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg', 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L', 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1' 등 인기 생활가전들을 다채롭게 마련했으며, 구매 제품에 따라...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=706971",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "46bbe0426d86b6e741f50d838688f9851ad923a5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, ‘월간 십일절’서 프리미엄 가전 특가 판매…LG·로보락·바디...",
+   "desc": "오는 13일 오후 7시에는 'LG전자' 라이브 방송을 통해 프리미엄 가전 라인인 'LG 오브제컬렉션' 제품들인 'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=75496",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "9eb8f5dbb7c8f8b5752e62f081add0c0256f7d47",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 3대 프리미엄 가전 특가 라이브방송",
+   "desc": "13일 오후 7시 예정된 LG전자 라이브에서는 'LG 오브제컬렉션' 라인의 세탁기·건조기 세트, 대용량 냉장고, 2in1 에어컨 등 프리미엄 생활가전을 특가로 제공하고, 구매 제품에 따라 신세계상품권 등 사은품을 증정하는...",
+   "url": "https://www.newspim.com/news/view/20250811000260",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가",
+    "증정",
+    "사은품",
+    "상품권"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "3c17a633505fa6d932e8bc2751447b1f3bd82472",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 ‘월간 십일절’ 진행",
+   "desc": "‘LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg’(189만원대), ‘LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L’(179만원대), ‘LG 휘센 오브제컬렉션 뷰II 에어컨 2in1’(179만원대) 등 인기 생활가전들을...",
+   "url": "http://www.lawissue.co.kr/view.php?ud=202508110920246933204ead0791_12",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "e72bddeaa9538dc4619b8715b6a9706446a1887a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 마련…프리미엄 가전 특가 내세워",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 준비했다....",
+   "url": "http://www.m-i.kr/news/articleView.html?idxno=1269499",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "22b9cae3ba124564ec9920ea53b69ef518e28dd8",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 십일절서 LG전자 등 프리미엄 가전 특가 판매",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=269722",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "56572c133efc6a7e087f43ad62804bc7458110a3",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 3대 프리미엄 가전 특가 라이브방송",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "http://www.newswell.co.kr/news/articleView.html?idxno=12251",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c3be46ea8041d263d33908e3bfc3e787140d7737",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 ‘월간 십일절’ 3대 프리미엄 가전 특가 라이브방송",
+   "desc": "▲LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg ▲LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L ▲LG 휘센 오브제컬렉션 뷰II 에어컨 2in1 등 인기 생활가전들을 다채롭게 마련했으며 구매 제품에 따라...",
+   "url": "http://theviewers.co.kr/View.aspx?No=3742558",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "ed1a4a8f15abfce5ba86cbb34e459c6384bc9caf",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 'LG전자·바디프랜드·로보락' 가전 특가 판매",
+   "desc": "오는 13일 오후 7시에는 LG전자 라이브 방송을 통해 △세탁기·건조기 세트 △매직스페이스 냉장고 △뷰II 에어컨 2in1 등 'LG 오브제컬렉션' 제품들을 특가에 만나볼 수 있다. 고광일 11번가 영업그룹장은 \"라이브...",
+   "url": "https://www.news1.kr/industry/distribution/5875186",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "384e3dde762097bb109bca899edc7c2bf6316a45",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "프리미엄 가전을 ‘특가’에…11번가, 8월 ‘월간 십일절’ 진행",
+   "desc": "‘LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg’(189만원대), ‘LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L’(179만원대), ‘LG 휘센 오브제컬렉션 뷰II 에어컨 2in1’(179만원대) 등 인기 생활가전들을...",
+   "url": "https://www.viva100.com/article/20250811500058",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "b5bab7ff0c22475a16ed3d04563335d1677d2ea5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, LG전자·바디프랜드·로보락 3대 가전 특가 판매",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "https://zdnet.co.kr/view/?no=20250811082357",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "31f243aabc6d32e3636709cc0f8eee89f0700726",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 ‘월간 십일절’ 실시…\"프리미엄 가전제품 특가 판매\"",
+   "desc": "‘LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg’, ‘LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L’, ‘LG 휘센 오브제컬렉션 뷰II 에어컨 2in1’ 등 인기 생활가전들을 다채롭게 마련했으며, 구매 제품에...",
+   "url": "http://www.thebigdata.co.kr/view.php?ud=202508110803491796a3c244e1c9_23",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "278cf3f8aec1b79b687e48a7bd59a8b7354128ad",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "11번가, 8월 '월간 십일절' 3대 프리미엄 가전 특가 라방",
+   "desc": "'LG 트롬 오브제컬렉션 세탁기/건조기세트 24kg+20kg'(189만원대), 'LG 디오스 오브제컬렉션 매직스페이스 냉장고 870L'(179만원대), 'LG 휘센 오브제컬렉션 뷰II 에어컨 2in1'(179만원대) 등 인기 생활가전들을 다채롭게...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=667844",
+   "published": "2025-08-11",
+   "firstSeen": "2026-12-22",
+   "date": "2025-08-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  }
+ ]
+}

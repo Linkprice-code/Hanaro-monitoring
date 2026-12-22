@@ -1,38 +1,39 @@
 {
+ "version": 2,
  "naver_news": {
   "hanaro": {
    "date": "2026-12-22",
-   "cutoff": "2026-12-21"
+   "cutoff": null
   },
   "hoesan": {
    "date": "2026-12-22",
-   "cutoff": "2016-11-28"
+   "cutoff": null
   },
   "lge": {
    "date": "2026-12-22",
-   "cutoff": "2026-12-16"
+   "cutoff": "2026-11-15"
   },
   "daemyung": {
    "date": "2026-12-22",
-   "cutoff": "2024-11-08"
+   "cutoff": null
   }
  },
  "naver_blog": {
   "hanaro": {
    "date": "2026-12-22",
-   "cutoff": "2026-12-22"
+   "cutoff": "2026-12-14"
   },
   "hoesan": {
    "date": "2026-12-22",
-   "cutoff": "2026-12-20"
+   "cutoff": "2026-12-07"
   },
   "lge": {
    "date": "2026-12-22",
-   "cutoff": "2026-12-22"
+   "cutoff": "2026-12-21"
   },
   "daemyung": {
    "date": "2026-12-22",
-   "cutoff": "2026-12-22"
+   "cutoff": "2026-11-10"
   }
  },
  "naver_cafe": {

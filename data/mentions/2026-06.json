@@ -1,0 +1,1506 @@
+{
+ "items": [
+  {
+   "id": "425cbf5e33ad70a95f87a1400643c73851ac7097",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트 대구범어네거리점, 7월 웨딩·혼수 가전제품 박람회 개최",
+   "desc": "(BESPOKE)'와 LG전자 '오브제컬렉션(Objet Collection)' 등 주요 가전 브랜드의 프리미엄 라인업이 총출동한다. 혼수 필수 품목인 대형 에어컨, TV, 냉장고, 세탁기, 건조기, 인덕션, 식기세척기 등을 한눈에 비교하고 세트로...",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1060478",
+   "published": "2026-06-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "208673668f1762d2d803a881d0527538b35df62c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 베스트샵 죽전본점, 개점 17주년 기념 행사 진행",
+   "desc": "냉장고, 세탁기, 건조기, TV, 스타일러 등 혼수 및 입주 필수 가전을 대상으로 다양한 구매 혜택을 제공하며... 구매 금액에 따라 주방용품, 식기세트, 조리도구 등 사은품을 선택할 수 있으며, 행사 내용은 매장 사정에 따라...",
+   "url": "https://www.dailian.co.kr/news/view/1654893/?sc=Naver",
+   "published": "2026-06-11",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "스타일러"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "6c50b33ad21c0732757fdd1e2a2103dc942160ba",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 트롬 오브제컬렉션 트루스팀 가격보다 먼저 볼 기준",
+   "desc": "세탁 후 빨래를 널고 걷는 수고를 덜어주는 건 기본이고, 집안 어디에 두어도 인테리어를 해치지... 이 모델은 LG전자 온라인 인증점인 대명유통에서 판매하고 있어요. 상세 페이지를 보니 현재 판매가는 1...",
+   "url": "https://blog.naver.com/ggultem24/224331270798",
+   "published": "2026-06-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "트롬",
+    "오브제"
+   ],
+   "groups": [],
+   "extra": {
+    "blog": "ggul"
+   }
+  },
+  {
+   "id": "ba80c0208ca4be94b7e0c375b438c7ceb452c8db",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 트롬 오브제컬렉션 워시콤보 + LG 스타일러 (FH25WA + SC5GMR52S) 완벽 ....",
+   "desc": "깜빡하고 세탁물을 바로 건조기로 옮기지 못해 빨래에서 눅눅한 냄새가 나 다시 세탁기를 돌려야 했던 경험은 누구나 한 번쯤 겪어보았을... LG전자인증점 대명유통을 통해 제공되는 이 세트 구성은 단순한 개별...",
+   "url": "https://blog.naver.com/leejihoon121/224293399679",
+   "published": "2026-06-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-30",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시콤보",
+    "트롬",
+    "오브제",
+    "스타일러"
+   ],
+   "groups": [
+    "combo"
+   ],
+   "extra": {
+    "blog": "생활필수품"
+   }
+  },
+  {
+   "id": "1514ee8be0055ab9215ebde8fc45e0bc1d4d1ea9",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG전자인증점 세탁기 건조기 일체형 화이트 추천 써보니 집안일이 ....",
+   "desc": "LG전자인증점 세탁기 건조기 일체형 화이트 1등급 네이버 할인중 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 네이버쇼핑 naver.me 결론적으로, 세탁에서 건조까지 손 안 대고 한 번에 끝나는...",
+   "url": "https://blog.naver.com/ahnhyang/224330676544",
+   "published": "2026-06-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-30",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "ahnhyang님의 블로그"
+   }
+  },
+  {
+   "id": "de7c745c61a2c7664a1f25d0ac6d61652cfb57fd",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "AI 거품론과 국제결제은행 경고로 흔들리는 미국 증시 및 코스피 반....",
+   "desc": "집안일 시간을 절반으로 줄여주는 똑똑한 가전의 비밀.\" LG AI 오브제컬렉션 워시타워 WA2525IIHF 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me 코스피 8,100선 위협과 환율 급등에 따른 국외...",
+   "url": "https://blog.naver.com/tubebab/224331135835",
+   "published": "2026-06-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "Path of a Financial Professional"
+   }
+  },
+  {
+   "id": "c2de9cd348e08850c8252f497644dfcb5d088924",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 건조기 추천, 10년 넘게 사용한 입장에서 지금 산다면 건조기 20kg R....",
+   "desc": "LG전자인증점 대명유통 naver.me 왜 10kg보다 20kg를 추천하는가 많은 사람들이... 집에서 말리기도 쉽지 않고, 결국 코인세탁소를 찾게 되는 경우도 많다. 개인적으로는 여러 사람이 사용하는 세탁기, 건조기를...",
+   "url": "https://blog.naver.com/3hyeon_mommy/224330397027",
+   "published": "2026-06-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-29",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "삼현맘의 여행생활"
+   }
+  },
+  {
+   "id": "7a37c788dcb049525869da73ba3a6e419c6cc2e4",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "건조기 살까 말까 고민이라면, 10년 LG 건조기 사용한 사람이 말하는 ....",
+   "desc": "예전에는 큰 이불을 세탁하려면 20kg 세탁기가 있는 코인세탁소를 찾아갔다. 기다리는 시간도 있었고... LG전자인증점 대명유통 naver.me 왜 이 제품을 선택하려고 하는지, 그리고 10년 동안 건조기를 사용한...",
+   "url": "https://blog.naver.com/3hyeon_mommy/224330393545",
+   "published": "2026-06-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "삼현맘의 여행생활"
+   }
+  },
+  {
+   "id": "ad7686aa47ce2c1ab71984499d7b167e5d9cd458",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "현대차 주가 전망, 지금이 정말 바닥일까? 핵심 투자 포인트 5가지",
+   "desc": "\"세탁부터 건조까지 인공지능(AI)으로 알아서 맞춰주는, 공간의 품격을 높이는 일체형 워시타워!\" LG AI 오브제컬렉션 워시타워 WA2525IIHF 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me...",
+   "url": "https://blog.naver.com/tubebab/224329686987",
+   "published": "2026-06-28",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "Path of a Financial Professional"
+   }
+  },
+  {
+   "id": "2bef5796a080c7a769407ccf0a5c57f314d86980",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 워시타워 WA2525IIHF vs 워시콤보 FH25WA 비교, 빨래를 ‘끝내는 방식’....",
+   "desc": "LG AI 오브제컬렉션 워시타워 WA2525IIHF 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me 세탁 25kg이 같아도 건조까지 같은 여유는 아닙니다 두 제품 모두 세탁 용량은 25kg입니다. 하지만...",
+   "url": "https://blog.naver.com/expertonexcel/224329509764",
+   "published": "2026-06-28",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "워시콤보",
+    "오브제"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "코어결(CORE GYEOL)"
+   }
+  },
+  {
+   "id": "b82130c0327d668cef1386d133e21ec8ee782908",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "대명유통 공식몰 단독 건조기, 인덕션, 광파오븐 구매 이벤트",
+   "desc": "LG트롬건조기로 세탁건조의 신세계를 경험하세요 대명유통 공식몰에서 RG20WN 구매 시 빨래 관리에 함께 쓰기 좋은 캡슐세제와 드라이시트를 구매자 전원에게 드립니다! 광파오븐 MLJ39WW 구매 시 오븐...",
+   "url": "https://blog.naver.com/lgdmut1264/224327762795",
+   "published": "2026-06-26",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-26",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트"
+   ],
+   "products": [
+    "건조기",
+    "트롬"
+   ],
+   "groups": [
+    "dryer"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "59dfcf462e0aae19cb7d906210db59c4f4f5457b",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "이거 없으면 후회하는 신혼집 살림템 3가지",
+   "desc": "ㅎㅎㅎ 그런데 세상은 날이 갈수록 더 편리해지더라구요 워시타워의 단점이 세탁 끝난 뒤 젖은 빨래를... 올인원 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me 신혼집은 결국 집안일 줄이기...",
+   "url": "https://blog.naver.com/richqueen24/224326338616",
+   "published": "2026-06-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-25",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "머니인포켓"
+   }
+  },
+  {
+   "id": "9b4c40d50921c810119dfd00376d8e7fced063c7",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "마이크론 실적 발표 전야, 폭풍 전야의 반도체 시장과 우리가 준비....",
+   "desc": "LG AI 오브제컬렉션 워시타워 WA2525IIHF 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me 유가 하락의 안도감과 여전한 금리 부담, 안개 속 매크로 환경 지정학적 리스크가 다소 완화되면서...",
+   "url": "https://blog.naver.com/tubebab/224326259711",
+   "published": "2026-06-24",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "Path of a Financial Professional"
+   }
+  },
+  {
+   "id": "e6e78a78e72e16342b033a120e90fd42e75ad696",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "02.인생은 선택의 연속, 무엇을 포기하셨나요? 기회비용이란?",
+   "desc": "LG 트롬 오브제컬렉션 세탁기건조기 세트 + LG QNED AI TV (FX24ENR-GNG + 86QNED75AEA) LG전자인증점 대명유통 naver.me #기회비용 #매몰비용 #경제학기본원리 #경제학공부 #경제학개론 #명시적비용 #암묵적비용...",
+   "url": "https://blog.naver.com/today_330/224326021070",
+   "published": "2026-06-24",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-24",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "머니인생"
+   }
+  },
+  {
+   "id": "8bc6ebbbbb6da219f24d3958dd37958064632eaf",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "장마철 빨래에 꼭 필요한 가전은? LG 트롬 건조기 추천",
+   "desc": "이번에 LG 트롬 드럼세탁기와 건조기를 함께 설치해서 직렬 구조로 세탁 동선을 만들었어요. 예전에는... LG 오브제컬렉션 건조기 RD20WSQ 화이트 20kg 트루스팀 이불 빨래건조기 1등급 LG전자인증점 대명유통...",
+   "url": "https://blog.naver.com/it_sej/224325391681",
+   "published": "2026-06-24",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-24",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "일상을 예술처럼"
+   }
+  },
+  {
+   "id": "020910fb6ef7875effa36eff0271a1a514147a43",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "매크로 악재도 없는데 갑작스런 폭락? 코스피 서킷브레이커 발동과 ....",
+   "desc": "LG AI 오브제컬렉션 워시타워 WA2525IIHF 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me 전쟁도 미국 악재도 없는데 왜? 하락의 주범은 거대한 '반도체 차익 실현' 주식 시장이 이렇게...",
+   "url": "https://blog.naver.com/tubebab/224324705908",
+   "published": "2026-06-23",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "Path of a Financial Professional"
+   }
+  },
+  {
+   "id": "38da66d0076e98f3158dfec87d77cea54f98731f",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 오브제컬렉션 건조기 RD20WSQ 추천, 워킹맘 한 달 써보니 이불 걱정....",
+   "desc": "LG전자인증점 대명유통 naver.me 결론적으로, 트루스팀 + 20kg 대용량이라는 조합이 워킹맘한테 확실히... 세탁기가 16kg 이하라면 건조기 20kg가 오히려 세탁물 나눠 넣은 뒤 한 번에 건조하기 좋은 구성임....",
+   "url": "https://blog.naver.com/zq333/224323571129",
+   "published": "2026-06-23",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-23",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "그냥 노는데"
+   }
+  },
+  {
+   "id": "512ea1d3f57149f420ea055bf37e49457361570b",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 오브제컬렉션 건조기 RD20WSQ 20kg 트루스팀 사용 후기",
+   "desc": "LG 오브제컬렉션 건조기 RD20WSQ 화이트 20kg 트루스팀 이불 빨래건조기 1등급 LG전자인증점 대명유통... 깔끔한 오브제 디자인 세탁실 분위기를 단번에 바꿔줄 만큼 디자인이 무척 예뻐요. 오브제컬렉션 특유의...",
+   "url": "https://blog.naver.com/lxehxnjxn/224323325705",
+   "published": "2026-06-22",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-22",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "dryer"
+   ],
+   "extra": {
+    "blog": "예지닝의 쇼핑리뷰"
+   }
+  },
+  {
+   "id": "7a5e473b8be3c486377fc7d4c4d1db0e1dbbaeb7",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "건조기 추천, LG 오브제컬렉션 RD20WSQ 써보니 장마철에 진짜 든든했음",
+   "desc": "아침 출근 전에 세탁기 돌려놓고 나갔다가 저녁에 와서 만져보면... 집 세탁실에 더 맞겠다 싶어 골랐음. 비슷한 고민 하시는 분들이 이... LG전자인증점 대명유통 naver.me LG 오브제컬렉션 건조기 RD20WSQ...",
+   "url": "https://blog.naver.com/looca312/224321534055",
+   "published": "2026-06-20",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-20",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "나나의 쇼핑일기"
+   }
+  },
+  {
+   "id": "8679ec2d57963851bf600ef39a107b1b333e2d02",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 오브제컬렉션 건조기 RD20ENE 후기 모음·인공지능 6모션 건조 정리 ....",
+   "desc": "건조기 들이고 싶은데 크고 투박한 게 거실이나 세탁실에 두면 눈에 띌까 봐 망설인 적 없으셨나요?... LG전자인증점 대명유통 naver.me [ 목 차 ] 1. 건조기 구매 전 많이 고민하는 부분 2. LG 오브제컬렉션...",
+   "url": "https://blog.naver.com/digitalremedyroom/224321343488",
+   "published": "2026-06-20",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "dryer"
+   ],
+   "extra": {
+    "blog": "디지털약방 (Digital Remedy Room)"
+   }
+  },
+  {
+   "id": "7687509cf64e22cd19b04a47404d718a02d0cb79",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "스페이스X 국내 수혜주 해외 ETF 투자 및 직접 구매 하기(+소수점 투....",
+   "desc": "LG AI 오브제컬렉션 워시타워 WA2525KDF 세탁기 건조기 일체형 블랙 1등급 LG전자인증점 대명유통 naver.me 결론: 우주 패권 시대, 영리한 자산 배분 전략이 필요할 때 스페이스X의 나스닥 상장은 단순히 한...",
+   "url": "https://blog.naver.com/kkachitong/224321191584",
+   "published": "2026-06-19",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "❤️까치통❤️"
+   }
+  },
+  {
+   "id": "88f5472826a29b59bbbd482991c92b9b42a5d9db",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "삼성 세탁기 비스포크 AI 콤보 장단점 총정리｜LG 워시콤보 비교, 어....",
+   "desc": "보면 세탁실이 좁은데 세탁기 따로, 건조기 따로 설치하면 생각보다 공간을 많이 차지합니다 그런데... 올인원 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me 오늘 글이 도움이 되셨다면...",
+   "url": "https://blog.naver.com/ssoonizip/224320287758",
+   "published": "2026-06-18",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시콤보",
+    "비스포크"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "집쑤니 리빙하우스"
+   }
+  },
+  {
+   "id": "ecf46301632eace57357ff026d290283ddab6f36",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "스페이스X(SPCX) 주식 구매 방법 완벽 정리 — 한국 투자자를 위한 가....",
+   "desc": "스페이스X 전체 지분의 5% 미만만 상장된 만큼 유통 주식 수가 적고, 상장 초기 변동성이 클 수... LG AI 오브제컬렉션 워시타워 WA2525KDF 세탁기 건조기 일체형 블랙 1등급 LG전자인증점 대명유통 naver.me...",
+   "url": "https://blog.naver.com/jouser/224320282255",
+   "published": "2026-06-18",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "하루의 쉼표"
+   }
+  },
+  {
+   "id": "25f3dd241d29c2a94eae21ce19109f5e7ef51cee",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "국가대표가전 국민응원대축제 혜택 및 추천제품 정리",
+   "desc": "국민응원대축제 ⬇️ #대명유통 #LG전자 #LG전자온라인인증점 #국민응원대축제 #LG전자세일 #LG인덕션 #BEI3QKHLOE #워시타워 #일체형세탁기건조기 #W2420WDR #W2421WAMR #올인원세탁건조기 #워시콤보 #건조기 #인덕션",
+   "url": "https://blog.naver.com/lgdmut1264/224319842628",
+   "published": "2026-06-18",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-18",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "워시타워",
+    "워시콤보"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "ffd13dcd87d70145df3bde6af1605efdc08ec2fe",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG가전 세트 구매했다면? 대명유통 구매 고객 감사 혜택 총정리",
+   "desc": "LG전자 온라인인증점 대명유통에서 LG가전 세트로 냉장고, 세탁기, 건조기, 워시타워 등 여러 제품을 한... 예를 들어 제품 설치 후 주방/세탁실이 어떻게 달라졌는지, 세트로 구매했을 때 어떤 점이 편했는지...",
+   "url": "https://blog.naver.com/lgdmut1264/224318725070",
+   "published": "2026-06-17",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-17",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "c33b0a340eeda71614857bef4f162dee393e95a6",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "대명유통 공식몰 워시타워 신모델 리뷰 이벤트 총정리",
+   "desc": "워시타워는 세탁기와 건조기를 하나의 일체형 구조로 사용할 수 있어 공간 활용은 물론, 세탁부터 건조까지 편리하게 관리할 수 있는 대표적인 세탁건조기 세트 제품인데요. 이번 대명유통 공식몰 리뷰...",
+   "url": "https://blog.naver.com/lgdmut1264/224317603934",
+   "published": "2026-06-16",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-16",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "이벤트"
+   ],
+   "promo": [
+    "이벤트"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "e50728ab27f487b2dc7adc95f3046f57c2e2b501",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "대명유통 공식몰 마케팅 수신동의 전환 이벤트 5,000원 쿠폰 받는 법",
+   "desc": "특히 대명유통 공식몰에서는 LG전자 온라인 인증점 상품의 구매 뿐만 아니라 구독까지 가능하기 때문에 세탁기, 건조기, 냉장고, TV, 인덕션 등 가전 구매 예정이 있다면 이번 이벤트를 꼭 확인해보시기...",
+   "url": "https://blog.naver.com/lgdmut1264/224317563787",
+   "published": "2026-06-16",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "이벤트",
+    "구독"
+   ],
+   "promo": [
+    "쿠폰",
+    "이벤트"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "42379d313b3c10a1b9208085123b8a1b354605df",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "우리집 신혼집 가전은 LG! 필수 가전제품 냉장고 워시타워 선택한 이....",
+   "desc": "LG전자인증점 대명유통 naver.me 양문형 냉장고로 냉동실과 냉장고 다 나눠져있구요 트롬 워시타워 필수!... 다음 세탁물을 또 세탁기 돌릴 수 있다는 것이 큰 장점이었습니다 특히 애기 빨레 생기면 워시타워가...",
+   "url": "https://blog.naver.com/amy209/224316891670",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "워시타워",
+    "트롬"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "해짱투어(ღˇ◡ˇ)"
+   }
+  },
+  {
+   "id": "463ffe11f365815253879f80babdd74ea770d287",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "\"세탁 후 매번 후회했던 이불 건조, 트루스팀으로 바꾸고 나서...\" LG ....",
+   "desc": "LG 오브제컬렉션 건조기 RD20WSQ 화이트 20kg 트루스팀 이불 빨래건조기 1등급 : LG전자인증점 대명유통... • 트루스팀으로 냄새가 줄어들어요 • 대용량이라 이불 건조에 편해요 보관 사용 후 보관은 세탁실...",
+   "url": "https://blog.naver.com/stricthw/224316745318",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "건조기",
+    "오브제"
+   ],
+   "groups": [
+    "dryer"
+   ],
+   "extra": {
+    "blog": "stricthw님의 블로그"
+   }
+  },
+  {
+   "id": "0661df085cf379d732e1e3cccafb73ac7da5bec8",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "세탁기건조기세트 일체형 워시타워 W20WD, W2420WDR 비교",
+   "desc": "W20WD는 대명유통에서 꾸준히 판매되어 온 스테디셀러 워시타워 모델입니다. 2026년 변경된 기준에 따라 세탁기 에너지소비효율등급은 2등급이지만 세탁 24kg, 건조 20kg 대용량 구성과 트루스팀 기능...",
+   "url": "https://blog.naver.com/lgdmut1264/224316511744",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "f14b9122e137ea1918802a77403e902e6d5ffd83",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "\"직접 써보고 나서야 알게 된 세탁기 건조기 차이...\" LG AI 오브제컬....",
+   "desc": "LG AI 오브제컬렉션 워시타워 WA2525IIHF 세탁기 건조기 일체형 화이트 1등급 : LG전자인증점 대명유통... 쓰다 보니 설치 공간이 줄어든 점이 실생활에서 꽤 편하더라고요, 세탁과 건조를 한 번에 처리하는 점은...",
+   "url": "https://blog.naver.com/stricthw/224316275688",
+   "published": "2026-06-15",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-15",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "stricthw님의 블로그"
+   }
+  },
+  {
+   "id": "21360948beb5b4034d3b8c1858820ad341450e07",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 트롬 세탁기건조기 세트 + QNED AI TV, 2026년 구매 전 확인할 점은?",
+   "desc": "이 패키지는 LG 공식판매점인 (주) 대명유통에서 판매하고 있고, 현재 6,170,000원의 정가에서 40... 건조기가 위에, 세탁기가 아래에 배치되어 있어 세탁물을 옮기기도 편리해 보이고요. TV 역시 슬림한...",
+   "url": "https://blog.naver.com/angbbu_/224314339665",
+   "published": "2026-06-14",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-14",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "얼렁뚱땅 앙뿌"
+   }
+  },
+  {
+   "id": "06e69345a5d4c860af1f1b757702bba9f4b4a489",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 트롬 오브제컬렉션 RD20WSQ 건조기 직접 써보고 정리한 후기, 16% 할....",
+   "desc": "LG전자인증점 대명유통 naver.me [ 목 차 ] 1. 건조기 사기 전 자꾸 망설였던 부분 2. RD20WSQ 스펙 및 주요... 잡아줘서 세탁 없이 리프레쉬만 돌려도 됩니다. ✔ 콘덴서 자동 세척 오래 쓰다 보면 콘덴서에 먼지가...",
+   "url": "https://blog.naver.com/digitalremedyroom/224314912727",
+   "published": "2026-06-13",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-13",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [
+    "사기"
+   ],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "dryer"
+   ],
+   "extra": {
+    "blog": "디지털약방 (Digital Remedy Room)"
+   }
+  },
+  {
+   "id": "64ab33423ba6081b8df607177fcd7a06ebe28a74",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG전자 공식인증점 라이브 ON! 오늘 오후 2시 공식몰 라이브 혜택 총....",
+   "desc": "대명유통 공식몰 라이브 일정 6월 12일 금요일 오후 2시 이번 라이브는 세탁기건조기, 인덕션, 광파오븐 등 인기 LG가전 제품을 좋은... 실사용 빈도가 높아 만족도가 높은 구성으로 준비했으니 특히 세탁가...",
+   "url": "https://blog.naver.com/lgdmut1264/224313714464",
+   "published": "2026-06-12",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-12",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [
+    "라이브",
+    "공식인증점"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "27356145e6a16066d3d98f624cfb207f1be63f60",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "엘지 LG 전자 신혼 가전 설치 후기 투인원 에어컨 시공 비용",
+   "desc": "인덕션 / 세탁건조 콤보 + 수납함 / 투인원에어컨 / 스탠바이미... CDS유통 naver.me 엘지 가전 배송 설치 기사님이 설치 후에 올바른... 올인원 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me...",
+   "url": "https://blog.naver.com/nanaseries/224313561313",
+   "published": "2026-06-12",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-12",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "나나시리즈"
+   }
+  },
+  {
+   "id": "bed25dab695cf532858b09a49c887769805293f9",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "브라이언이 추천한 세탁용품 및 빨래 순서와 팁 정리 (3) 컬러 & 속옷....",
+   "desc": "그리고 특이했던 점이, 워시콤보 + 미니세탁을 할수 있는 ai 세탁기가 있었는데?! 처음봄! 동시에... LG 트롬 오브제컬렉션 워시콤보 + LG 스탠바이미 2 (FH25WA + 27LX6TEGA) LG전자인증점 대명유통 naver.me...",
+   "url": "https://blog.naver.com/plainarchive_/224313424247",
+   "published": "2026-06-12",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-12",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "워시콤보",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "combo"
+   ],
+   "extra": {
+    "blog": "PlainArchive"
+   }
+  },
+  {
+   "id": "8bc31c351ac3b94c9fa9270e521e94eac1a851c3",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "6월 LG전자세일 가전 동시구매 혜택 총정리 및 추천세트는?",
+   "desc": "특히 세탁기, 건조기, 워시타워, 워시콤보처럼 구매금액이 큰 제품을 구매할 예정이라면 인덕션... 6월 이베이(G마켓, 옥션) 워시타워 워시콤보 추천 모델 대명유통 G마켓&옥션 용량별 세탁건조기 베스트...",
+   "url": "https://blog.naver.com/lgdmut1264/224312915461",
+   "published": "2026-06-11",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-11",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "세일"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "워시타워",
+    "워시콤보"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "e7c30d55790980c61aa5d4ac169aa6d9518f0f20",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "브라이언 유튜브 운동복 빨래 & 운동화 세탁 꿀팁! 워시콤보 세탁기 ....",
+   "desc": "올인원 세탁기 건조기 일체형 화이트 1등급 LG전자인증점 대명유통 naver.me ③ 세탁실 공간 활용 자석 선반 *제품명: 살림생각 다용도 슬라이딩 냉장고 자석 선반 *특징: 세탁기 옆면에 붙여서 사용하는 자석...",
+   "url": "https://blog.naver.com/matnanding/224312904675",
+   "published": "2026-06-11",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-11",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시콤보"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "Yours, paupau"
+   }
+  },
+  {
+   "id": "c7204670bacb745c875df11dbfe17fe5e55b66b4",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 오브제컬렉션 트롬 워시타워 구매 전 필독! 세탁기 건조기 고민 ....",
+   "desc": "세탁 25kg, 건조 20kg 용량이 필요하면 아래를 참고 하세요 LG전자 트롬 오브제컬렉션 워시타워 W20WZNM 세탁25kg 건조20kg LG전자인증점 대명유통 naver.me # LG오브제컬렉션 #트롬 #워시타워 #세탁기 #엘지세탁기...",
+   "url": "https://blog.naver.com/airbag1/224302154078",
+   "published": "2026-06-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "슈마여행의 재밌는 IT"
+   }
+  },
+  {
+   "id": "d29d43a921a8ea4d88c70d9c049ef4ad5b70e2d1",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "엘지전자 엘지워시콤보 후기, 워시타워 살까 고민하다 최종 선택한 ....",
+   "desc": "세탁기건조기 일체형 가전을 찾고 계신 분들이라면 한 번쯤... 들었고, 세탁과 건조를 한 번에 해결할 수 있다는 점도 큰 장점으로... LG전자인증점 대명유통 naver.me 엘지워시콤보 써보니 좋았던 점 가장...",
+   "url": "https://blog.naver.com/tjwjsdkdlwm/224306199480",
+   "published": "2026-06-05",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-05",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워",
+    "워시콤보"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "자랑맘스에딧 | 육아·여행·생활 꿀팁"
+   }
+  },
+  {
+   "id": "502b73a3c5e0bfcbc9afc32f169a716a71d71a59",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 트롬 오브제컬렉션 RD20ENE 20kg 히트펌프 건조기 추천 후기｜워킹맘....",
+   "desc": "평균 한 회 12~14kg 정도인데, 오히려 LG가 안방 쪽 세탁기 위에... 세탁소 맡기던 니트도 이젠 그냥 집에서 돌림. ② 20kg 용량이라 한... LG전자인증점 대명유통 naver.me LG전자 트롬 오브제컬렉션 RD20ENE 20kg 건조기...",
+   "url": "https://blog.naver.com/looca312/224306539230",
+   "published": "2026-06-05",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-05",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "나나의 쇼핑일기"
+   }
+  },
+  {
+   "id": "de5bcf37dd55f973ee845ce1f0a4beb94f46d388",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 트롬 오브제컬렉션 RD 23kg 트루스팀 건조기 추천 후기｜워킹맘 4인....",
+   "desc": "설치기사님 두 분이 와서 약 40분 만에 세탁기 위에 직결식으로... 톤이라서 세탁실이 갑자기 카페 한쪽처럼 보이는 거 있죠. 문 여는... LG전자인증점 대명유통 naver.me LG 트롬 오브제컬렉션 트루스팀 건조기 RD...",
+   "url": "https://blog.naver.com/looca312/224305929388",
+   "published": "2026-06-04",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-04",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "나나의 쇼핑일기"
+   }
+  },
+  {
+   "id": "647450351bcad1101d3be36f1d01e58b1a2c5893",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 트롬 오브제컬렉션 건조기 추천 4인 가족 실내 설치 RD21ESE",
+   "desc": "세탁기를 LG 트롬으로 너무 만족스럽게 쓰고 있어서 건조기도 자연스럽게 LG 트롬으로 선택했고, 4인 가족이라 세탁물이 많은 만큼... LG 트롬 오브제컬렉션 트루스팀 건조기 RD21ESE 21kg LG전자인증점 대명유통...",
+   "url": "https://blog.naver.com/wonderlena/224305555759",
+   "published": "2026-06-04",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-04",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ],
+   "extra": {
+    "blog": "ᴍʏ ʜᴏᴍᴇ, ᴍʏ sᴛʏʟᴇ, ᴍʏ sᴛᴏʀʏ"
+   }
+  },
+  {
+   "id": "2bd45e54f41936555f14e3ca10e1fdc4b0c1fd9b",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "매일 빨래하는 집에 꼭 필요한 LG 워시타워",
+   "desc": "경우에 세탁+건조를 동시에 사용할 수 있다는 점이 좋습니다. 수건, 속옷 양말, 색별로 옷 따로 빨다... 사용할 수 있는 거 같습니다. LG전자 트롬 워시타워 오브제컬렉션 WL21GGN 25kg+21kg LG전자인증점 대명유통 naver.me",
+   "url": "https://blog.naver.com/ckwldn3/224304824177",
+   "published": "2026-06-03",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-03",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "Bibbidi Bobbidi Boo"
+   }
+  },
+  {
+   "id": "e6b6181a1fb03d9d933b7f777aa99e70e4af4954",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "삼성 LG 건조기 차이점, 수동 자동 세척 장단점 비교",
+   "desc": "LG 건조기: 콘덴서 자동세척 시스템의 특징 LG 건조기는 건조 과정에서 젖은 세탁물로부터 추출된 수분... LG전자인증점 대명유통 naver.me 개인적으로 직접 하는 위생적인 관리를 선호하신다면 삼성을, 관리의...",
+   "url": "https://blog.naver.com/comfyreview/224303813206",
+   "published": "2026-06-02",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "건조기"
+   ],
+   "groups": [
+    "dryer"
+   ],
+   "extra": {
+    "blog": "풀픽 (Full-Pick)"
+   }
+  },
+  {
+   "id": "5329376f6747598725b2050b258ee5f4360d7cf1",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG전자 트롬 오브제컬렉션 워시타워 W20WZNM 세탁기 건조기 세트 LG전....",
+   "desc": "가격이 부담스럽게 느껴질 수도 있지만, 세탁기와 건조기를 따로 구매하는 비용과 비교해보면 오히려... LG트롬워시타워 #W20WZNM #세탁건조기 #스마트가전 #가전제품추천 #대명유통 #집들이선물 #신혼가전",
+   "url": "https://blog.naver.com/uthpring/224302337487",
+   "published": "2026-06-02",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-02",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "워시타워",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "set"
+   ],
+   "extra": {
+    "blog": "."
+   }
+  },
+  {
+   "id": "4927822a3e83783d70ff909497511a363c1d419d",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 식기세척기와 LG 청소기, 집안일이 쉬워지는 스마트 조합",
+   "desc": "이제는 가전이 집안일을 대신하는 시대입니다. LG 식기세척기와 LG 청소기 조합이라면 주방과 거실... LG 디오스 오브제컬렉션 식기세척기 + LG 코드제로 A9S (DUE6BGL1E + AI927WA) LG전자인증점 대명유통 naver.me...",
+   "url": "https://blog.naver.com/markroad/224321503706",
+   "published": "2026-06-20",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-20",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "오브제"
+   ],
+   "groups": [],
+   "extra": {
+    "blog": "라일락향기"
+   }
+  },
+  {
+   "id": "8e952e42341e15d8d4ed982dd2da4639189609cd",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "최대 6만 원 즉시 차감… 6~7월 한정 네이버페이 카드 결제 프로모션 ....",
+   "desc": "LG전자 판매망: LG전자공식판매점 CDS유통, 신영플러스, 더베스트지성, 대명유통, 삼정, 경남 인증점 등이 포함됩니다. 대형 가전 브랜드의 공식 인증 파트너사 제품을 구매할 때 명시된 기준 금액을 충족하면...",
+   "url": "https://blog.naver.com/yotale21/224319448399",
+   "published": "2026-06-18",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-18",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [],
+   "groups": [],
+   "extra": {
+    "blog": "News News"
+   }
+  },
+  {
+   "id": "3ee04795472aff8f721223eaa338750cebffdbdf",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 건조기 20kg | 스팀 살균에 수건이 호텔 수건처럼 폭신해졌어요",
+   "desc": "의류건조기가 단순히 빠르게 말리는 가전이 아니라는 걸 써보고 나서야 알게 됐어요. LG전자인증점 대명유통에서 정품으로 편하게 구매하세요. ✅ 수건·이불 관리 신경 쓰는 분 — 트루스팀 스팀 살균으로...",
+   "url": "https://blog.naver.com/littletrano/224316486264",
+   "published": "2026-06-16",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-16",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "건조기"
+   ],
+   "groups": [
+    "dryer"
+   ],
+   "extra": {
+    "blog": "리틀티라노의 리뷰공간"
+   }
+  },
+  {
+   "id": "d8ce01cb9436e92e9a8417db74ff54758d392bc6",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 오브제컬렉션 스타일러 SC5GMR52S 5벌바지 추천 후기｜워킹맘 옷관....",
+   "desc": "백색 가전 어색한 집에도 잘 어울려요. LG 오브제컬렉션 스타일러 네이버 할인중 LG 스타일러 오브제컬렉션 + LG 코드제로 AI 로보킹 올인원 (SC5GMR52S + B95AWBH) LG전자인증점 대명유통 naver.me 26년형 LG...",
+   "url": "https://blog.naver.com/looca312/224307389089",
+   "published": "2026-06-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-06",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "오브제",
+    "스타일러"
+   ],
+   "groups": [],
+   "extra": {
+    "blog": "나나의 쇼핑일기"
+   }
+  },
+  {
+   "id": "62895aa8b6b3e178fcb1ef6ae74fc6bf96eaf35c",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG 스타일러와 퓨리케어 공기청정기 1달 사용 후기 장단점 정리",
+   "desc": "상세 정보 확인하기 LG 스타일러 + LG 퓨리케어 AI 360 공기청정기 (SC5GMR52S + AS285DWWC) LG전자인증점 대명유통 naver.me #LG스타일러 #LG퓨리케어 #공기청정기추천 #가전제품후기 #거실인테리어 #삶의질상승...",
+   "url": "https://blog.naver.com/malk07/224303808631",
+   "published": "2026-06-04",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-04",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "스타일러"
+   ],
+   "groups": [],
+   "extra": {
+    "blog": "하루 ,"
+   }
+  },
+  {
+   "id": "e36aa1f8fe6f0be60ba8670fb4fa2a01da22dd0d",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "2026 장마철 대비 필수! LG 휘센 오브제컬렉션 제습기 N 쇼핑 라이브 ....",
+   "desc": "LG전자인증점 대명유통은 LG전자가 생산한 정품만을 판매하며, 동일한 A/S 혜택을 제공합니다.... 이제 제습기는 단순히 특정 계절에만 사용하는 가전제품이 아니라, 1년 내내 쾌적함을 유지하는 필수...",
+   "url": "https://blog.naver.com/silverjy/224305192345",
+   "published": "2026-06-04",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "라이브"
+   ],
+   "promo": [],
+   "products": [
+    "오브제"
+   ],
+   "groups": [],
+   "extra": {
+    "blog": "모두의 커넥터"
+   }
+  },
+  {
+   "id": "f06a54a0325cf86b1fc214a0b7abed8f7824d534",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "LG가전 할인받는 방법 네이버페이 6% 카드할인 혜택 총정리",
+   "desc": "⬇️ 네이버페이 간편결제 혜택 적용 방법⬇️ #네이버페이혜택 #네이버페이카드할인 #LG가전할인 #워시타워할인 #워시콤보할인 #건조기할인 #인덕션할인 #광파오븐할인 #대명유통 #대명유통공식몰...",
+   "url": "https://blog.naver.com/lgdmut1264/224303743698",
+   "published": "2026-06-02",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-02",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "%",
+    "카드할인"
+   ],
+   "products": [
+    "건조기",
+    "워시타워",
+    "워시콤보"
+   ],
+   "groups": [
+    "set",
+    "combo"
+   ],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  },
+  {
+   "id": "6a7b35bae89653705a72a675c61235cce7119554",
+   "brand": "daemyung",
+   "source": "naver_blog",
+   "title": "네이버 응원세일 매일 오후 12시, 20% 할인 선착순 쿠폰 (~6/30)",
+   "desc": "2026 축구대축제 응원세일 20% 할인 쿠폰 혜택을 LG전자 온라인인증점 대명유통에서 안내드리겠습니다... 쿠폰 사용을 위해 네이버페이 약관 동의가 필요합니다 [대형 가전 / 소형 가전 20% 할인 쿠폰] 대형...",
+   "url": "https://blog.naver.com/lgdmut1264/224302881270",
+   "published": "2026-06-01",
+   "firstSeen": "2026-12-22",
+   "date": "2026-06-01",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "쿠폰",
+    "선착순",
+    "세일",
+    "%"
+   ],
+   "products": [],
+   "groups": [],
+   "extra": {
+    "blog": "LG전자 온라인 인증점 대명유통 블로그"
+   }
+  }
+ ]
+}
