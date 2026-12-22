@@ -179,7 +179,7 @@ async function mentionWeekly(src, n = 8, grp = null) { // grp: 제품군을 주�
     const v = rows[k];
     const cells = v.map((x, i) => {
       if (!startOf[b]) return '<td class="num"><span class="no" title="아직 수집 전">–</span></td>';
-      if (unknown(b, weeks[i])) return `<td class="num"><span class="no" title="${noDate ? `첫 수집일(${startOf[b]}) 이전이라 미확인` : `첫 수집 100건 범위(${cutoff[b]}~) 밖이라 미확인`}">–</span></td>`;
+      if (unknown(b, weeks[i])) return `<td class="num"><span class="no" title="${noDate ? `첫 수집일(${startOf[b]}) 이전이라 미확인` : `첫 수집 1,000건 범위(${cutoff[b]}~) 밖이라 미확인`}">–</span></td>`;
       const back = startOf[b] && weeks[i][1] < startOf[b];
       const a = x ? 0.08 + 0.42 * (x / max) : 0;
       return `<td class="num heat${back ? ' back' : ''}" style="--a:${a.toFixed(2)}">${x || '<span class="no">0</span>'}</td>`;
@@ -193,7 +193,7 @@ async function mentionWeekly(src, n = 8, grp = null) { // grp: 제품군을 주�
   const foot = `<tr class="total"><td>경쟁사 합계</td>${colSum.map((x) => `<td class="num"><b>${x}</b></td>`).join('')}<td class="num"><b>${colSum.reduce((s, x) => s + x, 0)}</b></td><td class="num">${last >= 1 ? delta(colSum[last], colSum[last - 1]) : '–'}</td></tr>`;
   const note = !start ? ''
     : noDate ? ` 카페 글은 API가 작성일을 주지 않아 매일 새로 발견된 글을 그날 수(수집일 기준)로 셉니다. 수집을 시작한 ${start} 이전 주는 '–'(미확인)입니다.`
-    : ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로(브랜드를 나중에 추가한 경우 그 브랜드의 첫 수집일 기준), 첫 수집 때 검색된 최근 100건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 100건보다 더 이전이라 확인하지 못한 주(미확인)입니다.`;
+    : ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로(브랜드를 나중에 추가한 경우 그 브랜드의 첫 수집일 기준), 첫 수집 때 검색된 검색어별 최근 1,000건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 범위보다 더 이전이라 확인하지 못한 주(미확인)입니다.`;
   const lastErr = (D.runs?.[0]?.results || []).find((y) => y.collector === src && y.status === 'error');
   const errBox = lastErr ? `<div class="empty" style="border-color:#c4302b;color:#c4302b;text-align:left"><b>최근 수집 실패 (${esc(D.runs[0].runAt.slice(0, 16).replace('T', ' '))})</b> — ${/활성화되어 있지 않/.test(lastErr.message) ? `네이버 클라우드 NAVER API HUB의 앱에서 <b>${info.label} 검색 API</b>가 켜져 있지 않습니다. 앱 설정에서 해당 API를 추가한 뒤 Actions에서 다시 실행하세요.` : esc(lastErr.message)}</div>` : '';
   return `${errBox}<p class="note wksub">네이버 ${info.label} ${info.unit} 수 · ${info.basis} · 최근 ${n}주(월~일)</p>

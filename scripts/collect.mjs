@@ -1,5 +1,6 @@
 // 매일 자동 수집 (네이버 전용): 네이버 검색 API(뉴스·블로그·카페) + 데이터랩 쇼핑인사이트
 // 공식 API만 사용합니다. 검색 결과 화면·광고 화면을 긁어오지 않습니다.
+import fs from 'node:fs';
 import path from 'node:path';
 import {
   DATA, ROOT, kstDate, kstIso, readJson, writeJson, sha1, stripTags, matchesBrand,
@@ -16,12 +17,18 @@ const log = (collector, brand, status, count = 0, message = '') => {
 };
 
 const seenFile = path.join(DATA, 'state/seen.json');
-const seen = readJson(seenFile, {});
+let seen = readJson(seenFile, {});
 const tsFile = path.join(DATA, 'timeseries.json');
-const ts = readJson(tsFile, { days: {} });
+let ts = readJson(tsFile, { days: {} });
 // 출처·업체별 첫 수집일과, 첫 수집이 100건 한도에 걸렸을 때 빠짐없이 확인된 가장 이른 날짜(cutoff)
 const startedFile = path.join(DATA, 'started.json');
-const started_ = readJson(startedFile, {});
+let started_ = readJson(startedFile, {});
+// 수집 방식이 바뀌면(버전이 다르면) 네이버 언급 데이터를 비우고 처음부터 다시 수집. 수동 등록(data/manual)은 건드리지 않음
+const COLLECT_VERSION = 2;
+if (started_.version !== COLLECT_VERSION && (process.env.NAVER_BLOG_CLIENT_ID || process.env.NAVER_CLIENT_ID)) {
+  fs.rmSync(path.join(DATA, 'mentions'), { recursive: true, force: true });
+  seen = {}; ts = { days: {} }; started_ = { version: COLLECT_VERSION };
+}
 const firstRunForSource = (src, brand) => !started_[src]?.[brand];
 
 const monthFiles = {};
@@ -82,35 +89,49 @@ async function collectNaver() {
       const [id, secret] = keyOf(pre);
       if (!id || !secret) { log(src, brand.id, 'skipped', 0, `NAVER_${pre}_CLIENT_ID/SECRET 또는 NAVER_CLIENT_ID/SECRET 미설정`); continue; }
       try {
-        // 네이버 클라우드 NAVER API HUB(2026년 신규 발급 방식). 검색어마다 최신 100건
+        // 네이버 클라우드 NAVER API HUB(2026년 신규 발급 방식). 한 번에 100건, 최대 1,000건까지 넘겨 봄
         const baseline = firstRunForSource(src, brand.id);
-        const queries = brand.queries || [brand.query];
-        let added = 0, matched = 0, got = 0, total = null, cutoff = null, full = 0;
+        const queries = brand.queries;
+        const recent = kstDate(new Date(TODAY + 'T00:00:00Z'), -2);
+        let added = 0, matched = 0, got = 0, total = null, full = 0;
+        const cuts = []; // 검색어별: 1,000건을 다 채운 경우 확인된 가장 이른 날짜
+        const counts = [];
         for (const [qi, q] of queries.entries()) {
-          const url = `https://naverapihub.apigw.ntruss.com/search/v1/${type}?query=${encodeURIComponent(q)}&display=100&sort=date&format=json`;
-          const j = await fetchJson(url, { headers: { 'X-NCP-APIGW-API-KEY-ID': id, 'X-NCP-APIGW-API-KEY': secret } });
-          const items = j.items || [];
-          got += items.length;
-          if (qi === 0) total = j.total ?? null;
-          if (items.length >= 100) {
-            full++;
-            const oldest = items.map((it) => naverDate(it, type)).filter(Boolean).sort()[0];
-            if (oldest && (!cutoff || oldest > cutoff)) cutoff = oldest;
+          let n = 0, oldest = null, capped = false;
+          for (let page = 0; page < 10; page++) {
+            const url = `https://naverapihub.apigw.ntruss.com/search/v1/${type}?query=${encodeURIComponent(q)}&display=100&start=${page * 100 + 1}&sort=date&format=json`;
+            const j = await fetchJson(url, { headers: { 'X-NCP-APIGW-API-KEY-ID': id, 'X-NCP-APIGW-API-KEY': secret } });
+            const items = j.items || [];
+            n += items.length;
+            if (qi === 0 && page === 0) total = j.total ?? null;
+            let fresh = 0;
+            for (const it of items) {
+              const d = naverDate(it, type);
+              if (d && (!oldest || d < oldest)) oldest = d;
+              const title = stripTags(it.title), desc = stripTags(it.description);
+              if (!matchesBrand(brand, `${title} ${desc}`, brand.categoryWords || cfg.categoryWords)) continue;
+              matched++;
+              const ok = recordItem(brand, src, {
+                title, desc, url: it.originallink || it.link, published: d, baseline,
+                extra: type === 'cafearticle' ? { cafe: it.cafename } : type === 'blog' ? { blog: it.bloggername } : undefined,
+              });
+              if (ok) { added++; fresh++; }
+            }
+            if (items.length < 100) break;
+            // 첫 수집 이후에는 이미 확인한 구간에 닿으면 멈춤(카페는 날짜가 없어 새 글이 없으면 멈춤)
+            if (!baseline && (oldest ? oldest < recent : !fresh)) break;
+            if (page === 9) capped = true;
+            await new Promise((r) => setTimeout(r, 50));
           }
-          for (const it of items) {
-            const title = stripTags(it.title), desc = stripTags(it.description);
-            if (!matchesBrand(brand, `${title} ${desc}`, brand.categoryWords || cfg.categoryWords)) continue;
-            matched++;
-            const ok = recordItem(brand, src, {
-              title, desc, url: it.originallink || it.link, published: naverDate(it, type), baseline,
-              extra: type === 'cafearticle' ? { cafe: it.cafename } : type === 'blog' ? { blog: it.bloggername } : undefined,
-            });
-            if (ok) added++;
-          }
+          got += n; counts.push(n); if (capped) full++;
+          cuts.push(capped ? oldest : null);
         }
+        // mainCovers: 첫 검색어(업체명)가 나머지 검색어 결과를 모두 포함하므로 첫 검색어 범위만 보면 됨
+        const useCuts = brand.mainCovers && counts[0] > 0 ? cuts.slice(0, 1) : cuts;
+        const cutoff = useCuts.filter(Boolean).sort().at(-1) || null;
         if (baseline) (started_[src] ||= {})[brand.id] = { date: TODAY, cutoff };
         setVal(TODAY, brand.id, `${src}_total`, total);
-        log(src, brand.id, 'ok', added, `검색어 ${queries.length}개 · ${got}건 중 조건 일치 ${matched}건(검색어 간 중복 포함)${full ? ` · 100건 한도에 걸린 검색어 ${full}개` : ''}${baseline ? ' (최초 기준선)' : ''}`);
+        log(src, brand.id, 'ok', added, `검색어 ${queries.length}개 · ${got}건 중 조건 일치 ${matched}건(검색어 간 중복 포함)${full ? ` · 1,000건 한도에 걸린 검색어 ${full}개` : ''}${baseline ? ' (최초 기준선)' : ''}`);
       } catch (e) { log(src, brand.id, 'error', 0, e.message); }
     }
   }
@@ -175,7 +196,13 @@ async function collectShopping() {
         ...(g.reference ? [{ brand: null, kw: g.reference }] : []),
       ];
       if (rows.length > 5) throw new Error(`제품군 '${g.name}' 검색어가 5개를 넘음(API 한도)`);
-      const j = await call(rows);
+      let j;
+      try { j = await call(rows); } catch (e) {
+        const old = readJson(file, {}).productGroups?.[g.id];
+        if (old) productGroups[g.id] = old; // 이번에 실패하면 직전 값을 유지
+        log(`naver_shopping_${g.id}`, cfg.brands.find((b) => b.own).id, 'error', 0, e.message);
+        continue;
+      }
       for (const r of j.results || []) rows[+r.title.slice(1)].series = Object.fromEntries((r.data || []).map((d) => [d.period, Math.round(d.ratio * 1e4) / 1e4]));
       productGroups[g.id] = rows.map((r) => ({ ...r, series: r.series || {} }));
     }

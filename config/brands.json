@@ -8,16 +8,16 @@
       "shopping": { "hanaro": "삼성하나로세탁기", "hoesan": "회산디지털세탁기", "lge": "LG세탁기", "daemyung": "대명유통세탁기" }, "reference": "삼성세탁기" },
     { "id": "dryer", "name": "건조기", "words": ["건조기"], "compare": ["hanaro", "hoesan", "lge", "daemyung"],
       "shopping": { "hanaro": "삼성하나로건조기", "hoesan": "회산디지털건조기", "lge": "LG건조기", "daemyung": "대명유통건조기" }, "reference": "삼성건조기" },
-    { "id": "set", "name": "세탁기건조기 세트", "words": ["세탁기건조기", "세탁기+건조기", "세탁기&건조기", "세탁건조기세트", "워시타워"], "compare": ["hanaro", "hoesan", "lge", "daemyung"],
+    { "id": "set", "name": "세탁기건조기 세트", "words": ["세탁기건조기", "세탁기+건조기", "세탁기&건조기", "세탁건조기세트", "워시타워", "원바디"], "compare": ["hanaro", "hoesan", "lge", "daemyung"],
       "shopping": { "hanaro": "삼성하나로세탁기건조기세트", "hoesan": "회산디지털세탁기건조기세트", "lge": "LG세탁기건조기세트", "daemyung": "대명유통세탁기건조기세트" }, "reference": "삼성세탁기건조기세트" },
     { "id": "combo", "name": "AI콤보", "words": ["AI콤보", "비스포크콤보", "콤보세탁기", "콤보세탁건조기", "세탁건조기콤보", "콤보"], "compare": ["hanaro", "hoesan"],
       "shopping": { "hanaro": "삼성하나로콤보", "hoesan": "회산디지털콤보" }, "reference": "삼성AI콤보" }
   ],
   "brands": [
-    { "id": "hanaro", "name": "삼성하나로", "own": true, "queries": ["삼성하나로", "삼성하나로 세탁기", "삼성하나로 건조기", "삼성하나로 콤보", "삼성공식파트너 하나로"], "mustInclude": ["삼성하나로", "삼성공식파트너하나로"], "exclude": ["하나로마트", "하나로카드", "하나로통신"], "needCategory": true, "shoppingKeyword": "삼성하나로", "metaPageIds": [], "metaKeywords": ["삼성하나로"] },
-    { "id": "hoesan", "name": "회산디지털", "queries": ["회산디지털", "회산디지털 세탁기", "회산디지털 건조기", "회산디지털 콤보"], "mustInclude": ["회산디지털"], "exclude": [], "needCategory": false, "shoppingKeyword": "회산디지털", "metaPageIds": [], "metaKeywords": ["회산디지털"] },
+    { "id": "hanaro", "name": "삼성하나로", "own": true, "mainCovers": true, "queries": ["\"삼성하나로\"", "삼성하나로", "삼성하나로 세탁기", "삼성하나로 건조기", "삼성하나로 콤보", "삼성공식파트너 하나로"], "mustInclude": ["삼성하나로", "삼성공식파트너하나로"], "exclude": ["하나로마트", "하나로카드", "하나로통신"], "needCategory": true, "shoppingKeyword": "삼성하나로", "metaPageIds": [], "metaKeywords": ["삼성하나로"] },
+    { "id": "hoesan", "name": "회산디지털", "mainCovers": true, "queries": ["\"회산디지털\"", "회산디지털", "회산디지털 세탁기", "회산디지털 건조기", "회산디지털 콤보"], "mustInclude": ["회산디지털"], "exclude": [], "needCategory": false, "shoppingKeyword": "회산디지털", "metaPageIds": [], "metaKeywords": ["회산디지털"] },
     { "id": "lge", "name": "LG전자", "queries": ["LG전자 세탁기", "LG전자 건조기", "LG 세탁기 건조기 세트", "LG 워시타워"], "mustInclude": ["LG전자", "엘지전자", "LG세탁기", "LG건조기", "LG트롬", "LG워시타워"], "exclude": [], "needCategory": true, "categoryWords": ["세탁기", "건조기", "세탁건조기", "워시타워", "워시콤보", "트롬"], "shoppingKeyword": "LG전자", "metaPageIds": ["169840393046359", "1176128132254453"], "metaKeywords": ["LG전자"] },
-    { "id": "daemyung", "name": "대명유통", "queries": ["대명유통 LG전자", "대명유통 세탁기", "대명유통 건조기", "대명유통 가전"], "mustInclude": ["대명유통"], "exclude": [], "needCategory": true, "shoppingKeyword": "대명유통", "metaPageIds": [], "metaKeywords": ["대명유통"] }
+    { "id": "daemyung", "name": "대명유통", "mainCovers": true, "queries": ["\"대명유통\"", "대명유통 LG전자", "대명유통 세탁기", "대명유통 건조기", "대명유통 가전"], "mustInclude": ["대명유통"], "exclude": [], "needCategory": true, "shoppingKeyword": "대명유통", "metaPageIds": [], "metaKeywords": ["대명유통"] }
   ],
   "media": {
     "naver_brand_pc": { "platform": "네이버", "label": "브랜드검색 PC", "auto": false },

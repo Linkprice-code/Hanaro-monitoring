@@ -74,7 +74,7 @@ export function hookOf(copy = '') {
   return parts.find((s) => /[!?！？]/.test(s) && s.length <= 60) || parts[0] || '';
 }
 
-export async function fetchJson(url, opts = {}, retries = 2) {
+export async function fetchJson(url, opts = {}, retries = 4) {
   let last;
   for (let i = 0; i <= retries; i++) {
     try {
@@ -84,8 +84,10 @@ export async function fetchJson(url, opts = {}, retries = 2) {
       return JSON.parse(text);
     } catch (e) {
       last = e;
-      if (e.status && e.status < 500 && e.status !== 429) break;
-      await new Promise((res) => setTimeout(res, 1500 * (i + 1)));
+      // 네이버 쇼핑인사이트는 일시적인 서버 오류를 HTTP 400 + errorCode 500 으로 돌려주므로 재시도 대상에 포함
+      const transient = e.status === 429 || /"errorCode":\s*500/.test(e.message);
+      if (e.status && e.status < 500 && !transient) break;
+      if (i < retries) await new Promise((res) => setTimeout(res, (Number(process.env.RETRY_MS) || 2000) * (i + 1)));
     }
   }
   throw last;
