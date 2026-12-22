@@ -1,0 +1,74 @@
+name: 삼성하나로 경쟁사 모니터링 자동 수집
+
+on:
+  schedule:
+    - cron: '0 0 * * *'   # 매일 00:00 UTC = 한국 시간 오전 9시 (GitHub 대기열에 따라 수 분~수십 분 늦을 수 있음)
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['data/manual/**', 'site/**', 'config/**', 'scripts/**', '.github/workflows/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: 자동 수집 (예약 실행·수동 실행 시)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          NAVER_BLOG_CLIENT_ID: ${{ secrets.NAVER_BLOG_CLIENT_ID }}
+          NAVER_BLOG_CLIENT_SECRET: ${{ secrets.NAVER_BLOG_CLIENT_SECRET }}
+          NAVER_NEWS_CLIENT_ID: ${{ secrets.NAVER_NEWS_CLIENT_ID }}
+          NAVER_NEWS_CLIENT_SECRET: ${{ secrets.NAVER_NEWS_CLIENT_SECRET }}
+          NAVER_CAFE_CLIENT_ID: ${{ secrets.NAVER_CAFE_CLIENT_ID }}
+          NAVER_CAFE_CLIENT_SECRET: ${{ secrets.NAVER_CAFE_CLIENT_SECRET }}
+          NAVER_SHOP_CLIENT_ID: ${{ secrets.NAVER_SHOP_CLIENT_ID }}
+          NAVER_SHOP_CLIENT_SECRET: ${{ secrets.NAVER_SHOP_CLIENT_SECRET }}
+        run: node scripts/collect.mjs
+
+      - name: 수집 데이터 누적 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "data: $(TZ=Asia/Seoul date +%F) 자동 수집"
+          git pull --rebase --autostash origin main
+          git push
+
+      - name: 화면 만들기 (수동 등록 병합·중복 제거)
+        run: node scripts/build.mjs
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  # 배포는 별도 작업으로 분리 (같은 작업에서 바로 배포하면 업로드 직후 파일을 못 찾는 경우가 있음)
+  deploy:
+    needs: run
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
