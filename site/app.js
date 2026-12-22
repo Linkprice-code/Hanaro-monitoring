@@ -184,13 +184,16 @@ async function mentionWeekly(src, n = 8, grp = null) { // grp: 제품군을 주�
       const a = x ? 0.08 + 0.42 * (x / max) : 0;
       return `<td class="num heat${back ? ' back' : ''}" style="--a:${a.toFixed(2)}">${x || '<span class="no">0</span>'}</td>`;
     }).join('');
-    const sum = v.reduce((s, x) => s + x, 0);
+    const part = weeks.some((w) => unknown(b, w)); // 일부 주가 미확인이면 확인된 주만 더하고 * 표시
+    const sum = v.reduce((s, x, i) => s + (unknown(b, weeks[i]) ? 0 : x), 0);
     const chg = last >= 1 && !unknown(b, weeks[last]) && !unknown(b, weeks[last - 1]) ? delta(v[last], v[last - 1]) : '<span class="no">–</span>';
-    return `<tr class="${D.own.has(b) ? 'ownrow' : ''}"><td><span class="dot" style="--bc:${colorOf(b)}"></span>${esc(D.brandName[b])}${ownTag(b)}</td>${cells}<td class="num"><b>${startOf[b] ? sum : '–'}</b></td><td class="num">${chg}</td></tr>`;
+    return `<tr class="${D.own.has(b) ? 'ownrow' : ''}"><td><span class="dot" style="--bc:${colorOf(b)}"></span>${esc(D.brandName[b])}${ownTag(b)}</td>${cells}<td class="num"><b>${!startOf[b] || weeks.every((w) => unknown(b, w)) ? '–' : `${sum}${part ? '*' : ''}`}</b></td><td class="num">${chg}</td></tr>`;
   }).join('');
   const compIdx = brands.map((b, k) => (D.own.has(b) ? -1 : k)).filter((k) => k >= 0);
-  const colSum = weeks.map((_, i) => compIdx.reduce((s, k) => s + rows[k][i], 0));
-  const foot = `<tr class="total"><td>경쟁사 합계</td>${colSum.map((x) => `<td class="num"><b>${x}</b></td>`).join('')}<td class="num"><b>${colSum.reduce((s, x) => s + x, 0)}</b></td><td class="num">${last >= 1 ? delta(colSum[last], colSum[last - 1]) : '–'}</td></tr>`;
+  // 경쟁사 중 한 곳이라도 미확인인 주는 합계를 내지 않음(0으로 오해하지 않게)
+  const colSum = weeks.map((w, i) => (compIdx.length && compIdx.every((k) => !unknown(brands[k], w)) ? compIdx.reduce((s, k) => s + rows[k][i], 0) : null));
+  const known = colSum.filter((x) => x != null);
+  const foot = `<tr class="total"><td>경쟁사 합계</td>${colSum.map((x) => `<td class="num"><b>${x ?? '–'}</b></td>`).join('')}<td class="num"><b>${known.length ? known.reduce((s, x) => s + x, 0) + (known.length < weeks.length ? '*' : '') : '–'}</b></td><td class="num">${last >= 1 && colSum[last] != null && colSum[last - 1] != null ? delta(colSum[last], colSum[last - 1]) : '–'}</td></tr>`;
   const note = !start ? ''
     : noDate ? ` 카페 글은 API가 작성일을 주지 않아 매일 새로 발견된 글을 그날 수(수집일 기준)로 셉니다. 수집을 시작한 ${start} 이전 주는 '–'(미확인)입니다.`
     : ` '소급' 표시 주는 수집을 시작한 ${start} 이전으로(브랜드를 나중에 추가한 경우 그 브랜드의 첫 수집일 기준), 첫 수집 때 검색된 검색어별 최근 1,000건에서 채운 값이라 실제보다 적을 수 있습니다. '–'는 그 범위보다 더 이전이라 확인하지 못한 주(미확인)입니다.`;
@@ -199,7 +202,7 @@ async function mentionWeekly(src, n = 8, grp = null) { // grp: 제품군을 주�
   return `${errBox}<p class="note wksub">네이버 ${info.label} ${info.unit} 수 · ${info.basis} · 최근 ${n}주(월~일)</p>
   <div class="scroll card" style="padding:0"><table class="weekly"><thead><tr><th>경쟁사</th>${head}<th class="num">${n}주 합계</th><th class="num">지난주 증감</th></tr></thead>
   <tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
-  <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교.${note}</p>`;
+  <p class="note">지난주 증감 = 마지막으로 끝난 주와 그 전 주 비교. 합계의 * 는 미확인 주를 빼고 더한 값입니다.${note}</p>`;
 }
 
 /* ---------- 경쟁사별 주차별 네이버쇼핑 클릭 지수 (쇼핑인사이트) ---------- */
