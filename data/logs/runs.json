@@ -1,0 +1,127 @@
+[
+ {
+  "runAt": "2026-12-22T11:02:30.443+09:00",
+  "date": "2026-12-22",
+  "trigger": "workflow_dispatch",
+  "durationMs": 64545,
+  "summary": {
+   "ok": 12,
+   "skipped": 0,
+   "error": 4
+  },
+  "results": [
+   {
+    "collector": "naver_news",
+    "brand": "hanaro",
+    "status": "ok",
+    "count": 0,
+    "message": "검색어 5개 · 500건 중 조건 일치 0건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 5개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hanaro",
+    "status": "ok",
+    "count": 117,
+    "message": "검색어 5개 · 500건 중 조건 일치 261건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 5개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hanaro",
+    "status": "ok",
+    "count": 67,
+    "message": "검색어 5개 · 500건 중 조건 일치 108건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 5개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "hoesan",
+    "status": "ok",
+    "count": 0,
+    "message": "검색어 4개 · 101건 중 조건 일치 0건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 1개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "hoesan",
+    "status": "ok",
+    "count": 130,
+    "message": "검색어 4개 · 400건 중 조건 일치 380건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "hoesan",
+    "status": "ok",
+    "count": 133,
+    "message": "검색어 4개 · 355건 중 조건 일치 341건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 3개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "lge",
+    "status": "ok",
+    "count": 330,
+    "message": "검색어 4개 · 400건 중 조건 일치 364건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "lge",
+    "status": "ok",
+    "count": 129,
+    "message": "검색어 4개 · 400건 중 조건 일치 218건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "lge",
+    "status": "ok",
+    "count": 134,
+    "message": "검색어 4개 · 400건 중 조건 일치 186건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_news",
+    "brand": "daemyung",
+    "status": "ok",
+    "count": 3,
+    "message": "검색어 4개 · 306건 중 조건 일치 3건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 2개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_blog",
+    "brand": "daemyung",
+    "status": "ok",
+    "count": 114,
+    "message": "검색어 4개 · 400건 중 조건 일치 242건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_cafe",
+    "brand": "daemyung",
+    "status": "ok",
+    "count": 93,
+    "message": "검색어 4개 · 400건 중 조건 일치 139건(검색어 간 중복 포함) · 100건 한도에 걸린 검색어 4개 (최초 기준선)"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "hanaro",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 400: {\"error\":{\"errorCode\":500,\"message\":\"쇼핑 API 호출 오류\"}}"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "hoesan",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 400: {\"error\":{\"errorCode\":500,\"message\":\"쇼핑 API 호출 오류\"}}"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "lge",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 400: {\"error\":{\"errorCode\":500,\"message\":\"쇼핑 API 호출 오류\"}}"
+   },
+   {
+    "collector": "naver_shopping",
+    "brand": "daemyung",
+    "status": "error",
+    "count": 0,
+    "message": "HTTP 400: {\"error\":{\"errorCode\":500,\"message\":\"쇼핑 API 호출 오류\"}}"
+   }
+  ]
+ }
+]

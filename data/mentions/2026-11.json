@@ -1,0 +1,2396 @@
+{
+ "items": [
+  {
+   "id": "a8227a5e7e1d41153f84bf94daa1b125bf25d19c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 베스트샵 일산본점, 2026 고양 가구 엑스포서 가전·가구 특별 혜...",
+   "desc": "결혼을 앞둔 예비부부와 새로운 주거 공간을 준비하는 고객들은 냉장고, 세탁기, 건조기, TV, 에어컨 등 주요... 제품 구매 고객을 대상으로 구매 금액에 따라 주방용품 세트와 생활용품, 소형가전 등 다양한 사은품을...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=95965",
+   "published": "2026-11-19",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-19",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "사은품"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "96be73366cb83fa38851f2568eca2a670f5f8514",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[유통딜리버리] 이마트ㆍ보틀벙커ㆍCUㆍGS25ㆍ세븐일레븐ㆍ이마트24ㆍ1...",
+   "desc": "타임딜에는 삼성전자 85인치 TV, LG전자 냉장고, 삼성 세탁건조기 세트 등 대형 가전과 수능 직후 선물... 지자체 추천과 현장 실사로 선정한 가정에 TV, 세탁기, 건조기, 로봇청소기, 태블릿PC, 가스레인지 등을...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611100924525980325",
+   "published": "2026-11-10",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-10",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "11523e966c88840c3a10b629304eadab450b023d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트, 블랙프라이데이 할인전 돌입…연말 가전 수요 잡는다",
+   "desc": "삼성전자 김치냉장고와 LG전자 김치냉장고, 쿠쿠 전기밥솥 등 주요 가전제품도 할인 및 캐시백 혜택을... 마이디어는 드럼세탁기 타워세트 구매 고객에게 전자레인지를 증정하고 세탁건조기와 냉장고, 전자레인지 등 세트...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065619897273599",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "증정",
+    "캐시백"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "67e75704c79d906b2196b848d0920816f1ba22e9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트, 블랙프라이데이 할인전…이사·혼수 가전 수요 공략",
+   "desc": "삼성전자 '김치플러스 스탠드형 3도어 김치냉장고(328L)'는 153만원, LG전자 '디오스 컨버터블 1도어... 마이디어는 '드럼 세탁기 타워세트(세탁기 12kg·건조기 10kg)' 구매 고객에게 '에코 디지털 전자레인지(20L)'를...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=325319",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "fb46fa257357c82143760560fc18fc408071f3e3",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[똑똑한쇼핑] 롯데면세점, 29CM ‘이구위크’, NS홈쇼핑, 롯데하이마트...",
+   "desc": "대표 할인 상품으로는 삼성전자 '김치플러스 스탠드형 3도어 김치냉장고(328L)' 153만원, LG전자 '디오스... 마이디어는 지정 세탁기·건조기 세트 구매 시 전자레인지를 증정하고 세트 상품에 최대 21만원 할인 혜택을...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261106028186247",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "증정",
+    "원 할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "af2d2befcbf11af43ac71b41469ffdef59b75232",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트-전자랜드 '하이마트 블프' 진행...창립 38주년 전국동시세...",
+   "desc": "또한 캐시백, 즉시할인 등을 더해 삼성전자 '김치플러스 스탠드형 3도어 김치냉장고(328L)' 153만원, LG전자... 마이디어는 '드럼 세탁기 타워세트(세탁기 12kg, 건조기 10kg)'구매시 '에코 디지털 전자레인지(20L)'를...",
+   "url": "http://www.wsobi.com/news/articleView.html?idxno=321170",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "캐시백"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "d4c15ccdb0b874ce0271d6ea645235efd7bf4af7",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트, '블프'서 이사·혼수가전 최대 600만원 혜택",
+   "desc": "153만원, LG전자 '디오스 컨버터블 1도어 김치냉장고(324L)' 93만원, 쿠쿠 '트윈프레셔 전기밥솥(10인용)' 29만... 마이디어는 '드럼 세탁기 타워세트(세탁기 12kg, 건조기 10kg)'구매시 '에코 디지털 전자레인지(20L)'를 무상...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=779402",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "93e3315db78dac194c4db0e294c8a9e75703bb76",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트, 30일까지 연중 최대 할인 행사…'하이마트 블프' 개최",
+   "desc": "캐시백과 즉시할인을 더해 삼성전자 김치냉장고(328ℓ) 153만원, LG전자 김치냉장고(324ℓ) 93만원, 쿠쿠... 마이디어는 드럼세탁기·건조기 타워 세트 구매 고객에게 전자레인지를 증정한다. 세탁건조기와 냉장고 등...",
+   "url": "https://www.etnews.com/20261105000446",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "증정",
+    "캐시백"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "b77f7060f20cc73ccd80b3dc8b238e97a8374d23",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트, 6일부터 ‘블랙 프라이데이’…가전 최대 600만원 할인",
+   "desc": "대표 행사상품은 삼성전자 ‘김치플러스 스탠드형 3도어 김치냉장고(328L)’ 153만원, LG전자 ‘디오스... 마이디어는 세탁기·건조기 세트 구매 고객에게 전자레인지를 증정하고, 일부 가전제품 세트 구매 시 최대...",
+   "url": "https://www.mydaily.co.kr/page/view/2026110517170469705",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "증정",
+    "원 할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2eac6c8d01f32d55b3518cf16d468eab22a57584",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"멀티쿠커·드라이기 9900원\" 롯데하이마트, 연중 최대 '블프' 연다",
+   "desc": "대표 행사상품은 삼성전자 '김치플러스 스탠드형 3도어 김치냉장고(328L)' 153만원, LG전자 '디오스... 마이디어는 '드럼 세탁기 타워세트(세탁기 12㎏·건조기 10㎏)' 구매 고객에게 '에코 디지털 전자레인지(20L)'를...",
+   "url": "https://www.newsis.com/view/NISX20261105_0003856745",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "6989b158ca2d0f817f571abdf678c44315306671",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트, 연중 최대 가전 행사 '하이마트 블프'...이사·혼수부터...",
+   "desc": "블랙 프라이데이 기념 할인 쿠폰과 초특가 상품을 비롯해 LG전자 연말결산 행사, 오픈런 특가전 등 다양한... 마이디어는 드럼세탁기와 건조기 세트 구매 고객에게 전자레인지를 증정하며 세탁건조기·냉장고·전자레인지...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=138924",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "쿠폰",
+    "증정"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "2c1ea1210c2d065780934026f98b78a6938078a8",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "롯데하이마트, '하이마트 블프' 개최…가전 할인 총공세",
+   "desc": "삼성전자 '김치플러스 스탠드형 3도어 김치냉장고(328L)'는 153만원, LG전자 '디오스 컨버터블 1도어... 마이디어는 드럼 세탁기 타워세트 구매 고객에게 20L 에코 디지털 전자레인지를 증정한다. 세탁건조기와 냉장고...",
+   "url": "http://www.issuenbiz.com/news/articleView.html?idxno=81294",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "증정"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "40ccbe1a02abecd611448d8546c4e865e5a4d17d",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "'하이마트 블프' 30일까지 진행…이사·혼수 가전 최대 600만원 혜택",
+   "desc": "행사상품에는 삼성전자 '김치플러스 스탠드형 3도어 김치냉장고' 153만 원, LG전자 '디오스 컨버터블 1도어... 마이디어는 세탁기·건조기 세트 구매 시 전자레인지를 증정하고 일부 세트 상품에 최대 21만 원의 할인...",
+   "url": "https://www.news1.kr/industry/distribution/6344733",
+   "published": "2026-11-06",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-06",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "증정"
+   ],
+   "products": [
+    "세탁기",
+    "건조기"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "c6466979eb0abe29b34dcde6d2e93286652fefba",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "이마트 쓱데이 언제까지? 11월 8일 종료…마지막 주말 할인 총정리",
+   "desc": "TV와 냉장고, 세탁기 등 대형가전 구매 혜택도 마련했다. 삼성전자 TV 행사 상품 구매 고객에게는 삼성전자... 삼성전자 콤보 세탁건조기는 320만원대, 비스포크 4도어 하이브리드 냉장고는 300만원대에 판매한다. LG전자...",
+   "url": "https://www.kizmom.com/news/articleView.html?idxno=113780",
+   "published": "2026-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "combo"
+   ]
+  },
+  {
+   "id": "78ccec9f62df96c1b5194570e6592215625173ba",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "먹거리 반값부터 가전·완구 특가까지…이마트, 쓱데이 마지막 주말 총...",
+   "desc": "TV와 냉장고, 세탁기 등 대형가전도 할인 혜택을 마련했다. LG전자 대형가전은 행사카드로 결제하면 구매... ‘삼성전자 콤보 세탁건조기’는 320만원대, ‘비스포크 4도어 하이브리드 냉장고’는 300만원대에...",
+   "url": "https://www.sportsseoul.com/news/read/1647269?ref=naver",
+   "published": "2026-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "combo"
+   ]
+  },
+  {
+   "id": "c5d3b6284fd43a33441bf2c814ee0557b056085a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "이마트, '쓱데이' 마지막 주말 '먹거리→가전·완구' 최대 50% 할인",
+   "desc": "TV, 냉장고, 세탁기 등 대형가전도 쓱데이 특가에 만나볼 수 있다. LG전자 대형가전은 행사카드 결제 시... '삼성전자 콤보 세탁건조기'는 320만원대, '삼성 비스포크 4도어 하이브리드 냉장고'는 300만원대에 선보인다....",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=779064",
+   "published": "2026-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-05",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "할인",
+    "특가",
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "combo"
+   ]
+  },
+  {
+   "id": "13c5153cfacf1db2396df68af751603cd7ba10ef",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "이마트, '쓱데이' 마지막 주말 먹거리·가전·완구 등 특가",
+   "desc": "TV, 냉장고, 세탁기 등 대형가전도 특가다. LG전자 대형가전은 행사카드로 결제하면 구매 금액별로 최대... 세탁건조기'는 320만원대, '삼성 비스포크 4도어 하이브리드 냉장고'는 300만원대에 판매한다. 온 가족이 즐길...",
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=54310",
+   "published": "2026-11-05",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-05",
+   "baseline": true,
+   "sentiment": "negative",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "특가"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "세탁건조기",
+    "비스포크"
+   ],
+   "groups": [
+    "washer",
+    "dryer"
+   ]
+  },
+  {
+   "id": "27cc7cc319b7d3410377af6e86b44c56b12eac4f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "제품 판매 넘어 일상으로…기업들, 고객 접점 넓히는 방식도 달라진다",
+   "desc": "어나더 캠퍼스는 학생들이 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 체험하고, 학업과 휴식은 물론 친구들과 자유롭게 교류할 수 있는 공간으로 조성됐다. 학생들은 캠퍼스에서 냉장고, 식기세척기...",
+   "url": "http://www.dailypop.kr/news/articleView.html?idxno=105186",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "38f70f0c2fcbdd6858f85ad6939d5c82ca669090",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스'…미래 세대 접점 넓혀",
+   "desc": "학생들은 냉장고, 식기세척기, 워시타워, 스타일러 등 생활가전뿐 아니라 스탠바이미2와 울트라기어 게이밍모니터 등 다양한 제품을 일상에서 사용할 수 있다. LG전자는 대학 측과 협력해 임직원과 학생들이 교류할 수...",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733324",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "75b649249dbd01649e156d5ebf169070668f283c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 싱가포르에 AI홈 체험 매장 열어…동남아 시장 넓힌다",
+   "desc": "냉장고와 워시타워 등을 벽에 밀착해 설치할 수 있도록 설계해 제한된 공간에서도 수납 용량과 사용 편의성을 확보한 것이 특징이다. LG전자는 지난해 싱가포르에서 가전 구독 사업을 시작하고 구독 브랜드샵을...",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1732633",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "구독"
+   ],
+   "promo": [],
+   "products": [
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "43b8833a0a088443fb754b69addac6f9f956f55f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 몬테레이 공과대학에 '어나더 캠퍼스' 개설...브랜드 체...",
+   "desc": "학생들은 냉장고와 식기세척기, 전자레인지 등 주방가전은 물론 워시타워, 스타일러 등 세탁·의류관리 제품을 이용할 수 있다. 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 등도 체험할 수 있다. LG전자는...",
+   "url": "https://hbnpress.com/news/view/1065594325952705",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "52ed378f3abe97caad4c417787e2e42f64a14885",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 열었다…해외 첫 개관",
+   "desc": "LG전자가 국내 대학에서 운영해 온 브랜드 체험공간을 멕시코로 넓혔다. LG전자는 지난 26일 멕시코... 라운지에는 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등이 설치됐다. 학생들은 주방가전으로 간단한...",
+   "url": "https://www.donga.com/news/Economy/article/all/20261130/135114066/1",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "d0e95d0880c2db2d09471c1db5e24c1ddcf7da61",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 첫 개관·'멀티 V 콜드체인 시스...",
+   "desc": "멕시코 어나더 캠퍼스는 약 276㎡ 규모로, 학생들이 자유롭게 대화하고 협업하며 교류할 수 있는 개방형 커뮤니티 공간 '라이프스굿 소셜 허브'와 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자의...",
+   "url": "http://www.wsobi.com/news/articleView.html?idxno=322792",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f1655c663dc74a1781e43b4b59784e9b2ee5253b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련…미래 세대와 접점 넓힌다",
+   "desc": "허브’와 LG전자 제품을 직접 체험하는 ‘라이프스굿 라운지’가 들어섰다. 라이프스굿 라운지에는 냉장고와 식기세척기, 전자레인지 등 주방가전과 워시타워, 스타일러 등 의류관리 제품이 마련됐다. 스탠바이미2와...",
+   "url": "https://thetracker.co.kr/View.aspx?No=4334972",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "147293857fca252aebc2ae67458dd6deb12550b5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 명문대에 첫 해외 체험공간…미래 고객 확보 나선다",
+   "desc": "스탠바이미2, 울트라기어 게이밍 모니터, 엑스붐 등 다양한 제품도 배치해 학생들이 일상 속에서 LG전자의 제품과 기술을 체험할 수 있도록 했다. 학생들은 주방가전을 활용해 음식과 음료를 즐기고 워시타워와...",
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410448",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "aba56f7ba4778c74a268616b7456fb39f8356377",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "IT업계, 우승 기념 사회공헌 활동 나서...K-AI 얼라이언스 서울 밋업 개...",
+   "desc": "전자레인지, 워시타워, 스타일러 등 LG전자의 주요 제품을 경험할 수 있는 '라이프스굿 라운지(Life's Good Lounge)'로 구성됐다. 학생들은 주방가전으로 간단한 음식과 음료를 즐기는 한편, 워시타워와 스타일러를...",
+   "url": "http://www.wsobi.com/news/articleView.html?idxno=322783",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "3d23f464b0bb8934334d3a431bedd735a9c3027c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "\"글로벌 미래세대와 접점\"..LG전자, '어나더 캠퍼스' 멕시코에 첫 해외 ...",
+   "desc": "한국정경신문 정아람 기­자 ottokaeee@gmail.com [한국정경신문=정아람 기자] LG전자가 글로벌 미래 세대와의... '라이프스굿 라운지'에서는 냉장고·식기세척기·전자레인지 등 주방가전과 워시타워·스타일러를...",
+   "url": "https://kpenews.com/View.aspx?No=4334893",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "9471737aaf7e906d7baae30f1811557a6bb969bf",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[더벨]LG전자, 인도법인 추가 매각대금 '미래성장에 투입'",
+   "desc": "삼성전자가 후원하는 상을 경쟁사인 LG전자 대표가 받았다는 점에서도 의미가 있었다. 지난해에는 이윤태 LX세미콘 대표가 수상했다. 대한전자공학회는 류 대표가 트윈워시, 워시타워, 스타일러 등으로 새로운 가전...",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611271231486080101836",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "d8f5e0dead0ca922ac7a76c8a83854ac3f915e91",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 명문대 '어나더 캠퍼스' 개관…글로벌 Z세대 접점 확대",
+   "desc": "냉장고, 워시타워, 스타일러, 스탠바이미2, 울트라기어 게이밍모니터 등 주요 가전을 직접 사용하는 '라이프스굿 라운지'로 구성됐다. 한편, LG전자는 미국 밴더빌트 대학교의 '라이프스굿 라운지', 테네시...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241682",
+   "published": "2026-11-30",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-30",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "edcaf7ea45923aec294b1f8628d5388bca792025",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 ‘어나더 캠퍼스’…체험공간 모델 해외로",
+   "desc": "제품인 워시타워·스타일러를 갖췄다. 이동식 화면 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 오디오 등도 배치했다. 일상적인 학업과 휴식 공간에 제품을 두고 사용 경험을 제공하는 방식이다. LG전자는 2023년...",
+   "url": "https://sateconomy.co.kr/news/view/1065604896932964",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "505730fbedec24171b8d32eb1bd26fd94ab72f34",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "멕시코 대학에 가전 들인 LG전자…미래 고객 잡는다",
+   "desc": "공간과 LG전자의 주요 가전을 사용하는 라운지로 구성됐다. 학생들은 냉장고와 전자레인지 등으로 간단한 음식을 즐기고 워시타워와 스타일러로 세탁과 의류 관리를 체험해 볼 수 있다. 이동형 스크린인...",
+   "url": "https://www.sedaily.com/article/20120323?ref=naver",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f494fb37620e0139e6a647c7010ec3aa198a8e8c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…해외 첫 사례",
+   "desc": "학생들은 냉장고, 식기세척기, 워시타워, 스타일러 등 생활가전을 비롯해 스탠바이미2, 울트라기어 게이밍 모니터, 엑스붐 등을 직접 사용할 수 있다. LG전자는 대학 측과 협력해 임직원과 학생들이 교류할 수 있는...",
+   "url": "https://www.ddaily.co.kr/page/view/2026112909194230223",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "2745bcfaf95a7da6224a9bd4ecf7084ec35f9e38",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 미래 세대 위한 '브랜드 체험공간' 조성",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 '라이프스굿(Life's Good)'의 가치를 자연스럽게 경험할 수 있다. 어나더 캠퍼스를 찾은 학생들이 기념 사진을...",
+   "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134389",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "7c22bb7443beca057ffd323650a92961d4032025",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 ‘어나더 캠퍼스’ 개관…해외 첫 진출",
+   "desc": "워시타워와 스타일러를 활용해 세탁·의류관리 제품의 편의성을 경험하고, 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 등도 직접 사용해 볼 수 있다. LG전자는 몬테레이 공과대학과 함께 행사와 강연 등 학생 대상...",
+   "url": "https://www.sportsseoul.com/news/read/1652989?ref=naver",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "3cdaaa491e9537a03cc7ef6d192ba7abff4c1d30",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 '어나더 캠퍼스' 오픈",
+   "desc": "학생들이 자유롭게 교류할 수 있는 개방형 커뮤니티 공간 '라이프스굿 소셜 허브'와 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자 제품을 경험할 수 있는 '라이프스굿 라운지'로 구성됐다. 학생들은...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=785668",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "c1d05a4217860a59039cb11f68bca757fd498be4",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코에 브랜드 체험공간 '어나더 캠퍼스' 개소",
+   "desc": "있으며 워시타워와 스타일러를 통해 세탁·의류관리 제품의 성능과 편의성을 경험할 수 있다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등도 직접 사용해 볼 수 있다. LG전자는 몬테레이 공과대학과 협력해 다양한...",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628309",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "16f35421c29d41d57359d70bf7f8d90a2b4d6d24",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "“LG 가전 써보며 꿈 키운다”… 멕시코 캠퍼스 공략 나선 LG전자",
+   "desc": "멕시코 어나더 캠퍼스는 약 276㎡ 규모로, 학생들이 자유롭게 대화하고 협업하며 교류할 수 있는 개방형 커뮤니티 공간 ‘라이프스굿 소셜 허브’와 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자의...",
+   "url": "https://www.mk.co.kr/article/12220917",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "12a3949d1d43bb094522579ca7c22a767ed91dff",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 가전·게임 체험공간 첫 해외 개설",
+   "desc": "약 276㎡ 규모의 공간은 학생들이 교류하는 '라이프스굿 소셜 허브'와 LG전자 제품을 체험하는 '라이프스굿 라운지'로 구성됐다. 학생들은 냉장고·식기세척기·전자레인지 등 주방가전과 워시타워·스타일러를...",
+   "url": "https://www.newsinside.kr/news/articleView.html?idxno=5059632",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "cb3d2f425646e6ad487fe5c3fb3a9878fde5ecb9",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 체험공간…현지 미래 세대 공략",
+   "desc": "학생들이 자유롭게 대화하고 교류할 수 있는 '라이프스굿 소셜 허브'와 LG전자 가전제품을 체험하는 '라이프스굿 라운지'로 구성됐다. 라이프스굿 라운지에는 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등이...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2024668",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "5d578c262e1d5af9b277022f2df60b6533086ca5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…해외 첫 진출",
+   "desc": "이용하고 워시타워와 스타일러를 통해 세탁·의류관리 기능을 경험할 수 있다. 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 등도 직접 사용할 수 있다. LG전자는 몬테레이 공과대학과 협력해 임직원과 학생 간 교류...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089032",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "6e6e38ebde531e09a4eb263043f9f6238d0aa7de",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 고객 접점 확대",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 '라이프스굿(Life's Good)'의 가치를 자연스럽게 경험할 수 있다. 어나더 캠퍼스를 찾은 학생들이 기념 사진을...",
+   "url": "http://www.metroseoul.co.kr/article/20261129500133",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "4bd700f2e80cd063c9a6aa2b6e822d4388256aec",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스'..글로벌 미래세대로 브랜드 넓...",
+   "desc": "준비하고, 워시타워와 스타일러로 세탁과 의류 관리를 할 수 있다. 이동형 스크린 '스탠바이미2'와 울트라기어 게이밍 모니터, 엑스붐 스피커도 비치했다. LG전자는 몬테레이공과대와 함께 학생 대상 행사와 강연도...",
+   "url": "https://www.fnnews.com/news/202611291307561049",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "cfa1e26ddc1d7eb4de61d990f9e3e44507daec5e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…글로벌 사우스 공략 속도",
+   "desc": "Hub)'와, LG전자 주요 제품을 체험하는 '라이프스굿 라운지(Life's Good Lounge)'다. 라운지에는 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등이 놓였다. 학생들은 주방가전으로 간단한 음식과 음료를 만들어...",
+   "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212200",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f7a2c7b8f4ff741645bf64212c32f92514bfb404",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개소",
+   "desc": "라운지에는 냉장고와 식기세척기, 전자레인지, 워시타워, 스타일러 등이 설치됐다. 스탠바이미2와 울트라기어 게이밍 모니터, 엑스붐 등도 직접 사용해 볼 수 있다. LG전자는 몬테레이 공과대학과 협력해 학생 대상...",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141258",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "bfb56f06b9419e00953581173db1ac48e82c2371",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학...",
+   "desc": "체험공간에는 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러를 비롯해 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등 LG전자의 주요 제품이 배치됐다. 학생들은 주방가전을 이용해 음식과 음료를...",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=202611291152583654d0a8833aad_23",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "0b95223f6d2f3934fbe8997d15173d3cb5bced98",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략",
+   "desc": "'라이프스굿 라운지'에는 냉장고와 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자의 주요 가전을 갖췄다. 학생들은 주방가전으로 간단한 음식과 음료를 즐기고 워시타워·스타일러로 세탁과 의류관리를 직접...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=758788",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "d712283d267e6f21bf468dda3f445ec3f87dde8b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 가전 브랜드 체험공간 마련",
+   "desc": "허브'와 LG전자의 주요 제품을 경험할 수 있는 '라이프스굿 라운지'로 구성됐다. 학생들은 주방가전으로 간단한 음식과 음료를 즐기는 한편 워시타워와 스타일러를 통해 세탁·의류관리 제품의 성능과 편의성을 경험할...",
+   "url": "https://www.sidae.com/article/2026112910320488381",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "438b88c2379f7fca68626bff2a76e61e49d5a564",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코에 해외 첫 '어나더 캠퍼스' 개관…대학생 일상 파고든다",
+   "desc": "'라이프스굿 라운지'에는 LG전자의 주력 가전제품을 집중 배치했다. 라운지 방문객은 냉장고와 식기세척기, 전자레인지 등 주방가전을 이용해 간단한 음식과 음료를 챙길 수 있다. 워시타워와 스타일러도 설치했다....",
+   "url": "https://view.asiae.co.kr/article/2026112911140435243",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "53ae063e12c6402eb18559c081ce1c351875ace2",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 몬테레이 공대에 첫 해외 '어나더 캠퍼스' 개소",
+   "desc": "LG전자는 지난 26일 멕시코 몬테레이 공과대학에 가전 체험 공간 '어나더 캠퍼스(Another Campus)'를 열었다고... 학생들은 냉장고와 전자레인지로 간단한 음식을 준비하고 워시타워와 스타일러를 이용해 세탁과 의류...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=303801",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "7f3cd5e382e270352523fdd469e6e551b83034ab",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 가전 체험공간…글로벌 Z세대 잡는다",
+   "desc": "주방가전과 워시타워·스타일러는 물론, 스탠바이미2·울트라기어 게이밍모니터·엑스붐 등을 직접 사용하며 '라이프스굿(Life's Good)' 브랜드 가치를 경험할 수 있다. LG전자는 대학 측과 연계해 임직원 교류 행사와...",
+   "url": "https://www.mt.co.kr/industry/2026/11/29/2026112908550634115",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "4da3ead06940a50e3beba130f26f4107fca99c52",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련…미래 세대와 접점 확대",
+   "desc": "학생들이 자유롭게 대화하고 협업하며 교류할 수 있는 개방형 커뮤니티 공간 '라이프스굿 소셜 허브(Life's Good Social Hub)'와 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자의 주요 제품을 경험할 수...",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370791",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "8da6eb98ef5142799a2d9fe13248d8e094a0a84f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 문 열어",
+   "desc": "어나더 캠퍼스는 학생들이 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 체험하고, 학업과 휴식은 물론 친구들과 자유롭게 교류할 수 있는 공간으로 조성됐다. [사진=LG전자]",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000102835",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "60748e7b3c63c9faba3d1a54f79b871b241b7e43",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 브랜드 체험공간 '어나더 캠퍼스' 해외 간다…멕시코 대학에 첫...",
+   "desc": "전자레인지, 워시타워, 스타일러 등 LG전자의 주요 제품을 경험할 수 있는 '라이프스굿 라운지(Life's Good Lounge)'로 구성됐다. 학생들은 주방가전으로 간단한 음식과 음료를 즐기는 한편, 워시타워와 스타일러를...",
+   "url": "https://www.it-b.co.kr/news/articleView.html?idxno=90900",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "7c14f0d62512cca94001a3651cb14850d204d581",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 캠퍼스서 미래 고객 만난다…‘어나더 캠퍼스’ 해외 첫...",
+   "desc": "‘와 LG전자의 주요 제품을 경험하는 ’라이프스굿 라운지‘로 구성했다. 라운지에는 냉장고와 식기세척기·전자레인지 등 주방가전부터 워시타워와 스타일러 등 세탁·의류관리 가전까지 배치했다. 학생들은 간단한...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01413686645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "ba16f8850d1ed394ad7725b9e5e9fc57e862810b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 멕시코 명문대로…'어나더 캠퍼스' 첫 해외 개관",
+   "desc": "즐기고, 워시타워와 스타일러로 세탁·의류관리 기능을 경험할 수 있다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등도 직접 써볼 수 있다. 멕시코는 LG전자 주요 생산거점이 있는 전략 시장이다. LG전자는 오랜...",
+   "url": "https://www.etnews.com/20261129000039",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "127614acaedc9ee36e099e953ddf538395323cf7",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 '어나더 캠퍼스' 개관",
+   "desc": "체험공간에는 냉장고와 식기세척기, 전자레인지 등 주방가전을 비롯해 워시타워, 스타일러, 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 등의 기기를 전시했다. LG전자는 몬테레이 공과대학과 협력해 학생 대상...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509251",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "58bdbf063601c86ce597b0f4ee661bc754ed94e5",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 '어나더 캠퍼스' 멕시코 개관…현지 미래 세대 접점 확대",
+   "desc": "있고, 워시타워와 스타일러로 세탁·의류관리 제품의 성능을 경험할 수 있다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등도 직접 사용해볼 수 있다. 류주현 LG전자 HS마케팅커뮤니케이션담당은 \"글로벌 미래...",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904808",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "1a7ff0d7bc66bb3161e984fdfd343460417b7276",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학 내 브랜드 체험공간 열어",
+   "desc": "학생들이 자유롭게 대화하고 협업하며 교류할 수 있는 개방형 커뮤니티 공간 ‘라이프스굿 소셜 허브’와 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자의 주요 제품을 경험하는 ‘라이프스굿 라운지’...",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026112910245963394",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "6d2f236c21bbc71048ea75db6eaffa200f5fa73e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련",
+   "desc": "학생들이 자유롭게 교류할 수 있는 개방형 커뮤니티 공간 '라이프스굿 소셜 허브'와 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자 제품을 경험할 수 있는 '라이프스굿 라운지'로 구성됐다....",
+   "url": "https://www.yna.co.kr/view/AKR20261129021800003?input=1195m",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "619bd92ab8094de026d2ca4bdce844d0928618ec",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 해외 첫 개...",
+   "desc": "한편, 워시타워와 스타일러를 통해 세탁·의류관리 제품의 성능과 편의성을 경험할 수 있다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등 다양한 제품도 직접 사용해볼 수 있다. LG전자는 몬테레이 공과대학과...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290809209100055",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "02809056db5d833763e0ee206b11f6559347a8d3",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "멕시코서 미래 고객 잡는다…LG전자, 현지 명문대에 '어나더 캠퍼스' 오...",
+   "desc": "즐기고 워시타워와 스타일러를 통해 세탁·의류관리 성능을 체험할 수 있다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등 인기 제품군도 비치됐다. LG전자는 몬테레이 공과대학과 협력해 임직원 교류 행사 및...",
+   "url": "https://www.ajunews.com/view/20261129100601191",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "e1eaeafd51f17fd148045c210c31a84ab3fffcf3",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 명문대에 브랜드 체험공간 '어나더 캠퍼스' 해외 첫선",
+   "desc": "학생들은 주방가전으로 간단한 음식과 음료를 즐기고, 워시타워와 스타일러로 세탁·의류관리 제품의 성능과 편의를 확인할 수 있다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등도 직접 써볼 수 있다. LG전자...",
+   "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255441",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "2f7b60f6cf69cb667c6c1139e6e881db46ddec9b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학생에 가전 체험공간…‘어나더 캠퍼스’ 해외 확대",
+   "desc": "즐기고 워시타워와 스타일러를 통해 세탁 및 의류관리 제품을 체험할 수 있다. 이동형 스크린 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 등 다양한 제품도 직접 이용할 수 있도록 마련했다. LG전자는...",
+   "url": "https://www.socialvalue.kr/news/view/1065570313073193",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "26ce3bb6674377f27cf5a9e35df3ae259b7e5392",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 가전 체험공간…해외 첫 '어나더 캠퍼스'",
+   "desc": "학생들은 냉장고와 식기세척기, 워시타워, 스타일러 등 생활가전을 비롯해 스탠바이미2, 울트라기어 게이밍 모니터, 엑스붐 등 다양한 제품을 이용할 수 있다. LG전자는 멕시코에 주요 생산거점을 두고 있는 만큼 현지...",
+   "url": "https://www.gpkorea.com/news/articleView.html?idxno=149128",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "81c61fcdb05f349c579bd3a14f15bdaf64f1b225",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 체험공간 첫 개관…글로벌 접점 확대",
+   "desc": "[LG전자] LG전자가 대학생들이 일상에서 제품과 기술을 경험할 수 있는 브랜드 체험공간을 멕시코에 처음... 라운지에는 냉장고와 식기세척기, 전자레인지, 워시타워, 스타일러 등 생활가전이 마련됐다. 스탠바이미2와...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=155046",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "19b9ab275cb977c97822aad318a771585e0a2921",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 첫 해외 브랜드 체험공간 조성",
+   "desc": "LG전자가 멕시코 대학에 브랜드 체험공간을 열고 현지 대학생들과의 접점을 넓힌다. 국내 대학을 중심으로... 라운지에는 냉장고와 식기세척기, 전자레인지, 워시타워, 스타일러 등 생활가전이 배치됐다. 학생들은...",
+   "url": "https://www.viva100.com/article/20261129500147",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "9b0157d76f927e06440bf609cf0c3ddb7b33f5da",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 첫 해외 '어나더 캠퍼스' 조성",
+   "desc": "허브'와 LG전자의 주요 가전제품을 직접 사용할 수 있는 '라이프스굿 라운지'로 구성됐다. 학생들은 냉장고, 식기세척기, 워시타워, 스타일러를 비롯해 스탠바이미2, 울트라기어 게이밍 모니터, 엑스붐 등 다양한...",
+   "url": "http://www.inews24.com/view/2031552",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "68e77c704585d992e357f94b0964351d15a1fd26",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스'…해외 첫 개관",
+   "desc": "워시타워, 스타일러 등을 배치했다. 학생들은 음식과 음료를 즐기거나 세탁·의류관리 제품을 사용하며 성능과 편의성을 경험할 수 있다. 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 등도 이용할 수 있다. LG전자는...",
+   "url": "https://www.dailian.co.kr/news/view/1720902/?sc=Naver",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "d5970bdf795a9e9b8a07b9e7a9c74fa498da25eb",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 명문대에 브랜드 체험공간 구축 … 미래 고객 접점 해외...",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 '라이프스굿(Life's Good)'의 가치를 자연스럽게 경험할 수 있다. 어나더 캠퍼스를 찾은 학생들이 기념 사진을...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=92840",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "3f80766dc7067eb72beb9040659483404ad04bcd",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 '어나더 캠퍼스' 첫 해외 개소",
+   "desc": "즐기고, 워시타워와 스타일러를 통해 세탁·의류관리 제품의 성능과 편의성도 경험할 수 있습니다. 스탠바이미2와 울트라기어 게이밍모니터, 엑스붐 등 다양한 제품도 직접 사용해 볼 수 있습니다. LG전자는 몬테레이...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121645",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "bc38fab241164042b0e2c65edd80c46fe5fc7b95",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 가전시장 공략…몬테레이 공대에 체험공간",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 '라이프스굿(Life's Good)'의 가치를 자연스럽게 경험할 수 있다. 어나더 캠퍼스를 찾은 학생들이 기념 사진을...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2122915",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "c2267b2133a07b7c2275fec7f7c0b967a9045767",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 가전 체험공간… 해외 첫 확대",
+   "desc": "학생들이 대화하거나 공동 작업을 할 수 있는 ‘라이프스굿 소셜 허브’와 LG전자 제품을 체험하는 ‘라이프스굿 라운지’로 구성됐다. 체험공간에는 냉장고와 식기세척기, 전자레인지, 워시타워, 스타일러 등...",
+   "url": "https://biz.chosun.com/it-science/ict/2026/11/29/QK35XEX5B5EY3EOA4QEAF5WWUE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "e532c1f652b1b736d75b1953a8618c907d9c51f6",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 몬테레이 공과대에 '어나더 캠퍼스' 개관",
+   "desc": "비롯해 워시타워와 스타일러 같은 세탁·의류관리기가 설치됐다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등 IT·오디오 기기도 비치돼 학생들이 자유롭게 이용할 수 있다. LG전자는 공간 운영과 함께...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=141935",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "b2ea4957b52a6e8bf50c18896e82d186cb9d1d40",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련…미래 세대 접점 확대",
+   "desc": "학생들이 자유롭게 대화하고 협업하며 교류할 수 있는 개방형 커뮤니티 공간 '라이프스굿 소셜 허브'(Life's Good Social Hub)와 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 LG전자의 주요 제품을 경험할...",
+   "url": "https://www.news1.kr/industry/general-industry/6369364",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "협업"
+   ],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "08d7279a124c230eeafac6c5f49c1b6e0220e7ba",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 가전 체험공간 조성...미래 고객 공략 나선다",
+   "desc": "라운지에는 냉장고, 식기세척기, 전자레인지 등 주방가전과 워시타워, 스타일러 등 세탁·의류관리 가전을 배치했다. 스탠바이미2, 울트라기어 게이밍모니터, 엑스붐 등 IT·오디오 기기도 함께 들여놨다. LG전자는 향후...",
+   "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=273471",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "cc9f4246260d53939c54096d96433a689127ed5e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 몬테레이 대학에 브랜드 체험공간 마련",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 ‘라이프스굿(Life’s Good)’의 가치를 자연스럽게 경험할 수 있다. 사진은 어나더 캠퍼스를 찾은...",
+   "url": "https://www.newsis.com/view/NISI20261129_0021548587",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "a4a7ccf746e05ad07042903da32af0ffd26a008e",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 가전 체험공간…해외 첫 '어나더 캠퍼스'",
+   "desc": "학생들은 냉장고, 식기세척기, 전자레인지 등 주방가전을 비롯해 워시타워, 스타일러 등 세탁·의류관리 제품을 이용할 수 있다. 스탠바이미2, 울트라기어 게이밍 모니터, 엑스붐 등도 마련됐다. LG전자는 몬테레이...",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002069",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "e174fe3e1e2244a70a99818a767935bdc2b5884b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 ‘어나더 캠퍼스’ 첫 해외 개관",
+   "desc": "학생들은 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러를 비롯해 스탠바이미2, 울트라기어 게이밍 모니터, 엑스붐 등 다양한 제품을 이용할 수 있다. LG전자는 몬테레이 공과대학과 함께 강연과 교류 행사 등...",
+   "url": "https://www.etoday.co.kr/news/view/2654252",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "97476f30d491c4146eb860b62b4e2ed695b557d1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코서 '어나더 캠퍼스' 개관…해외 첫 진출",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 '라이프스굿'의 가치를 자연스럽게 경험할 수 있다. 어나더 캠퍼스를 찾은 학생들이 기념 사진을 찍고 있는 모습....",
+   "url": "https://zdnet.co.kr/view/?no=20261129085339",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "bf8aaebf4230c9353dd92abfafd8e83b8c193798",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 세대와 접점 확대",
+   "desc": "라운지에는 냉장고와 식기세척기, 전자레인지, 워시타워, 스타일러 등이 마련됐다. 학생들은 주방가전으로 음식과 음료를 준비하거나 세탁·의류관리 제품을 직접 사용해 볼 수 있다. LG전자는 몬테레이 공과대학과...",
+   "url": "https://www.newsis.com/view/NISX20261129_0003887426",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "9c0e82340799ecb7bbed88a6a72586b606e32583",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 첫 '어나더 캠퍼스'…해외 체험공간 확대",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 '라이프스굿(Life's Good)'의 가치를 자연스럽게 경험할 수 있다. 어나더 캠퍼스를 찾은 학생들이 기념 사진을 찍고...",
+   "url": "http://www.press9.kr/news/articleView.html?idxno=87195",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "881d644bb9cfa824711a3e1deb4177cc05411e0a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 '어나더 캠퍼스' 첫 개관…중남미 미래 소비층 공략",
+   "desc": "LG전자는 지난 26일 멕시코 몬테레이 공과대학에 브랜드 체험공간 '어나더 캠퍼스(Another Campus)'를... 학생들은 냉장고, 식기세척기, 전자레인지, 워시타워, 스타일러 등 생활가전과 스탠바이미2, 울트라기어...",
+   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8960",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "48f4d2297ea27a0d1c87bd2f5ad759515aa08396",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간 조성…미래 세대 접점 확대",
+   "desc": "학생들은 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 직접 사용하며 더 나은 삶을 지향하는 '라이프스굿(Life's Good)'의 가치를 자연스럽게 경험할 수 있다. 어나더 캠퍼스를 찾은 학생들이 기념 사진을...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=120665",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "4b9d1a0610e168e54d347ee846685b888b578af2",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 대학에 브랜드 체험공간…해외 캠퍼스 마케팅 첫발",
+   "desc": "어나더 캠퍼스는 학생들이 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 체험하고, 학업과 휴식은 물론 친구들과 자유롭게 교류할 수 있는 공간으로 조성됐다. [사진=LG전자] 글로벌 기업들이 대학을 미래...",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316476",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "b591fb6c1d070dc9180003f80c646c1401970ff1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자, 멕시코 몬테레이 공과대학에 브랜드 체험공간 마련",
+   "desc": "어나더 캠퍼스는 학생들이 냉장고, 워시타워, 스타일러 등 LG전자의 다양한 제품을 체험하고, 학업과 휴식은 물론 친구들과 자유롭게 교류할 수 있는 공간으로 조성됐다. (사진=LG전자 제공) 2026.11.29. *재판매...",
+   "url": "https://www.newsis.com/view/NISI20261129_0021548586",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "f47bc1acd97783f14a1924ea3afd925f83c4dc69",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "삼성·LG전자, 동남아 AI홈 공략…현지화 가전으로 접점 확대",
+   "desc": "현장에 냉장고와 워시타워 등 벽과 제품 사이의 틈새를 줄여 깔끔한 외관을 구현한 '핏 앤 맥스' 제품을 전시했다. 공간을 효율적으로 활용하면서도 수납 용량과 편의성을 높인 주거 솔루션을 제안한다. LG전자는 이번...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429673",
+   "published": "2026-11-29",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-29",
+   "baseline": true,
+   "sentiment": "positive",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "1467c9a89852fe96a29f29df2b17d7751d44908a",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 美 법인, 3분기 누적 순이익 '1조 원 돌파'…관세 환급 빼고도 순...",
+   "desc": "LG전자가 약 5억 달러(약 6,700억 원)를 투입해 2018년 드럼세탁기 생산을 시작한 테네시 공장은 이후 통돌이 세탁기, 건조기, 세탁·건조 일체형 워시타워까지 라인업을 확충하며 이달 세탁가전 누적 생산량 1,000만...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=328802",
+   "published": "2026-11-28",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "aefb6b9ff0004fcf88c827d51b793b59bee37b4b",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[투데이온] 가전 넘어 로봇 핵심 부품으로…LG 제조 생태계 대전환",
+   "desc": "LG전자는 클락스빌 12만4000㎡ 부지에 약 5억달러(약 6722억원)를 투입했고, 2018년 11월 세탁기 생산을 시작해 2022년 건조기, 2023년 워시타워로 품목을 넓혔다. 연간 생산능력은 225만대, 공정 자동화율은 약 70%다. 산업용...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=94213",
+   "published": "2026-11-28",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-28",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [
+    "%"
+   ],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "cd8b60a5ade2e29af4badd7a522f48370706d472",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "류재철 LG전자 대표 “휴머노이드 열심히 준비…CES서 관심 기대”",
+   "desc": "류 사장은 생활가전 분야에서 30여 년간 일하며 트윈워시와 워시타워, 스타일러 등 주요 제품의 개발을 이끌고 LG전자 가전사업의 경쟁력을 높인 공로를 인정받았다. 류 사장은 이날 ‘2026년도 대한전자공학대상’을...",
+   "url": "https://www.sedaily.com/article/20119838?ref=naver",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "e4b9aed8e2a5f51d581d5bacce0d6eb351d0c2b7",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[기업家] LG전자 ⑲ㅣ 기술 혁신과 상생의 동행…6G·AI홈부터 사회공헌...",
+   "desc": "벽과 제품 사이의 틈새를 최소화한 냉장고와 워시타워 등 '핏 앤 맥스'(Fit & Max) 제품을 통해 공간 효율성과 사용 편의성을 강조했다. LG전자는 지난해부터 싱가포르에서 가전 구독 사업과 구독 브랜드숍을 운영하며...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631292",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "구독"
+   ],
+   "promo": [],
+   "products": [
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "c603a0a6e4c709175d8e3c7a041141315617900c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 인도네시아, 4개 도시 순회 AI 세탁기 체험전 개최",
+   "desc": "대용량 가구 수요를 겨냥한 전략 모델로는 세탁 용량 25kg과 건조 용량 20kg을 수직으로 결합한 일체형 제품 '워시타워 WT2520NHBA'와 22kg 용량 전자동 세탁기 'TX2522ST5G'를 선보인다. 해당 제품군은 스마트홈 플랫폼 'LG 씽큐...",
+   "url": "https://www.g-enews.com/view.php?ud=2026112622154443158c1ed9d56c_1",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "e26c22a5c8953b206059854652c64fa03543cf51",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "LG전자 베스트샵 롯데백화점 건대스타시티점, 12월 4일 팝업스토어 오픈...",
+   "desc": "행사 대상 제품은 TV, 냉장고, 세탁기, 건조기 등 주요 생활가전을 비롯해 LG 퓨리케어 바스에어, 로봇청소기 RONi, LG 트롬 AI 오브제컬렉션 워시콤보, 하이드로타워 Max 등 신제품까지 다양하게 구성된다. 가전과 가구...",
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410336",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [
+    "신제품",
+    "팝업"
+   ],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시콤보",
+    "트롬",
+    "오브제"
+   ],
+   "groups": [
+    "combo"
+   ]
+  },
+  {
+   "id": "c6a96b4976053192bf7bff9eb00d56959de8bc1f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "관세·中 공세에도 LG전자 美 법인 ‘흑자 전환’… 3분기 누적 순이익...",
+   "desc": "LG전자가 약 5억달러(약 6700억원)를 투자한 이 공장에서 2018년 드럼세탁기 생산을 시작했다. 이후 통돌이 세탁기와 건조기, 세탁기와 건조기를 위아래로 결합한 워시타워까지 생산 품목을 늘렸다. 이달 세탁가전...",
+   "url": "https://biz.chosun.com/it-science/ict/2026/11/27/46NU7IAWUZEGFFEBJQ2XMAHXYM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published": "2026-11-27",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-27",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "건조기",
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "7e1fadf8ef36c440b956ed6b159111d24aba61f8",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "류재철 LG전자 대표, 대한전자공학대상 수상자 선정…고재간 램쉽 대표...",
+   "desc": "2026년에 LG전자 대표이사(CEO)로 취임한 이후 회사의 미래 성장 전략을 총괄하고 있다. 트윈워시, 워시타워, 스타일러 등 세계 최초의 혁신 제품으로 새로운 가전 문화를 창출하고, 업계 최초 'UP가전' 선언으로...",
+   "url": "https://www.etnews.com/20261125000555",
+   "published": "2026-11-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "4cf65f60ab042a5607da49e605e089c38501a058",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "[재계] 세탁기 모터가 AI 로봇 관절로···류재철의 37년 기술이 지능으...",
+   "desc": "이후 연구개발과 생산, 사업 운영을 두루 경험하며 트윈워시, 워시타워, 스타일러 등 LG전자 생활가전의 혁신을 이끌었다. 제품을 구매한 이후에도 소프트웨어 업데이트를 통해 새로운 기능을 추가할 수 있는 업(UP)...",
+   "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261585",
+   "published": "2026-11-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "세탁기",
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "c054d94fe74e1be89e2188f25a10ae2d7cfb8ce1",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "류재철 LG전자 사장, 대한전자공학대상 수상",
+   "desc": "쌓은 워시타워, 의류관리기 스타일러가 꼽힌다. 제품을 산 뒤에도 업그레이드로 기능을 더할 수 있는 '업(UP)가전' 역시 그가 도입을 주도했다. 류 사장이 키운 생활가전 사업은 지금도 LG전자 실적의 한 축을 맡고...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=758530",
+   "published": "2026-11-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "06e6aca57d4be401d91fa1b677177e6c4aa3127f",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "류재철 LG전자 대표이사 사장, 대한전자공학대상 수상",
+   "desc": "류재철 LG전자 대표이사 사장이 선정됐다. 지난 24일 대한전자공학회에 따르면, 기술혁신상은 고재간... 트윈워시, 워시타워, 스타일러처럼 세계에 없던 제품을 내놓아 새로운 가전 문화를 만들었고, 업계...",
+   "url": "https://www.kyosu.net/news/articleView.html?idxno=212892",
+   "published": "2026-11-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "6a21b285339aeaf8beb4465225e992bfccc05f1c",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "류재철 LG전자 사장, 대한전자공학대상 수상",
+   "desc": "트윈워시와 워시타워, 스타일러 등 혁신 제품을 선보이며 LG전자의 글로벌 가전 시장 경쟁력을 높였다는 평가를 받는다. 2022년에는 구매 이후에도 소프트웨어 업데이트로 기능을 추가하는 ‘UP가전’을 도입해 가전...",
+   "url": "https://www.sedaily.com/article/20118726?ref=naver",
+   "published": "2026-11-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "790d587e26eb313a3f48c8ba4bec927ed0325ec4",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "류재철 LG전자 사장, '2026 대한전자공학대상' 수상",
+   "desc": "류재철 LG전자 사장(사진=LG전자) 특히 트윈워시, 워시타워, 스타일러 등 세계 최초의 혁신 제품으로 새로운 가전 문화를 창출하고, 업계 최초 ‘UP가전’ 선언으로 스마트홈 생태계를 구축했다. 또한 B2B 및 Non...",
+   "url": "https://zdnet.co.kr/view/?no=20261124154849",
+   "published": "2026-11-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워",
+    "스타일러"
+   ],
+   "groups": [
+    "set"
+   ]
+  },
+  {
+   "id": "81de994d67313e0832dc2124b84bf8e47a2f30b2",
+   "brand": "lge",
+   "source": "naver_news",
+   "title": "대한전자공학대상에 류재철 LG전자 사장…새 가전문화 창출",
+   "desc": "LG전자 생활가전 사업의 글로벌 톱티어 도약을 이끈 경영인으로 평가받는다. 트윈워시, 워시타워와 같은 세계 최초의 혁신 제품을 개발해 새로운 가전 문화를 창출하는 데 기여했다. 또 'UP가전'을 선언해...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1428390",
+   "published": "2026-11-25",
+   "firstSeen": "2026-12-22",
+   "date": "2026-11-25",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "워시타워"
+   ],
+   "groups": [
+    "set"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "c660b7de62effc386ff700d0ca20c8eceacee4d5",
+   "brand": "daemyung",
+   "source": "naver_news",
+   "title": "제53회 납세자의 날 수상자 공적내용",
+   "desc": "농산물 건조기 제조업체인 신흥기업주식회사를 35년간 성실히 운영하여 최근 3년간 38억원을 납부하는 등... 주식회사 대명유통 대표이사 김상종(金相鍾) 국무총리표창 동종업계의 업황불황 등 변화하는 외부환경에 적극...",
+   "url": "http://www.taxtimes.co.kr/hous01.htm?r_id=238953",
+   "published": "2019-03-04",
+   "firstSeen": "2026-12-22",
+   "date": "2019-03-04",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "건조기"
+   ],
+   "groups": [
+    "dryer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "days": {
+  "2026-12-22": {
+   "hanaro": {
+    "naver_news_total": 252784,
+    "naver_blog": 6,
+    "sent_negative": 2,
+    "naver_blog_dryer": 2,
+    "sent_neutral": 4,
+    "naver_blog_washer": 3,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 1,
+    "naver_blog_total": 126975,
+    "naver_cafe_total": 166498
+   },
+   "hoesan": {
+    "naver_news_total": 125,
+    "naver_blog": 18,
+    "sent_neutral": 13,
+    "naver_blog_combo": 14,
+    "sent_positive": 4,
+    "sent_negative": 1,
+    "naver_blog_washer": 3,
+    "naver_blog_set": 4,
+    "naver_blog_total": 5651,
+    "naver_cafe_total": 315
+   },
+   "lge": {
+    "naver_news": 13,
+    "sent_neutral": 93,
+    "naver_news_washer": 12,
+    "naver_news_dryer": 3,
+    "sent_positive": 11,
+    "naver_news_combo": 1,
+    "naver_news_total": 125449,
+    "naver_blog": 104,
+    "naver_blog_washer": 61,
+    "naver_blog_set": 29,
+    "naver_blog_dryer": 29,
+    "sent_negative": 13,
+    "naver_blog_combo": 7,
+    "naver_blog_total": 315604,
+    "naver_cafe_total": 307227
+   },
+   "daemyung": {
+    "naver_news_total": 163,
+    "naver_blog": 5,
+    "sent_positive": 1,
+    "naver_blog_combo": 1,
+    "sent_neutral": 4,
+    "naver_blog_washer": 2,
+    "naver_blog_dryer": 2,
+    "naver_blog_set": 1,
+    "naver_blog_total": 273935,
+    "naver_cafe_total": 139383
+   }
+  },
+  "2026-12-21": {
+   "hanaro": {
+    "naver_blog": 32,
+    "sent_neutral": 28,
+    "naver_blog_combo": 21,
+    "naver_blog_set": 4,
+    "sent_positive": 4,
+    "naver_blog_dryer": 9,
+    "naver_blog_washer": 7
+   },
+   "hoesan": {
+    "naver_blog": 71,
+    "sent_neutral": 57,
+    "naver_blog_combo": 43,
+    "sent_positive": 12,
+    "naver_blog_washer": 14,
+    "naver_blog_set": 9,
+    "naver_blog_dryer": 13,
+    "sent_negative": 2
+   },
+   "lge": {
+    "naver_news": 18,
+    "sent_neutral": 37,
+    "naver_news_washer": 14,
+    "naver_news_combo": 1,
+    "naver_news_dryer": 5,
+    "sent_positive": 3,
+    "naver_blog": 25,
+    "naver_blog_set": 24,
+    "sent_negative": 3,
+    "naver_blog_dryer": 1,
+    "naver_blog_combo": 3
+   },
+   "daemyung": {
+    "naver_blog": 6,
+    "sent_neutral": 5,
+    "naver_blog_washer": 3,
+    "naver_blog_dryer": 3,
+    "sent_positive": 1,
+    "naver_blog_set": 2,
+    "naver_blog_combo": 1
+   }
+  },
+  "2026-12-20": {
+   "hanaro": {
+    "naver_blog": 20,
+    "sent_neutral": 17,
+    "naver_blog_dryer": 3,
+    "naver_blog_combo": 15,
+    "naver_blog_set": 3,
+    "naver_blog_washer": 3,
+    "sent_negative": 2,
+    "sent_positive": 1
+   },
+   "hoesan": {
+    "naver_blog": 30,
+    "sent_neutral": 23,
+    "naver_blog_combo": 24,
+    "sent_negative": 1,
+    "sent_positive": 6,
+    "naver_blog_set": 6,
+    "naver_blog_washer": 1,
+    "naver_blog_dryer": 2
+   },
+   "lge": {
+    "naver_news": 31,
+    "sent_positive": 1,
+    "naver_news_washer": 26,
+    "sent_negative": 6,
+    "sent_neutral": 24,
+    "naver_news_combo": 1,
+    "naver_news_set": 1,
+    "naver_news_dryer": 3
+   },
+   "daemyung": {
+    "naver_blog": 6,
+    "sent_neutral": 5,
+    "naver_blog_washer": 3,
+    "naver_blog_dryer": 4,
+    "naver_blog_set": 2,
+    "sent_positive": 1,
+    "naver_blog_combo": 1
+   }
+  },
+  "2026-12-19": {
+   "hanaro": {
+    "naver_blog": 19,
+    "sent_neutral": 14,
+    "naver_blog_combo": 8,
+    "naver_blog_washer": 6,
+    "naver_blog_dryer": 6,
+    "naver_blog_set": 3,
+    "sent_negative": 2,
+    "sent_positive": 3
+   },
+   "hoesan": {
+    "naver_blog": 11,
+    "sent_neutral": 11,
+    "naver_blog_set": 2,
+    "naver_blog_combo": 11
+   },
+   "lge": {
+    "naver_news": 4,
+    "sent_positive": 1,
+    "naver_news_washer": 4,
+    "sent_neutral": 2,
+    "sent_negative": 1
+   },
+   "daemyung": {
+    "naver_blog": 8,
+    "sent_neutral": 5,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 1,
+    "naver_blog_washer": 4,
+    "naver_blog_dryer": 6,
+    "sent_negative": 1,
+    "sent_positive": 2
+   }
+  },
+  "2026-12-18": {
+   "hanaro": {
+    "naver_blog": 17,
+    "sent_neutral": 14,
+    "naver_blog_set": 5,
+    "sent_negative": 1,
+    "naver_blog_combo": 16,
+    "sent_positive": 2
+   },
+   "lge": {
+    "naver_news": 33,
+    "sent_neutral": 29,
+    "naver_news_washer": 23,
+    "sent_positive": 3,
+    "naver_news_combo": 2,
+    "naver_news_dryer": 9,
+    "naver_news_set": 1,
+    "sent_negative": 1
+   },
+   "daemyung": {
+    "naver_blog": 6,
+    "sent_neutral": 5,
+    "naver_blog_washer": 5,
+    "naver_blog_dryer": 5,
+    "sent_positive": 1,
+    "naver_blog_set": 1
+   }
+  },
+  "2026-12-17": {
+   "hanaro": {
+    "naver_blog": 15,
+    "sent_neutral": 14,
+    "naver_blog_combo": 14,
+    "sent_positive": 1,
+    "naver_blog_set": 1
+   },
+   "lge": {
+    "naver_news": 15,
+    "sent_neutral": 13,
+    "naver_news_washer": 15,
+    "naver_news_dryer": 1,
+    "sent_negative": 2
+   },
+   "daemyung": {
+    "naver_blog": 5,
+    "sent_positive": 1,
+    "naver_blog_washer": 5,
+    "naver_blog_dryer": 5,
+    "sent_neutral": 4
+   }
+  },
+  "2026-12-16": {
+   "hanaro": {
+    "naver_blog": 8,
+    "sent_neutral": 5,
+    "naver_blog_combo": 8,
+    "sent_positive": 3
+   },
+   "lge": {
+    "naver_news": 15,
+    "sent_neutral": 14,
+    "naver_news_washer": 14,
+    "naver_news_dryer": 14,
+    "sent_negative": 1
+   },
+   "daemyung": {
+    "naver_blog": 4,
+    "sent_neutral": 4,
+    "naver_blog_washer": 2,
+    "naver_blog_dryer": 2,
+    "naver_blog_set": 2,
+    "naver_blog_combo": 1
+   }
+  },
+  "2026-12-15": {
+   "lge": {
+    "naver_news": 4,
+    "sent_neutral": 4,
+    "naver_news_set": 1,
+    "naver_news_washer": 3,
+    "naver_news_dryer": 3
+   },
+   "daemyung": {
+    "naver_blog": 5,
+    "sent_positive": 2,
+    "naver_blog_washer": 2,
+    "naver_blog_dryer": 4,
+    "naver_blog_combo": 1,
+    "sent_neutral": 3
+   }
+  },
+  "2026-12-14": {
+   "lge": {
+    "naver_news": 4,
+    "sent_neutral": 4,
+    "naver_news_dryer": 3,
+    "naver_news_washer": 1,
+    "naver_news_combo": 1
+   },
+   "daemyung": {
+    "naver_blog": 4,
+    "sent_positive": 2,
+    "naver_blog_washer": 1,
+    "naver_blog_dryer": 1,
+    "sent_neutral": 2,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 2
+   }
+  },
+  "2026-12-13": {
+   "lge": {
+    "naver_news": 4,
+    "sent_neutral": 2,
+    "naver_news_dryer": 4,
+    "sent_negative": 2
+   },
+   "daemyung": {
+    "naver_blog": 3,
+    "sent_neutral": 3,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 1,
+    "naver_blog_washer": 1,
+    "naver_blog_dryer": 2
+   }
+  },
+  "2026-12-12": {
+   "lge": {
+    "naver_news": 1,
+    "sent_neutral": 1,
+    "naver_news_washer": 1,
+    "naver_news_dryer": 1
+   },
+   "daemyung": {
+    "naver_blog": 3,
+    "sent_neutral": 3,
+    "naver_blog_dryer": 2,
+    "naver_blog_washer": 1
+   }
+  },
+  "2026-12-11": {
+   "lge": {
+    "naver_news": 2,
+    "sent_neutral": 2,
+    "naver_news_washer": 2,
+    "naver_news_dryer": 2
+   },
+   "daemyung": {
+    "naver_blog": 5,
+    "sent_positive": 2,
+    "naver_blog_set": 3,
+    "sent_neutral": 3,
+    "naver_blog_washer": 1,
+    "naver_blog_dryer": 2
+   }
+  },
+  "2026-12-10": {
+   "lge": {
+    "naver_news": 4,
+    "sent_neutral": 4,
+    "naver_news_washer": 2,
+    "naver_news_dryer": 3,
+    "naver_news_set": 1
+   },
+   "daemyung": {
+    "naver_blog": 11,
+    "sent_neutral": 7,
+    "naver_blog_washer": 3,
+    "naver_blog_dryer": 6,
+    "naver_blog_combo": 1,
+    "sent_negative": 2,
+    "naver_blog_set": 3,
+    "sent_positive": 2
+   }
+  },
+  "2026-12-09": {
+   "lge": {
+    "naver_news": 4,
+    "sent_neutral": 4,
+    "naver_news_washer": 3,
+    "naver_news_dryer": 4
+   },
+   "daemyung": {
+    "naver_blog": 4,
+    "sent_neutral": 4,
+    "naver_blog_dryer": 3,
+    "naver_blog_washer": 2
+   }
+  },
+  "2026-12-08": {
+   "lge": {
+    "naver_news": 7,
+    "sent_neutral": 7,
+    "naver_news_washer": 5,
+    "naver_news_dryer": 5,
+    "naver_news_combo": 1,
+    "naver_news_set": 1
+   },
+   "daemyung": {
+    "naver_blog": 6,
+    "sent_neutral": 5,
+    "naver_blog_washer": 4,
+    "naver_blog_dryer": 4,
+    "sent_positive": 1,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 2
+   }
+  },
+  "2026-12-07": {
+   "lge": {
+    "naver_news": 23,
+    "sent_neutral": 23,
+    "naver_news_washer": 22,
+    "naver_news_dryer": 23
+   },
+   "daemyung": {
+    "naver_blog": 9,
+    "sent_negative": 3,
+    "naver_blog_set": 2,
+    "naver_blog_dryer": 6,
+    "naver_blog_washer": 6,
+    "sent_positive": 1,
+    "sent_neutral": 5
+   }
+  },
+  "2026-12-01": {
+   "lge": {
+    "naver_news": 4,
+    "sent_neutral": 4,
+    "naver_news_combo": 2,
+    "naver_news_set": 2
+   },
+   "daemyung": {
+    "naver_blog": 4,
+    "sent_neutral": 3,
+    "naver_blog_dryer": 2,
+    "naver_blog_set": 1,
+    "sent_positive": 1
+   }
+  },
+  "2026-11-19": {
+   "lge": {
+    "naver_news": 1,
+    "sent_neutral": 1,
+    "naver_news_washer": 1,
+    "naver_news_dryer": 1
+   }
+  },
+  "2026-11-10": {
+   "lge": {
+    "naver_news": 1,
+    "sent_positive": 1,
+    "naver_news_set": 1
+   }
+  },
+  "2026-11-06": {
+   "lge": {
+    "naver_news": 11,
+    "sent_neutral": 11,
+    "naver_news_washer": 11,
+    "naver_news_dryer": 11
+   }
+  },
+  "2026-11-05": {
+   "lge": {
+    "naver_news": 4,
+    "sent_neutral": 3,
+    "naver_news_combo": 3,
+    "sent_negative": 1,
+    "naver_news_washer": 1,
+    "naver_news_dryer": 1
+   }
+  },
+  "2026-10-26": {
+   "lge": {
+    "naver_news": 1,
+    "sent_neutral": 1,
+    "naver_news_washer": 1,
+    "naver_news_dryer": 1
+   }
+  },
+  "2026-10-15": {
+   "lge": {
+    "naver_news": 2,
+    "sent_neutral": 1,
+    "naver_news_set": 1,
+    "sent_positive": 1,
+    "naver_news_washer": 1,
+    "naver_news_dryer": 1
+   }
+  },
+  "2026-10-12": {
+   "lge": {
+    "naver_news": 10,
+    "sent_positive": 9,
+    "naver_news_washer": 10,
+    "naver_news_dryer": 10,
+    "sent_neutral": 1
+   }
+  },
+  "2026-10-11": {
+   "lge": {
+    "naver_news": 30,
+    "sent_neutral": 1,
+    "naver_news_washer": 30,
+    "naver_news_dryer": 30,
+    "sent_positive": 29
+   }
+  },
+  "2026-12-02": {
+   "lge": {
+    "naver_news": 1,
+    "sent_neutral": 1,
+    "naver_news_set": 1,
+    "naver_news_combo": 1
+   },
+   "daemyung": {
+    "naver_blog": 1,
+    "sent_positive": 1,
+    "naver_blog_set": 1
+   }
+  },
+  "2026-11-30": {
+   "lge": {
+    "naver_news": 12,
+    "sent_neutral": 12,
+    "naver_news_set": 12
+   }
+  },
+  "2026-11-29": {
+   "lge": {
+    "naver_news": 57,
+    "sent_neutral": 56,
+    "naver_news_set": 57,
+    "sent_positive": 1
+   }
+  },
+  "2026-11-28": {
+   "lge": {
+    "naver_news": 2,
+    "sent_neutral": 2,
+    "naver_news_set": 2
+   }
+  },
+  "2026-11-27": {
+   "lge": {
+    "naver_news": 5,
+    "sent_neutral": 5,
+    "naver_news_set": 4,
+    "naver_news_combo": 1
+   }
+  },
+  "2026-11-25": {
+   "lge": {
+    "naver_news": 7,
+    "sent_neutral": 7,
+    "naver_news_set": 7
+   }
+  },
+  "2019-03-04": {
+   "daemyung": {
+    "naver_news": 1,
+    "sent_neutral": 1,
+    "naver_news_dryer": 1
+   }
+  },
+  "2019-01-23": {
+   "daemyung": {
+    "naver_news": 1,
+    "sent_neutral": 1,
+    "naver_news_dryer": 1
+   }
+  },
+  "2024-12-23": {
+   "daemyung": {
+    "naver_news": 1,
+    "sent_neutral": 1
+   }
+  },
+  "2026-12-06": {
+   "daemyung": {
+    "naver_blog": 4,
+    "sent_neutral": 1,
+    "naver_blog_washer": 3,
+    "naver_blog_dryer": 3,
+    "sent_negative": 2,
+    "naver_blog_set": 1,
+    "sent_positive": 1
+   }
+  },
+  "2026-12-05": {
+   "daemyung": {
+    "naver_blog": 3,
+    "sent_neutral": 2,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 1,
+    "naver_blog_dryer": 1,
+    "sent_positive": 1
+   }
+  },
+  "2026-12-04": {
+   "daemyung": {
+    "naver_blog": 5,
+    "sent_neutral": 3,
+    "naver_blog_washer": 1,
+    "naver_blog_dryer": 3,
+    "sent_positive": 2,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 1
+   }
+  },
+  "2026-12-03": {
+   "daemyung": {
+    "naver_blog": 7,
+    "sent_neutral": 5,
+    "naver_blog_dryer": 3,
+    "sent_positive": 1,
+    "naver_blog_washer": 2,
+    "naver_blog_set": 1,
+    "naver_blog_combo": 2,
+    "sent_negative": 1
+   }
+  }
+ }
+}

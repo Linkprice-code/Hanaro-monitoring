@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "id": "4f89eb2bf7f3414e2f9367f0c73e911821622c1a",
+   "brand": "daemyung",
+   "source": "naver_news",
+   "title": "국세청, `19년 모범납세자 포상후보자 593명 사전 공개…일자리 창출기...",
+   "desc": "대구청 주식회사 대명유통 대표 김상종 ☞ 가전제품 도소매법인으로 변화하는 외부환경에 적극 대응하여... 대전청 신흥기업 주식회사 대표 김용현 ☞ 건조 성능이 우수한 건조기 보급으로 농산물의 품질을 높여...",
+   "url": "http://www.sejungilbo.com/news/articleView.html?idxno=15406",
+   "published": "2019-01-23",
+   "firstSeen": "2026-12-22",
+   "date": "2019-01-23",
+   "baseline": true,
+   "sentiment": "neutral",
+   "issue": [],
+   "marketing": [],
+   "promo": [],
+   "products": [
+    "건조기"
+   ],
+   "groups": [
+    "dryer"
+   ]
+  }
+ ]
+}
